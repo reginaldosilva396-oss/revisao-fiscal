@@ -1,4 +1,4 @@
-const CACHE='revisao-fiscal-mobile-v22';
+const CACHE='revisao-fiscal-mobile-v23';
 const IMAGE_CACHE='revisao-fiscal-infographics-v2';
 const ASSETS=['./','./index.html','./style.css?v=14','./infographics.css?v=11','./core.js?v=13','./app.js?v=13','./focus.js?v=13','./sync-core.js?v=13','./sync.js?v=14','./mobile.js?v=2','./infographics.js?v=18','./modes.js?v=1','./dash.js?v=1','./player.js?v=1','./lotes/revisao-de-bolso.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(url=>new Request(url,{credentials:'include',cache:'reload'})))).then(()=>self.skipWaiting())));
