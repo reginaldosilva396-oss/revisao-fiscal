@@ -1,0 +1,210 @@
+{
+ "schemaVersion": 1,
+ "batchId": "ecofp-micro-aulas00-01-20261204",
+ "source": "Erros Tec · Micro aulas 00 e 01 (04/12/2026)",
+ "cards": [
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-01",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:01",
+   "subject": "Economia",
+   "topic": "Oferta e demanda",
+   "front": "O que desloca a OFERTA e o que desloca a DEMANDA?",
+   "back": "Oferta: custo de insumos, tecnologia, nº de produtores. Demanda: renda, preço de substitutos e complementares, gosto, expectativas. Só o preço do próprio bem faz andar sobre a curva.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2903963",
+    "https://www.tecconcursos.com.br/questoes/2773043",
+    "Tec · caderno Aula 00 - C01. MICRO (Questões)"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-00"
+   ]
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-02",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:02",
+   "subject": "Economia",
+   "topic": "Oferta e demanda",
+   "front": "O aumento do preço dos insumos de um bem normal, ceteris paribus, reduz a oferta desse bem.",
+   "back": "Custo maior → oferta se desloca para a esquerda (cai). Não é aumento da oferta nem movimento ao longo da curva.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2773043",
+    "Tec · caderno Aula 00 - C01. MICRO (Questões) · Q19"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-03",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:03",
+   "subject": "Economia",
+   "topic": "Oferta e demanda",
+   "front": "A queda no preço do insumo de um bem desloca a curva de demanda desse bem para a direita.",
+   "back": "Insumo mexe na OFERTA (desloca para a direita), não na demanda. O que desloca a demanda para a direita: alta do preço de um substituto, renda maior (bem normal).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2903963",
+    "Tec · caderno Aula 00 - C01. MICRO (Questões) · Q15"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-curva de demanda-] {+curva de oferta+}"
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-04",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:04",
+   "subject": "Economia",
+   "topic": "Oferta e demanda",
+   "front": "Para um bem normal, o aumento da renda eleva o preço e a quantidade de equilíbrio.",
+   "back": "Renda sobe → demanda se desloca para a direita → P e Q de equilíbrio sobem.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3823969",
+    "Tec · caderno Aula 00 - C01. MICRO (Questões) · Q10"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-05",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:05",
+   "subject": "Economia",
+   "topic": "Curva de possibilidades de produção",
+   "front": "Um ponto além da fronteira de possibilidades de produção não é atingível mesmo com ampliação dos fatores de produção.",
+   "back": "Fora da curva = inatingível HOJE. Com mais fatores ou melhor tecnologia a fronteira se desloca para fora e o ponto passa a ser possível. Dentro da curva = ociosidade/desemprego.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2890681",
+    "Tec · caderno Aula 00 - C01. MICRO (Questões) · Q7"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-mesmo com-] {+sem+}"
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-06",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:06",
+   "subject": "Economia",
+   "topic": "Elasticidade-preço da demanda",
+   "front": "O que torna a demanda mais elástica?",
+   "back": "Muitos substitutos, bem supérfluo, peso grande no orçamento e prazo longo. Bem necessário → inelástica.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3084335",
+    "https://www.tecconcursos.com.br/questoes/2890702",
+    "Tec · caderno Aula 01 - C02. MICRO (Questões)"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-01"
+   ]
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-07",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:07",
+   "subject": "Economia",
+   "topic": "Elasticidade-preço da demanda",
+   "front": "Quanto maior o peso de um bem no orçamento do consumidor, mais inelástica é sua demanda.",
+   "back": "Peso maior no orçamento → MAIS elástica (o consumidor sente a variação de preço).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2890702",
+    "Tec · caderno Aula 01 - C02. MICRO (Questões) · Q5"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-mais inelástica-] {+mais elástica+}"
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-08",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:08",
+   "subject": "Economia",
+   "topic": "Elasticidade-preço da demanda",
+   "front": "A demanda linear apresenta elasticidade-preço unitária em todos os seus pontos.",
+   "back": "Na demanda linear a elasticidade varia ao longo da reta; é unitária só no ponto médio.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2890702",
+    "Tec · caderno Aula 01 - C02. MICRO (Questões) · Q5"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-em todos os seus pontos-] {+apenas no ponto médio+}"
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-09",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:09",
+   "subject": "Economia",
+   "topic": "Elasticidade cruzada",
+   "front": "Se a elasticidade cruzada de x em relação a y é negativa, a alta do preço de y desloca a demanda de x para a esquerda.",
+   "back": "Cruzada negativa → bens complementares. Preço de outro bem desloca a curva (não é movimento ao longo dela).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2769567",
+    "Tec · caderno Aula 01 - C02. MICRO (Questões) · Q16"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ecofp-micro-aulas00-01-20261204-10",
+   "conceptId": "ecofp-micro-aulas00-01-20261204:10",
+   "subject": "Economia",
+   "topic": "Elasticidade-preço da oferta",
+   "front": "No longo prazo, a oferta de todos os mercados tem elevada elasticidade-preço.",
+   "back": "Tende a ser mais elástica no longo prazo, mas não em todos os mercados (recursos fixos, como terra). Cuidado com 'todos'/'qualquer'.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2235793",
+    "Tec · caderno Aula 01 - C02. MICRO (Questões) · Q10"
+   ],
+   "revision": 1,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-de todos os mercados tem elevada-] {+tende a ter maior+}"
+  }
+ ]
+}
