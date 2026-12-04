@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="40" fill="#163c35"/><path d="M96 30 162 96 96 162 30 96z" fill="#d5ed9a"/><path d="M96 60 132 96 96 132 60 96z" fill="#163c35"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+ <defs>
+  <radialGradient id="bg" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#0d1f45"/><stop offset=".55" stop-color="#070c1a"/><stop offset="1" stop-color="#04060d"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#58aaff" stroke-opacity=".09" stroke-width="2"/></pattern>
+  <linearGradient id="txt" gradientUnits="userSpaceOnUse" x1="0" y1="160" x2="0" y2="352"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9fdcff"/></linearGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect width="512" height="512" fill="url(#bg)"/>
+ <rect width="512" height="512" fill="url(#grid)"/>
+ <g fill="none" stroke="#4fb8ff" stroke-width="8" stroke-linecap="square" filter="url(#soft)">
+  <rect x="96" y="96" width="320" height="320" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M96 150V96H150M362 96H416V150M416 362V416H362M150 416H96V362"/>
+ </g>
+ <g fill="none" stroke="url(#txt)" stroke-width="34" stroke-linejoin="miter" stroke-linecap="butt" filter="url(#glow)">
+  <path d="M152 352V160H228L256 188V232L228 260H152"/>
+  <path d="M208 260L262 352"/>
+  <path d="M312 352V160H374"/>
+  <path d="M312 254H364"/>
+ </g>
+</svg>
