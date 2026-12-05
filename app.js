@@ -147,7 +147,22 @@ async function importBolso(){
   if(persist(R.validateBackup(r.state)))notify(`Revisão de Bolso trazido para cá: ${r.result.added} cartões (com o progresso que você já tinha). ${r.result.skipped?r.result.skipped+' ficaram de fora porque a mesma questão do Tec já tinha cartão aqui. ':''}Os vencidos entram aos poucos, no limite diário.`);
  }catch(e){console.warn('Revisão de Bolso',e);}
 }
+async function importNovos(){
+ if(!s||!navigator.onLine||importNovos.busy)return;importNovos.busy=true;
+ try{
+  const res=await fetch('./lotes/index.json?t='+Date.now(),{cache:'no-store'});if(!res.ok)return;
+  const idx=await res.json();let tot=0,n=0;
+  for(const f of idx.batches||[]){
+   const r1=await fetch('./lotes/'+f+'?t='+Date.now(),{cache:'no-store'});if(!r1.ok)continue;
+   const b=await r1.json();if(!s||s.imports.some(i=>i.batchId===b.batchId))continue;
+   const r=R.importBatch(s,b);if(persist(r.state)){tot+=r.result.added;n++;}
+  }
+  if(n)notify(`${tot} cartões novos chegaram automaticamente (${n} lote${n>1?'s':''}).`);
+ }catch(e){console.warn('Lotes automáticos',e);}finally{importNovos.busy=false;}
+}
 window.App={get state(){return s;},persist,showCard,render,notify,el,reveal,get current(){return current;},setSession(v){session=v;current=null;},get session(){return session;},patternLabel,openEditor};
 render();
 if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>notify('Cache offline indisponível; mantenha o servidor local aberto.'));
-setTimeout(importBolso,1500);
+setTimeout(async()=>{await importBolso();await importNovos();},1500);
+window.addEventListener('online',()=>setTimeout(importNovos,1000));
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')importNovos();});
