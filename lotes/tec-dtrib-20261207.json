@@ -1,0 +1,1217 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-dtrib-20261207",
+ "source": "Erros do Tec em Direito Tributário, cadernos das metas 18-33 (07/12/2026)",
+ "cards": [
+  {
+   "id": "tec-dtrib-20261207-001",
+   "conceptId": "dtrib-tec-3043737",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "Vincular a fundo a parcela do ICMS que pertence aos Municípios ofende a vedação de vinculação de receita de impostos.",
+   "back": "Errado. Para o gabarito, não ofende: você marcou o contrário.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3043737",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-dtrib-20261207-002",
+   "conceptId": "dtrib-tec-2849045",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "A União entrega 50% do IR e do IPI pelos fundos (art. 159, I) e mais 10% do IPI aos Estados exportadores: do IPI, sai mais da metade.",
+   "back": "Certo. FPE 21,5 + FPM 22,5+1+1+1 + fundos regionais 3 = 50%; IPI-exportação +10%.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2849045",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-dtrib-20261207-003",
+   "conceptId": "dtrib-tec-2709888",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "Cabe à lei complementar dispor sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações (art. 161, III).",
+   "back": "Certo. A LC também define os critérios de rateio dos fundos (art. 161, II).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2709888",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-dtrib-20261207-004",
+   "conceptId": "dtrib-tec-2274585",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "O IOF-câmbio pertence integralmente à União; só o IOF-ouro (ativo financeiro) é repartido.",
+   "back": "Certo. IOF-ouro: 30% ao Estado de origem e 70% ao Município de origem (art. 153, §5º).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2274585",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-dtrib-20261207-005",
+   "conceptId": "dtrib-tec-2223510",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "Até 35% da cota municipal do ICMS é distribuída conforme lei estadual, com no mínimo 10 pontos percentuais por indicadores de educação.",
+   "back": "Certo. Os outros 65%, no mínimo, seguem o valor adicionado em cada Município (art. 158, p. ú.).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223510",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-dtrib-20261207-006",
+   "conceptId": "dtrib-tec-826486",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "10% do IPI vão aos Estados proporcionalmente às exportações de industrializados (teto de 20% por Estado), que repassam 25% aos Municípios.",
+   "back": "Certo. Art. 159, II e §§2º-3º.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/826486",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-dtrib-20261207-007",
+   "conceptId": "dtrib-tec-3195514",
+   "subject": "Direito Tributário",
+   "topic": "CBS",
+   "front": "Quem compra de fornecedor do regime único (Simples) pode apropriar créditos de IBS e CBS no montante cobrado por meio desse regime.",
+   "back": "Certo. Se o optante recolher IBS/CBS por fora do regime único, o crédito é o integral.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195514",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs"
+  },
+  {
+   "id": "tec-dtrib-20261207-008",
+   "conceptId": "dtrib-tec-1768957",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "Na construção civil, o ICMS incide sobre as mercadorias que o prestador produz fora do local da obra.",
+   "back": "Certo. Exceção da LC 116 (itens 7.02 e 7.05); o resto do serviço é ISS.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1768957",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-009",
+   "conceptId": "dtrib-tec-1831704",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "Cabe à lei complementar prever casos de manutenção de crédito do ICMS em remessas para outro Estado e exportações (art. 155, §2º, XII, f).",
+   "back": "Certo. Você descartou a única alternativa certa.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1831704",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-010",
+   "conceptId": "dtrib-tec-776446",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "As alíquotas internas do ICMS são fixadas por lei estadual; as interestaduais, por resolução do Senado.",
+   "back": "Certo. Senado: iniciativa do PR ou de 1/3 dos senadores, aprovação por maioria absoluta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/776446",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-011",
+   "conceptId": "dtrib-tec-1831705",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "Na venda de SP a consumidor de MS, aplica-se a alíquota interestadual e o diferencial de alíquota cabe ao Estado do destino (MS).",
+   "back": "Certo. O DIFAL é sempre do destino; você o deu à origem.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1831705",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-012",
+   "conceptId": "dtrib-tec-3079701",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "Na venda a consumidor final de outro Estado, quem recolhe o DIFAL é o destinatário se for contribuinte; se não for, o remetente.",
+   "back": "Certo. Art. 155, §2º, VIII.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3079701",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-013",
+   "conceptId": "dtrib-tec-2924845",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "No ICMS monofásico sobre combustíveis derivados de petróleo, o imposto cabe ao Estado onde ocorrer o consumo.",
+   "back": "Certo. Art. 155, §4º, I. Não é o Estado do produtor.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2924845",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-014",
+   "conceptId": "dtrib-tec-2772425",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "Mesmo sem fato gerador de ICMS (transferência de ativo e material de consumo), o Estado pode multar o trânsito sem a nota fiscal exigida pela lei local.",
+   "back": "Certo. Obrigação acessória independe da principal (art. 113, §2º, e 175, p. ú.).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2772425",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-015",
+   "conceptId": "dtrib-tec-1703278",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "A resolução do Senado que fixa alíquotas interestaduais de ICMS pode ser proposta pelo Presidente da República e, aprovada, observa a anterioridade.",
+   "back": "Certo. Não há vício de iniciativa: PR ou 1/3 dos senadores (art. 155, §2º, IV).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1703278",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-016",
+   "conceptId": "dtrib-tec-2223442",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "O Estado fica com 50% do IPVA dos veículos licenciados em seu território; os outros 50% vão aos Municípios.",
+   "back": "Certo. Não 30%: são 50% (art. 158, III).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223442",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-017",
+   "conceptId": "dtrib-tec-1787461",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "No ITCMD causa mortis aplica-se a alíquota vigente na data do óbito, não a da data da escritura do inventário.",
+   "back": "Certo. Súmula 112 do STF. Móveis e ações → Estado do domicílio do falecido; imóveis → Estado da situação.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1787461",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais"
+  },
+  {
+   "id": "tec-dtrib-20261207-018",
+   "conceptId": "dtrib-tec-2848661",
+   "subject": "Direito Tributário",
+   "topic": "ISS, IPTU e ITBI",
+   "front": "Incide ITBI na transmissão de imóvel para integralizar capital de pessoa jurídica que não tem atividade preponderante imobiliária.",
+   "back": "Errado. Imunidade (art. 156, §2º, I), até o valor do capital integralizado (STF, Tema 796).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2848661",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-15"
+   ],
+   "infographic": "revisao-dtrib-aula-15-municipais"
+  },
+  {
+   "id": "tec-dtrib-20261207-019",
+   "conceptId": "dtrib-tec-2223530",
+   "subject": "Direito Tributário",
+   "topic": "ISS, IPTU e ITBI",
+   "front": "Incide ITBI na transmissão de imóvel decorrente de incorporação ou fusão de sociedades.",
+   "back": "Errado. Imune, salvo se a atividade preponderante do adquirente for imobiliária.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223530",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-15"
+   ],
+   "infographic": "revisao-dtrib-aula-15-municipais"
+  },
+  {
+   "id": "tec-dtrib-20261207-020",
+   "conceptId": "dtrib-tec-2991955",
+   "subject": "Direito Tributário",
+   "topic": "ISS, IPTU e ITBI",
+   "front": "Para o STJ, a base do ITBI é o valor declarado da transação, que se presume compatível com o de mercado; ITBI progressivo pelo valor venal é inconstitucional.",
+   "back": "Certo. STJ Tema 1113 e Súmula 656 do STF. O Fisco só afasta o valor declarado por processo administrativo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2991955",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-15"
+   ],
+   "infographic": "revisao-dtrib-aula-15-municipais"
+  },
+  {
+   "id": "tec-dtrib-20261207-021",
+   "conceptId": "dtrib-tec-2452627",
+   "subject": "Direito Tributário",
+   "topic": "Espécies tributárias",
+   "front": "O tributo incide sobre a renda obtida com atividade ilícita (pecunia non olet), pois a ilicitude não integra o fato gerador.",
+   "back": "Certo. O que não pode é o tributo ser sanção de ato ilícito (art. 3º); a interpretação do fato gerador abstrai a validade do ato (art. 118).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2452627",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-00"
+   ],
+   "infographic": "revisao-dtrib-aula-00-especies"
+  },
+  {
+   "id": "tec-dtrib-20261207-022",
+   "conceptId": "dtrib-tec-2773159",
+   "subject": "Direito Tributário",
+   "topic": "Princípios tributários",
+   "front": "Isenção de tributo concedida a servidores públicos em razão da função viola a isonomia tributária.",
+   "back": "Certo. Art. 150, II: vedada distinção em razão de ocupação ou função.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2773159",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-01"
+   ],
+   "infographic": "revisao-dtrib-aula-01-principios"
+  },
+  {
+   "id": "tec-dtrib-20261207-023",
+   "conceptId": "dtrib-tec-251198",
+   "subject": "Direito Tributário",
+   "topic": "Imunidades",
+   "front": "A imunidade recíproca alcança os impostos sobre patrimônio, renda, serviços e consumo dos entes federados.",
+   "back": "Errado. O texto fala só em patrimônio, renda e serviços (art. 150, VI, a).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/251198",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-02"
+   ],
+   "infographic": "revisao-dtrib-aula-02-imunidades"
+  },
+  {
+   "id": "tec-dtrib-20261207-024",
+   "conceptId": "dtrib-tec-2270047",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "O Distrito Federal tem competência cumulativa: institui os impostos estaduais e os municipais.",
+   "back": "Certo. Art. 147 e 155 (não se divide em Municípios).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2270047",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia"
+  },
+  {
+   "id": "tec-dtrib-20261207-025",
+   "conceptId": "dtrib-tec-2305157",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "Em Território Federal não dividido em Municípios, a União institui os impostos estaduais e os municipais.",
+   "back": "Certo. Art. 147.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2305157",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia"
+  },
+  {
+   "id": "tec-dtrib-20261207-026",
+   "conceptId": "dtrib-tec-1705342",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "Em Território Federal dividido em Municípios, a União institui só os impostos estaduais.",
+   "back": "Certo. Os municipais ficam com os Municípios do Território.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1705342",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia"
+  },
+  {
+   "id": "tec-dtrib-20261207-027",
+   "conceptId": "dtrib-tec-1980328",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "Cessadas as causas da guerra, o imposto extraordinário deve ser suprimido imediatamente.",
+   "back": "Errado. Suprimido GRADATIVAMENTE (art. 154, II).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1980328",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia"
+  },
+  {
+   "id": "tec-dtrib-20261207-028",
+   "conceptId": "dtrib-tec-1702870",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "Do produto do imposto residual da União, 20% pertencem aos Estados e ao DF.",
+   "back": "Certo. Art. 157, II.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1702870",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia"
+  },
+  {
+   "id": "tec-dtrib-20261207-029",
+   "conceptId": "dtrib-tec-1071937",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "Cabe à lei complementar dispor sobre conflitos de competência, regular as limitações ao poder de tributar e estabelecer normas gerais.",
+   "back": "Certo. Art. 146, I a III.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1071937",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao"
+  },
+  {
+   "id": "tec-dtrib-20261207-030",
+   "conceptId": "dtrib-tec-573372",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "O adequado tratamento tributário ao ato cooperativo das cooperativas exige lei complementar.",
+   "back": "Certo. Art. 146, III, c. Você marcou lei ordinária.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/573372",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao"
+  },
+  {
+   "id": "tec-dtrib-20261207-031",
+   "conceptId": "dtrib-tec-758662",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "Só a lei pode estabelecer hipóteses de dispensa ou redução de penalidades.",
+   "back": "Certo. Art. 97, VI.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/758662",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao"
+  },
+  {
+   "id": "tec-dtrib-20261207-032",
+   "conceptId": "dtrib-tec-2498178",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "A lei expressamente interpretativa aplica-se a ato pretérito, excluída a penalidade pela infração dos dispositivos interpretados.",
+   "back": "Certo. Art. 106, I.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2498178",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao"
+  },
+  {
+   "id": "tec-dtrib-20261207-033",
+   "conceptId": "dtrib-tec-719762",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "A lei que deixa de definir um ato como infração aplica-se a ato pretérito não definitivamente julgado.",
+   "back": "Certo. Art. 106, II, a. Vale também para fatos futuros, claro.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/719762",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao"
+  },
+  {
+   "id": "tec-dtrib-20261207-034",
+   "conceptId": "dtrib-tec-2223336",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "A multa de ofício mais branda retroage se o processo administrativo terminou, mas o caso ainda pende de julgamento no Judiciário.",
+   "back": "Certo. Não está definitivamente julgado. E analogia não serve para estender parcelamento: a interpretação é literal (art. 111).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223336",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao"
+  },
+  {
+   "id": "tec-dtrib-20261207-035",
+   "conceptId": "dtrib-tec-2848650",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "Para o STF, lei estadual (ordinária ou complementar) pode criar dação em pagamento de bens móveis ou imóveis para extinguir crédito tributário estadual.",
+   "back": "Certo. Você exigiu LC e/ou só imóveis.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2848650",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-20261207-036",
+   "conceptId": "dtrib-tec-1702821",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "Lei estadual ordinária pode instituir a dação em pagamento de bens imóveis para quitar tributos estaduais.",
+   "back": "Certo. Mesmo raciocínio: não exige lei complementar.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1702821",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-20261207-037",
+   "conceptId": "dtrib-tec-3127766",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "O direito de pleitear a restituição do tributo pago indevidamente extingue-se em 5 anos da data do pagamento.",
+   "back": "Certo. Art. 168, I. Juros e multas voltam na proporção, salvo multa por infração formal não prejudicada (art. 167): não é \"sempre\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3127766",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-20261207-038",
+   "conceptId": "dtrib-tec-2231511",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "Para repetir o indébito pago por erro, o contribuinte precisa provar que pagou por erro.",
+   "back": "Errado. Basta mostrar que não havia obrigação; independe de prévio protesto (art. 165).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2231511",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-20261207-039",
+   "conceptId": "dtrib-tec-2223333",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "A confissão de dívida para parcelamento interrompe a prescrição; na execução fiscal, a interrupção se dá pelo despacho que ordena a citação.",
+   "back": "Certo. Art. 174, p. ú., I e IV. Não é a citação em si.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223333",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-20261207-040",
+   "conceptId": "dtrib-tec-1896370",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "O pagamento do tributo devido (com juros) é condição para a denúncia espontânea excluir a responsabilidade do infrator.",
+   "back": "Certo. Art. 138. Restituição do indébito não exige prévio protesto.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1896370",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-20261207-041",
+   "conceptId": "dtrib-tec-955933",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "A consignação em pagamento é via adequada quando há dúvida sobre qual ente pode exigir o mesmo tributo sobre o mesmo fato gerador.",
+   "back": "Certo. Art. 164, III.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/955933",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-20261207-042",
+   "conceptId": "dtrib-tec-1813456",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "É compatível com o CTN lei municipal que obriga corretores e registradores de imóveis a informar vendas ao Fisco, permite compartilhar dados com União e Estados e prevê força contra quem resiste à fiscalização.",
+   "back": "Certo. Arts. 197, 199 e 200.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1813456",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao"
+  },
+  {
+   "id": "tec-dtrib-20261207-043",
+   "conceptId": "dtrib-tec-1790333",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "Intimados por escrito, leiloeiros e corretores devem informar ao Fisco sobre bens e negócios de terceiros, salvo o protegido por sigilo legal.",
+   "back": "Certo. Art. 197.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1790333",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao"
+  },
+  {
+   "id": "tec-dtrib-20261207-044",
+   "conceptId": "dtrib-tec-776451",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "A permuta de informações entre a Fazenda federal e as estaduais depende de lei ou convênio e pode incluir informações sigilosas.",
+   "back": "Certo. Art. 199. Você restringiu às não sigilosas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/776451",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao"
+  },
+  {
+   "id": "tec-dtrib-20261207-045",
+   "conceptId": "dtrib-tec-1626299",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "A CDA deve indicar o dispositivo de lei em que o crédito se funda; citar só o decreto a torna irregular.",
+   "back": "Certo. Art. 202, III, e 203.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1626299",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao"
+  },
+  {
+   "id": "tec-dtrib-20261207-046",
+   "conceptId": "dtrib-tec-573393",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "Constitui dívida ativa tributária todo crédito da Fazenda Pública inscrito após esgotado o prazo de pagamento.",
+   "back": "Errado. Só o crédito de natureza tributária (art. 201). A CDA pode ser substituída até a decisão de 1ª instância, sem mudar o sujeito passivo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/573393",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao"
+  },
+  {
+   "id": "tec-dtrib-20261207-047",
+   "conceptId": "dtrib-tec-413339",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "A dívida regularmente inscrita goza de presunção absoluta de certeza e liquidez.",
+   "back": "Errado. Presunção RELATIVA, que admite prova em contrário (art. 204). Ela tem efeito de prova pré-constituída, mas a inscrição não constitui o crédito.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/413339",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao"
+  },
+  {
+   "id": "tec-dtrib-20261207-048",
+   "conceptId": "dtrib-tec-394127",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "Débito com recurso administrativo pendente dá direito a certidão positiva com efeito de negativa, sem precisar pagar.",
+   "back": "Certo. Exigibilidade suspensa (art. 151, III, e 206).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/394127",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao"
+  },
+  {
+   "id": "tec-dtrib-20261207-049",
+   "conceptId": "dtrib-tec-3172571",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "Não se admitem benefícios fiscais de IBS e CBS além dos previstos no próprio texto constitucional.",
+   "back": "Certo. Art. 156-A, §1º, X.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3172571",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-dtrib-20261207-050",
+   "conceptId": "dtrib-tec-3195388",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "Cada ente fixa sua alíquota própria de IBS por lei específica; aplica-se a soma das alíquotas do Estado e do Município de destino.",
+   "back": "Certo. Destino, não origem (art. 156-A, §1º, V e VII).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195388",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-dtrib-20261207-051",
+   "conceptId": "dtrib-tec-3228254",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "Apesar da não cumulatividade, a própria EC 132 previu incidência monofásica (ex.: combustíveis).",
+   "back": "Certo. Regimes específicos do art. 156-A, §6º.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3228254",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-dtrib-20261207-052",
+   "conceptId": "dtrib-tec-2991953",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "A EC 132 suprime o ISS (não o ITBI), e o IBS incidirá inclusive sobre operações com bens imóveis.",
+   "back": "Certo. O ITBI continua municipal.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2991953",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-dtrib-20261207-053",
+   "conceptId": "dtrib-tec-3271610",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "O presidente do Comitê Gestor do IBS deve ser escolhido entre integrantes das carreiras da administração tributária.",
+   "back": "Errado. A exigência é de notórios conhecimentos de administração tributária.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3271610",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-dtrib-20261207-054",
+   "conceptId": "dtrib-tec-2973020",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "A reforma tributária extingue o IPI, o ICMS e o ISS.",
+   "back": "Errado. O IPI não é extinto: tem alíquota zero, mantida a incidência sobre produtos com industrialização incentivada na ZFM.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2973020",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-dtrib-20261207-055",
+   "conceptId": "dtrib-tec-3228244",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "O Imposto Seletivo pode ter o mesmo fato gerador e base de outros tributos, e Estados podem manter contribuição transitória sobre produtos primários e semielaborados.",
+   "back": "Certo. Errado seria dizer que o IPI vai a zero em todo o país.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3228244",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  }
+ ]
+}
