@@ -1,0 +1,1839 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-metas32-33-20261207",
+ "source": "Erros do Tec das metas 32 e 33 (07/12/2026)",
+ "cards": [
+  {
+   "id": "tec-metas32-33-20261207-001",
+   "conceptId": "tec-metas32-33-20261207:305871",
+   "subject": "Direito Constitucional",
+   "topic": "Espécies normativas",
+   "front": "Qual espécie normativa disciplina: (a) consolidação das leis; (b) criar/extinguir órgão; (c) extinguir cargo vago; (d) delegar legislação ao PR?",
+   "back": "(a) Lei complementar (art. 59, p. ú.) · (b) lei de iniciativa privativa do PR (art. 61, §1º, II, e) · (c) decreto autônomo (art. 84, VI, b) · (d) resolução do Congresso (art. 68, §2º).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/305871",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo"
+  },
+  {
+   "id": "tec-metas32-33-20261207-002",
+   "conceptId": "tec-metas32-33-20261207:256824",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda à Constituição",
+   "front": "A matéria de PEC rejeitada pode ser objeto de nova proposta no mesmo ano civil da rejeição.",
+   "back": "Certo. O que a CF veda é a mesma SESSÃO LEGISLATIVA (art. 60, §5º). Rejeitada em janeiro, por exemplo, pode voltar a partir de 2 de fevereiro.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/256824",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-metas32-33-20261207-003",
+   "conceptId": "tec-metas32-33-20261207:573018",
+   "subject": "Direito Constitucional",
+   "topic": "Iniciativa reservada",
+   "front": "Lei estadual de iniciativa parlamentar trata de: regime disciplinar dos servidores; vedação ao nepotismo; revisão anual da remuneração pela inflação. Quais artigos são inconstitucionais?",
+   "back": "Regime disciplinar (iniciativa do Governador) e revisão anual vinculada à inflação (iniciativa do Executivo e vinculação vedada). Regras contra o nepotismo podem vir do Legislativo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/573018",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo"
+  },
+  {
+   "id": "tec-metas32-33-20261207-004",
+   "conceptId": "tec-metas32-33-20261207:2687847",
+   "subject": "Direito Constitucional",
+   "topic": "Medidas Provisórias",
+   "front": "Medida provisória pode dispor sobre emissão e resgate de títulos da dívida pública, desde que haja relevância e urgência.",
+   "back": "Errado. É matéria de lei complementar (art. 163), vedada à MP (art. 62, §1º, III). Partido com representação só no Senado tem legitimidade para ADI.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2687847",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-005",
+   "conceptId": "tec-metas32-33-20261207:2687845",
+   "subject": "Direito Constitucional",
+   "topic": "Tribunal de Contas",
+   "front": "A Constituição Estadual pode permitir que a Assembleia reveja decisões do TCE que neguem registro de admissão de pessoal.",
+   "back": "Errado. É atribuição constitucional do Tribunal de Contas e suas decisões têm caráter impositivo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2687845",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-006",
+   "conceptId": "tec-metas32-33-20261207:1712449",
+   "subject": "Direito Constitucional",
+   "topic": "Tribunal de Contas",
+   "front": "Todas as nomeações feitas pelo Prefeito, inclusive para cargos em comissão, têm a legalidade apreciada pelo Tribunal de Contas para registro.",
+   "back": "Errado. Registro de admissão exclui as nomeações para cargo de provimento em comissão (art. 71, III). Só as de cargo efetivo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1712449",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-007",
+   "conceptId": "tec-metas32-33-20261207:632260",
+   "subject": "Direito Constitucional",
+   "topic": "Tribunal de Contas",
+   "front": "O TCU julga anualmente as contas prestadas pelo Presidente da República.",
+   "back": "Errado. O TCU APRECIA, mediante parecer prévio em 60 dias (art. 71, I); quem JULGA é o Congresso (art. 49, IX). O TCU julga as contas dos administradores.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/632260",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-008",
+   "conceptId": "tec-metas32-33-20261207:289899",
+   "subject": "Direito Constitucional",
+   "topic": "Tribunal de Contas",
+   "front": "Município recebe participação no resultado da exploração de gás natural. Quem fiscaliza a aplicação desses recursos?",
+   "back": "O Tribunal de Contas do Estado: a receita é originária do próprio Município, só repassada pela União (STF). Verba federal por convênio é que vai ao TCU.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/289899",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu"
+  },
+  {
+   "id": "tec-metas32-33-20261207-009",
+   "conceptId": "tec-metas32-33-20261207:150524",
+   "subject": "Direito Constitucional",
+   "topic": "Tribunal de Contas",
+   "front": "É atribuição do Tribunal de Contas certificar a regularidade da receita e da despesa da administração direta e indireta.",
+   "back": "Errado (FCC/TCE-RJ). Cabem ao TC: parecer prévio sobre as contas do Governador e julgar as contas de quem causou prejuízo ao erário.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/150524",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-010",
+   "conceptId": "tec-metas32-33-20261207:187892",
+   "subject": "Direito Constitucional",
+   "topic": "Presidente e Vice",
+   "front": "Em que caso o Vice SUBSTITUI o Presidente: recebimento da denúncia pelo STF ou condenação pelo Senado?",
+   "back": "Recebimento da denúncia por crime comum (suspensão = impedimento temporário). A condenação pelo Senado gera vaga, ou seja, sucessão.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/187892",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo"
+  },
+  {
+   "id": "tec-metas32-33-20261207-011",
+   "conceptId": "tec-metas32-33-20261207:188011",
+   "subject": "Direito Constitucional",
+   "topic": "Atribuições do Presidente",
+   "front": "Compete ao PR conceder indulto, desde que ouvidos os órgãos especializados.",
+   "back": "Errado. A CF diz \"com audiência, SE NECESSÁRIO, dos órgãos instituídos em lei\" (art. 84, XII). Alterar por decreto a estrutura de órgãos (sem despesa) é decreto autônomo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/188011",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-012",
+   "conceptId": "tec-metas32-33-20261207:188271",
+   "subject": "Direito Constitucional",
+   "topic": "Responsabilidade do Presidente",
+   "front": "A acusação contra o PR, em crime comum ou de responsabilidade, deve ser admitida por 2/3 do Congresso Nacional.",
+   "back": "Errado. Por 2/3 da CÂMARA dos Deputados (art. 86).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/188271",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-013",
+   "conceptId": "tec-metas32-33-20261207:283537",
+   "subject": "Direito Constitucional",
+   "topic": "Súmula vinculante 13",
+   "front": "Prefeito nomeia a esposa Secretária de Saúde e o irmão dela para cargo em comissão em outra Secretaria. O que viola a SV 13?",
+   "back": "Só a nomeação do cunhado (afinidade de 2º grau) em cargo em comissão. Secretário é cargo político: em regra fora da SV 13.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/283537",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15"
+  },
+  {
+   "id": "tec-metas32-33-20261207-014",
+   "conceptId": "tec-metas32-33-20261207:283543",
+   "subject": "Direito Constitucional",
+   "topic": "Súmula vinculante",
+   "front": "O Tribunal de Contas do Município pode propor ao STF a edição de súmula vinculante, mas não a revisão.",
+   "back": "Errado. Tribunal de Contas não é legitimado para editar, revisar nem cancelar SV (Lei 11.417/2006, art. 3º).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/283543",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-015",
+   "conceptId": "tec-metas32-33-20261207:386308",
+   "subject": "Direito Constitucional",
+   "topic": "CNJ",
+   "front": "Embora a CF o insira entre os órgãos do Judiciário, o CNJ tem atribuições só administrativas e disciplinares e submete-se ao controle do STF.",
+   "back": "Certo. O CNJ não tem função jurisdicional, não alcança o STF e seus atos são questionados no STF (art. 102, I, r).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/386308",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-metas32-33-20261207-016",
+   "conceptId": "tec-metas32-33-20261207:534923",
+   "subject": "Direito Constitucional",
+   "topic": "STJ: competência originária",
+   "front": "Membros do TCU e dos TCEs que cometam crimes comuns são julgados originariamente pelo STJ.",
+   "back": "Errado. Membros do TCU → STF (art. 102, I, c). Conselheiros de TCE, TCDF e TCM → STJ (art. 105, I, a).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/534923",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-017",
+   "conceptId": "tec-metas32-33-20261207:194688",
+   "subject": "Direito Constitucional",
+   "topic": "Composição do STJ",
+   "front": "Comporão o STJ, na proporção de um quinto, advogados e membros do MP.",
+   "back": "Errado. No STJ é UM TERÇO, dividido em partes iguais entre advogados e MP (art. 104). O quinto é dos TRFs e TJs.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/194688",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-018",
+   "conceptId": "tec-metas32-33-20261207:2346710",
+   "subject": "Direito Constitucional",
+   "topic": "Justiça Federal",
+   "front": "Organismo internacional processa um Município brasileiro. Quem julga e qual o recurso?",
+   "back": "Juiz federal (art. 109, II), com recurso ordinário ao STJ (art. 105, II, c), de fundamentação livre. Contra União, Estado ou DF seria o STF originariamente.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2346710",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15"
+  },
+  {
+   "id": "tec-metas32-33-20261207-019",
+   "conceptId": "tec-metas32-33-20261207:1812866",
+   "subject": "Direito Constitucional",
+   "topic": "Foro do Prefeito",
+   "front": "Prefeito desvia verba federal (crime federal). Quem o julga originariamente?",
+   "back": "O TRF (Súmula 702 do STF). Crime estadual → TJ; eleitoral → TRE.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1812866",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15"
+  },
+  {
+   "id": "tec-metas32-33-20261207-020",
+   "conceptId": "tec-metas32-33-20261207:283447",
+   "subject": "Direito Constitucional",
+   "topic": "Ministério Público",
+   "front": "O MP é responsável, privativamente, pela defesa dos direitos sociais e individuais indisponíveis em juízo.",
+   "back": "Errado. Não é privativa. O MP é instituição permanente incumbida da defesa da ordem jurídica, do regime democrático e desses interesses, com autonomia funcional e administrativa.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/283447",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-15"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-021",
+   "conceptId": "tec-metas32-33-20261207:279730",
+   "subject": "Direito Constitucional",
+   "topic": "Ministério Público",
+   "front": "O MP estadual só pode responsabilizar gestores condenados pelo TC se provocado pelo MP de Contas.",
+   "back": "Errado. Não depende de provocação. O MP intervém nos processos em que sua presença é obrigatória e sempre que cabível, em qualquer fase ou grau.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/279730",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-15"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-022",
+   "conceptId": "tec-metas32-33-20261207:2722829",
+   "subject": "Direito Constitucional",
+   "topic": "MP de Contas",
+   "front": "O MP junto ao Tribunal de Contas pode impetrar mandado de segurança contra acórdão do próprio Tribunal em que atua.",
+   "back": "Errado (STF). E o PGR do MPU não é escolhido em lista tríplice: o PR nomeia após aprovação do Senado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2722829",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-15"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-023",
+   "conceptId": "tec-metas32-33-20261207:534795",
+   "subject": "Direito Constitucional",
+   "topic": "Advocacia Pública",
+   "front": "Procuradores do Estado e defensores públicos têm garantia de inamovibilidade.",
+   "back": "Errado. Só os defensores têm inamovibilidade (art. 134, §1º). Procuradores têm estabilidade após 3 anos.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/534795",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-15"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-024",
+   "conceptId": "tec-metas32-33-20261207:2774243",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE: lucro bruto",
+   "front": "Compra de 50.000 + frete 1.000 + seguro 3.000; vende metade por 100.000 a prazo; inadimplência estimada 4%. Lucro bruto?",
+   "back": "Custo 54.000; CMV 27.000; LB = 73.000. A estimativa de perda (PECLD) é despesa de vendas e não reduz o lucro bruto.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2774243",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-05",
+    "CTBGA-AULA-06"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-025",
+   "conceptId": "tec-metas32-33-20261207:2843228",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Ajustes de fim de período",
+   "front": "Roteiro dos ajustes do mês antes de apurar o lucro (Alfa Ltda.)",
+   "back": "Receita antecipada realizada (+) · seguro do mês · material = saldo − contagem · depreciação · juros do empréstimo · salários do mês a pagar. No caso: 23.000 − 16.220 = 6.780.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2843228",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-05",
+    "CTBGA-AULA-06"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-026",
+   "conceptId": "tec-metas32-33-20261207:3047385",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE: custos e despesas",
+   "front": "Custos e despesas operacionais: CMV 400; administrativas 60; vendas 40; marketing 30; outras 20. Total?",
+   "back": "550 mil (CMV + todas as despesas operacionais).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3047385",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-06"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-027",
+   "conceptId": "tec-metas32-33-20261207:3043697",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE: receita líquida",
+   "front": "Receita bruta 60.000, sem devoluções, sem tributos, CMV 25.000. Receita líquida?",
+   "back": "60.000. Receita líquida = bruta − devoluções, abatimentos e tributos sobre vendas. CMV e despesas vêm depois.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3043697",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-06"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-028",
+   "conceptId": "tec-metas32-33-20261207:2893604",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE: classificação de despesas",
+   "front": "Marketing, honorários da administração, material de escritório e provisão para contingências: quais são despesas administrativas?",
+   "back": "Honorários da administração, material de escritório e provisões para contingências. Marketing e propaganda são despesas de vendas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2893604",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-06"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-029",
+   "conceptId": "tec-metas32-33-20261207:2638616",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE: apresentação",
+   "front": "Na DRE, as receitas de juros devem ser segregadas das demais receitas.",
+   "back": "Certo (CPC 26, item 82: receitas de juros pelo método dos juros efetivos em linha própria).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2638616",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-06"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-metas32-33-20261207-030",
+   "conceptId": "tec-metas32-33-20261207:2915622",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "BP: realizável a longo prazo",
+   "front": "Clientes 50.000; partes relacionadas operacionais 45.000; partes relacionadas NÃO operacionais 30.000, todos para março. AC e RLP?",
+   "back": "AC 95.000; RLP 30.000. Crédito não operacional com coligadas, controladas, diretores e acionistas vai ao RLP qualquer que seja o prazo (art. 179, II).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2915622",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-031",
+   "conceptId": "tec-metas32-33-20261207:2777028",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "BP: grupos",
+   "front": "A Lei 11.638/2007 mudou o nome do grupo \"realizável a longo prazo\" para \"ativo não circulante\".",
+   "back": "Errado. O ANC (Lei 11.941/2009) é um grupo que CONTÉM o RLP, investimentos, imobilizado e intangível. O RLP continua existindo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2777028",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-032",
+   "conceptId": "tec-metas32-33-20261207:2590413",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "BP: realizável a longo prazo",
+   "front": "Empréstimos a coligadas vão para o ativo circulante se o recebimento ocorrer em até 12 meses.",
+   "back": "Errado. Vão para o RLP qualquer que seja o prazo (art. 179, II).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2590413",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-033",
+   "conceptId": "tec-metas32-33-20261207:2371656",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "BP: ativo circulante",
+   "front": "Caixa 100.000; compra computador 12.000 à vista; estoque 30.000 à vista; despesas 25.000 a pagar. AC?",
+   "back": "88.000 (caixa 58.000 + estoque 30.000). Computador é imobilizado; despesa a pagar é passivo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2371656",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-034",
+   "conceptId": "tec-metas32-33-20261207:3149875",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "BP: efeitos de transações",
+   "front": "Só Paz: AC 109.200; vende a prazo 36.000 (custo 10.200); compra 25.000 + 5.000 de gastos a prazo; integraliza 12.000; paga fornecedor 15.000. AC final?",
+   "back": "109.200 + 36.000 − 10.200 + 30.000 + 12.000 − 15.000 = 162.000.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3149875",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-035",
+   "conceptId": "tec-metas32-33-20261207:3257507",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "BP: classificação de ações",
+   "front": "Ações compradas sem intenção de permanência e sem negociação de curto prazo definida: onde ficam no BP (FGV)?",
+   "back": "No realizável a longo prazo. \"Investimentos\" exige intenção de permanência.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3257507",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre"
+  },
+  {
+   "id": "tec-metas32-33-20261207-036",
+   "conceptId": "tec-metas32-33-20261207:2968949",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reserva legal",
+   "front": "LL 8.000.000; capital 3.000.000; reserva legal atual 250.000. Quanto constituir de reserva legal?",
+   "back": "5% = 400.000, mas o teto é 20% do capital (600.000) e já há 250.000 → 350.000.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2968949",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-037",
+   "conceptId": "tec-metas32-33-20261207:2875969",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reservas de lucros",
+   "front": "Qual reserva de lucros é a única obrigatória e qual a sua finalidade?",
+   "back": "A reserva legal: assegurar a integridade do CAPITAL SOCIAL. A de lucros a realizar é facultativa (\"poderá\").",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2875969",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-038",
+   "conceptId": "tec-metas32-33-20261207:3195200",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reservas estatutárias",
+   "front": "As reservas estatutárias podem restringir o pagamento do dividendo obrigatório.",
+   "back": "Errado (art. 198).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195200",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-039",
+   "conceptId": "tec-metas32-33-20261207:3220276",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reserva legal",
+   "front": "A reserva legal tem por fim assegurar a integridade do patrimônio líquido.",
+   "back": "Errado. Do CAPITAL SOCIAL (art. 193, §2º); só compensa prejuízos ou aumenta o capital.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3220276",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-040",
+   "conceptId": "tec-metas32-33-20261207:719090",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reserva legal",
+   "front": "A companhia pode deixar de constituir a reserva legal quando ela, somada às reservas de capital, exceder 20% do capital.",
+   "back": "Errado. É 30% (art. 193, §1º). O limite máximo da própria reserva legal é que é 20%.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/719090",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-041",
+   "conceptId": "tec-metas32-33-20261207:879954",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reservas de capital",
+   "front": "Quais contas formam as reservas de capital?",
+   "back": "Ágio na emissão de ações, produto da alienação de partes beneficiárias e de bônus de subscrição (art. 182, §1º). Legal, estatutária, contingências e retenção são reservas de lucros.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/879954",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-042",
+   "conceptId": "tec-metas32-33-20261207:2638627",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DMPL",
+   "front": "A DMPL deve evidenciar os dividendos totais e o valor dos dividendos por ação.",
+   "back": "Errado. Esses valores podem ir na DMPL OU nas notas explicativas (CPC 26, item 107).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2638627",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-10"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-043",
+   "conceptId": "tec-metas32-33-20261207:1130529",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DMPL: mutações",
+   "front": "Exemplo de mutação INTERNA do PL?",
+   "back": "Aumento (integralização) de capital com reservas de lucros: muda a composição, não o total. Integralização em dinheiro é mutação externa.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1130529",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-10"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-044",
+   "conceptId": "tec-metas32-33-20261207:3228137",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Dividendos a receber",
+   "front": "Dividendos a receber reconhecidos antes da declaração pela investida: quais?",
+   "back": "Só os mínimos obrigatórios (a investida já os tem como passivo). Os adicionais ficam no PL até a aprovação.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3228137",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-045",
+   "conceptId": "tec-metas32-33-20261207:2769121",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Dividendo obrigatório",
+   "front": "Prejuízo acumulado 20.000; LL 80.000; contingência 20%; estatuto: 50% do lucro ajustado. Dividendo?",
+   "back": "Base 60.000 → legal 3.000 → contingência 12.000 → ajustado 45.000 → dividendo 22.500. Compense o prejuízo primeiro.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2769121",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-046",
+   "conceptId": "tec-metas32-33-20261207:1121066",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Dividendo obrigatório",
+   "front": "LL 200.000; legal 10.000; estatutária 5.000; expansão 5.000; estatuto omisso. Dividendo obrigatório?",
+   "back": "(200.000 − 10.000) × 50% = 95.000. Só legal e contingências reduzem a base (art. 202).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1121066",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-047",
+   "conceptId": "tec-metas32-33-20261207:2924737",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reserva de lucros a realizar",
+   "front": "A reserva de lucros a realizar \"deverá\" ou \"poderá\" ser constituída?",
+   "back": "PODERÁ, no exercício em que o dividendo obrigatório superar a parcela realizada do lucro (art. 197).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2924737",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-08",
+    "CTBGA-AULA-17"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10"
+  },
+  {
+   "id": "tec-metas32-33-20261207-048",
+   "conceptId": "tec-metas32-33-20261207:3114175",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DMPL (CPC 26)",
+   "front": "A DMPL apresenta o resultado abrangente do período com os montantes dos controladores e dos não controladores apresentados conjuntamente.",
+   "back": "Errado. SEPARADAMENTE (CPC 26, item 106). Efeitos retrospectivos e conciliação de cada componente estão certos.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3114175",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-049",
+   "conceptId": "tec-metas32-33-20261207:2949360",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: métodos",
+   "front": "Venda a prazo de 400.000, a receber no ano seguinte: aparece na DFC direta, indireta, ambas ou nenhuma?",
+   "back": "Só na indireta (está no lucro e é anulada pelo aumento de clientes). Na direta não há caixa.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2949360",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-050",
+   "conceptId": "tec-metas32-33-20261207:3118798",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: venda de imobilizado",
+   "front": "Equipamento: custo 213.000, depreciação 114.000, vendido à vista por 111.000. Como aparece na DFC indireta?",
+   "back": "Deduz o ganho de 12.000 do lucro e registra entrada de 111.000 em atividades de INVESTIMENTO.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3118798",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-051",
+   "conceptId": "tec-metas32-33-20261207:2163361",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: método indireto",
+   "front": "Roteiro do FCO pelo método indireto.",
+   "back": "LL + despesas sem caixa (depreciação, juros não pagos) − ganhos (venda de imóvel) ± variações: ativo operacional ↑ subtrai, ↓ soma; passivo operacional ↑ soma, ↓ subtrai. Dividendos e empréstimos ficam fora. Compra e Vende: 216.000.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2163361",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-052",
+   "conceptId": "tec-metas32-33-20261207:3093568",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: método indireto",
+   "front": "Prejuízo 4.000; depreciação 18.000; estoque caiu 150.000; salários a pagar +12.000; empréstimos +80.000. FCO?",
+   "back": "−4.000 + 18.000 + 150.000 + 12.000 = 176.000. Empréstimo é financiamento.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3093568",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-053",
+   "conceptId": "tec-metas32-33-20261207:1975515",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: classificação",
+   "front": "Juros recebidos de aplicações: em que atividade da DFC?",
+   "back": "Operacional ou investimento (CPC 03, item 33).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1975515",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-054",
+   "conceptId": "tec-metas32-33-20261207:671503",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: ajustes ao lucro",
+   "front": "Depreciação 8.000; terreno de 15.000 vendido por 12.000; PECLD 500. Total dos ajustes ao lucro (indireto)?",
+   "back": "8.000 + 3.000 (perda) + 500 = 11.500.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/671503",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-055",
+   "conceptId": "tec-metas32-33-20261207:699415",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: classificação",
+   "front": "Computador comprado metade à vista e metade no ano seguinte: classificação na DFC de cada ano?",
+   "back": "Ano 1: investimento (parte à vista). Ano 2: financiamento (pagamento do saldo financiado).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/699415",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-056",
+   "conceptId": "tec-metas32-33-20261207:2722933",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: equivalentes de caixa",
+   "front": "Equivalentes de caixa são aplicações de curto ou médio prazo, de liquidez acima da média.",
+   "back": "Errado. Curto prazo, alta liquidez, prontamente conversíveis em montante conhecido, risco insignificante.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2722933",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-057",
+   "conceptId": "tec-metas32-33-20261207:2154061",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DVA",
+   "front": "DVA: receita bruta 7.000.000; compras 3.750.000 (com 350.000 de tributo recuperável); depreciação 300.000. VA a distribuir?",
+   "back": "7.000.000 − 3.750.000 − 300.000 = 2.950.000. Na DVA, os insumos incluem os tributos recuperáveis.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2154061",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-13"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-058",
+   "conceptId": "tec-metas32-33-20261207:2013506",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Notas explicativas (CPC 26)",
+   "front": "Divulgação de fontes de incerteza nas estimativas é dispensada para ativos mensurados como?",
+   "back": "A valor justo com base em preço cotado em mercado ativo para ativo idêntico (CPC 26, item 128).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2013506",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-059",
+   "conceptId": "tec-metas32-33-20261207:1414282",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Demonstrações obrigatórias",
+   "front": "As notas explicativas, por serem complementares, são dispensáveis para microempresas.",
+   "back": "Errado. Notas são parte obrigatória do conjunto. Pela NBC TG, a DLPA não está no rol obrigatório (pode vir na DMPL).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1414282",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-060",
+   "conceptId": "tec-metas32-33-20261207:655290",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC: lucro ajustado",
+   "front": "Lucro líquido ajustado (indireto, antes do capital circulante): o que soma e o que subtrai?",
+   "back": "Soma despesas sem caixa (depreciação, amortização, perdas, equivalência negativa); subtrai receitas sem caixa (equivalência positiva, ganho na venda de ativo).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/655290",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-12-13"
+  },
+  {
+   "id": "tec-metas32-33-20261207-061",
+   "conceptId": "tec-metas32-33-20261207:2890218",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Estoques: custo",
+   "front": "100 copos a 20 + frete 170 + seguro 200 + embalagens 80; 5 quebraram. Custo unitário?",
+   "back": "2.450 ÷ 100 = 24,50. As unidades quebradas são perda do período; não encarecem as demais.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2890218",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-18"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques"
+  },
+  {
+   "id": "tec-metas32-33-20261207-062",
+   "conceptId": "tec-metas32-33-20261207:3176884",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Estoques: divulgação",
+   "front": "O CPC 16 exige divulgar: valor reconhecido como despesa; valor escriturado; políticas e critérios de valoração?",
+   "back": "Sim, os três (item 36).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3176884",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-18"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques"
+  },
+  {
+   "id": "tec-metas32-33-20261207-063",
+   "conceptId": "tec-metas32-33-20261207:1041035",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Estoques: VRL",
+   "front": "Estoque avaliado pelo valor realizável líquido indica que o investimento é plenamente recuperável.",
+   "back": "Errado. Indica que o custo NÃO era recuperável e o estoque foi reduzido ao VRL.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1041035",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-18"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-064",
+   "conceptId": "tec-metas32-33-20261207:866960",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CMV",
+   "front": "Fornecedor 431.250 + seguro 30.000 + frete 20.250; recuperáveis 33.750; não recuperáveis 24.000; abatimentos 45.000; EI 150.000; EF 112.500. CMV?",
+   "back": "Compras líquidas 402.750 → CMV = 150.000 + 402.750 − 112.500 = 440.250. Tributo não recuperável fica no custo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/866960",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-07",
+    "CTBGA-AULA-14"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques"
+  },
+  {
+   "id": "tec-metas32-33-20261207-065",
+   "conceptId": "tec-metas32-33-20261207:710318",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "ICMS",
+   "front": "Compra 200.000 e venda 160.000, ICMS 18%. Saldo de ICMS?",
+   "back": "Crédito 36.000 − débito 28.800 = ICMS A RECUPERAR 7.200.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/710318",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-07"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques"
+  },
+  {
+   "id": "tec-metas32-33-20261207-066",
+   "conceptId": "tec-metas32-33-20261207:2890235",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Ações em tesouraria",
+   "front": "Venda de ações em tesouraria recebendo imobilizado: em quais demonstrações aparece?",
+   "back": "Só na DMPL. Não é resultado (DRE) e não houve caixa (DFC).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2890235",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques"
+  },
+  {
+   "id": "tec-metas32-33-20261207-067",
+   "conceptId": "tec-metas32-33-20261207:2877286",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Resultado abrangente",
+   "front": "Ganhos e perdas no desreconhecimento de ativos financeiros ao custo amortizado são outros resultados abrangentes.",
+   "back": "Errado. Vão para o resultado (DRE).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2877286",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-068",
+   "conceptId": "tec-metas32-33-20261207:2890236",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Notas explicativas",
+   "front": "Qual nota se liga diretamente a item do BP: despesas por natureza ou teste de impairment?",
+   "back": "Teste de impairment (ativos). Despesas por natureza é da DRE.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2890236",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques"
+  },
+  {
+   "id": "tec-metas32-33-20261207-069",
+   "conceptId": "tec-metas32-33-20261207:3236565",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Passivo circulante",
+   "front": "Qual passivo nunca é classificado como circulante?",
+   "back": "IR e CS diferidos (CPC 26, item 56).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3236565",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques"
+  },
+  {
+   "id": "tec-metas32-33-20261207-070",
+   "conceptId": "tec-metas32-33-20261207:3048115",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00: relevância",
+   "front": "O que a informação precisa ter para ser relevante?",
+   "back": "Valor preditivo, confirmatório ou ambos (e materialidade é aspecto da relevância).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3048115",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-15"
+   ],
+   "infographic": "revisao-ctbga-aulas-15-17-cpc00"
+  },
+  {
+   "id": "tec-metas32-33-20261207-071",
+   "conceptId": "tec-metas32-33-20261207:1990325",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Efeito de erros",
+   "front": "Vendeu todo o estoque, mas baixou só metade. Efeito nas demonstrações?",
+   "back": "CMV subavaliado → lucro, IR, PL e ativo superavaliados.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1990325",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-16",
+    "CTBGA-AULA-17"
+   ],
+   "infographic": "revisao-ctbga-aulas-15-17-cpc00"
+  },
+  {
+   "id": "tec-metas32-33-20261207-072",
+   "conceptId": "tec-metas32-33-20261207:1990322",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE: venda de imobilizado",
+   "front": "Receita na venda de máquina: onde na DRE?",
+   "back": "Outras receitas operacionais. Não existe mais \"receita não operacional\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1990322",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-17"
+   ],
+   "infographic": "revisao-ctbga-aulas-15-17-cpc00"
+  },
+  {
+   "id": "tec-metas32-33-20261207-073",
+   "conceptId": "tec-metas32-33-20261207:2823704",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: compra vantajosa",
+   "front": "15% comprados por 280.000; PL da investida 2.000.000; lucro 480.000; dividendos 25%. Investimento no fim do ano?",
+   "back": "15% × 2.000.000 = 300.000 > 280.000 → ganho 20.000 (compra vantajosa). 300.000 + 72.000 − 18.000 = 354.000.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2823704",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-074",
+   "conceptId": "tec-metas32-33-20261207:1821281",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: compra vantajosa",
+   "front": "80% comprados por 40 mi; valor justo líquido da investida 60 mi. Efeito na data?",
+   "back": "80% × 60 = 48 mi > 40 → ganho de 8 mi no resultado (compra vantajosa).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1821281",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-075",
+   "conceptId": "tec-metas32-33-20261207:2815945",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: lucro não realizado",
+   "front": "Controlada (100%) vende estoque à controladora com lucro de 1.000; a controladora revende 80%. Investimento inicial 6.000?",
+   "back": "6.000 + 1.000 − 200 (lucro ainda no estoque) = 6.800.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2815945",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-076",
+   "conceptId": "tec-metas32-33-20261207:2369059",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: lucro não realizado",
+   "front": "Coligada (40%), PL 100.000, vendeu terreno à investidora com lucro de 20.000. Valor pela equivalência?",
+   "back": "40.000 − 40% × 20.000 = 32.000.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2369059",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-077",
+   "conceptId": "tec-metas32-33-20261207:2709583",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: realização",
+   "front": "Controladora vendeu terreno (custo 45.000) à controlada por 60.000; no ano seguinte a controlada o vende por 70.000. Efeito no lucro da controladora nesse mês?",
+   "back": "Realiza os 15.000 eliminados + equivalência sobre o lucro de 10.000 da controlada = 25.000.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2709583",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-078",
+   "conceptId": "tec-metas32-33-20261207:1703396",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: prejuízos",
+   "front": "Parte da investidora no prejuízo supera o investimento e ela não tem obrigação de cobrir passivos. O que lançar?",
+   "back": "Reconhece a perda só até zerar o investimento. Sem provisão para passivo a descoberto.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1703396",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-079",
+   "conceptId": "tec-metas32-33-20261207:2769540",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: influência significativa",
+   "front": "Presunção de influência significativa (20%): calcula-se sobre o PL ou sobre o capital?",
+   "back": "Sobre o capital votante (ações). Ex.: 6.000 em capital de 36.000 = 16,7% → não presume.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2769540",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-080",
+   "conceptId": "tec-metas32-33-20261207:1504047",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Equivalência e lucro real",
+   "front": "Os ganhos de equivalência patrimonial devem ser adicionados na apuração do lucro real.",
+   "back": "Errado. Equivalência positiva é EXCLUÍDA (negativa é adicionada). Dividendos de investimento no MEP reduzem o investimento; não são receita.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1504047",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-081",
+   "conceptId": "tec-metas32-33-20261207:2558385",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Transações sob controle comum",
+   "front": "Empresa vende participação à própria controladora e reconhece ganho de reavaliação. Leitura econômica?",
+   "back": "Não houve transferência de controle (operação sob controle comum); a controladora elimina o ganho não realizado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2558385",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-082",
+   "conceptId": "tec-metas32-33-20261207:1916552",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 18: lucro não realizado",
+   "front": "Lucro atribuível aos controladores com venda de estoque da controlada à controladora: o que eliminar?",
+   "back": "O lucro da venda que ainda está no estoque da compradora (a parte não vendida a terceiros).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1916552",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-23"
+   ],
+   "infographic": "revisao-ctbga-aula-23-cpc18"
+  },
+  {
+   "id": "tec-metas32-33-20261207-083",
+   "conceptId": "tec-metas32-33-20261207:2876286",
+   "subject": "Economia",
+   "topic": "Modelo keynesiano",
+   "front": "Para a teoria keynesiana, a política fiscal deve evitar déficits nas recessões e garantir o equilíbrio do orçamento anual.",
+   "back": "Errado. A política é anticíclica: na recessão, aceitam-se déficits para sustentar a demanda.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2876286",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-084",
+   "conceptId": "tec-metas32-33-20261207:3041626",
+   "subject": "Economia",
+   "topic": "Modelo keynesiano",
+   "front": "No modelo keynesiano, aumentar o salário mínimo aumenta a renda de equilíbrio.",
+   "back": "Errado (gabarito CESPE 2024): o salário mínimo não é variável do modelo de determinação da renda.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3041626",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-085",
+   "conceptId": "tec-metas32-33-20261207:3047240",
+   "subject": "Economia",
+   "topic": "Clássico × keynesiano",
+   "front": "No modelo clássico, o produto é determinado por variáveis reais.",
+   "back": "Certo (dicotomia clássica). O keynesiano não é \"pró-cíclico\" no salário real.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3047240",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-12",
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-metas32-33-20261207-086",
+   "conceptId": "tec-metas32-33-20261207:3099853",
+   "subject": "Economia",
+   "topic": "Demanda efetiva",
+   "front": "No gráfico Z = φ(N) × D = f(N), o que é o ponto de interseção e como é a curva D?",
+   "back": "É o ponto de demanda efetiva: define o emprego N(e) e maximiza as expectativas de lucro; o valor de D ali é a demanda efetiva. D é uma curva expectacional.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3099853",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano"
+  },
+  {
+   "id": "tec-metas32-33-20261207-087",
+   "conceptId": "tec-metas32-33-20261207:2450523",
+   "subject": "Economia",
+   "topic": "Demanda efetiva",
+   "front": "Para Keynes, a definição do volume de emprego é atribuição do governo, não dos empresários.",
+   "back": "Errado. O emprego é definido pelos empresários, pelo ponto de demanda efetiva. Pleno emprego é caso especial.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2450523",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-metas32-33-20261207-088",
+   "conceptId": "tec-metas32-33-20261207:2570882",
+   "subject": "Economia",
+   "topic": "Função consumo keynesiana",
+   "front": "Qual NÃO é propriedade da função consumo keynesiana: estabilidade, dependência da renda corrente, ou influência de juros e riqueza?",
+   "back": "Juros e riqueza afetando o consumo. No keynesiano, o consumo é função estável da renda corrente.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2570882",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano"
+  }
+ ]
+}

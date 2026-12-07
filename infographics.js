@@ -34,7 +34,23 @@ const items=[
 ['meta-31-estat-separatrizes-box-plot','Estatística','Mediana, quantis e box plot'],
 ['meta-31-macro-modelo-classico','Economia','Modelo clássico'],
 ['meta-31-micro-conceitos-oferta-demanda','Economia','Escassez, oferta e demanda'],
-['meta-31-rlog-argumentacao-logica','Raciocínio Lógico','Argumentação e validade']
+['meta-31-rlog-argumentacao-logica','Raciocínio Lógico','Argumentação e validade'],
+['revisao-dcon-aula-09-organizacao-estado','Direito Constitucional','Organização do Estado: competências e intervenção'],
+['revisao-dcon-aula-10-administracao-publica','Direito Constitucional','Administração Pública: teto, acumulação e estabilidade'],
+['revisao-dcon-aula-11-legislativo-tcu','Direito Constitucional','Poder Legislativo e TCU'],
+['revisao-dcon-aula-12-processo-legislativo','Direito Constitucional','Processo legislativo, medida provisória e emenda'],
+['revisao-dcon-aula-13-executivo','Direito Constitucional','Poder Executivo: substituição, sucessão e responsabilidade'],
+['revisao-dadm-aula-06-atos-administrativos','Direito Administrativo','Atos administrativos: elementos, atributos e convalidação'],
+['revisao-dadm-aula-15-improbidade-anticorrupcao','Direito Administrativo','Improbidade e Lei Anticorrupção'],
+['revisao-ctbga-aulas-05-06-bp-dre','Contabilidade Geral e Avançada','Balanço patrimonial e DRE'],
+['revisao-ctbga-aulas-07-14-18-estoques','Contabilidade Geral e Avançada','Estoques e CMV'],
+['revisao-ctbga-aulas-15-17-cpc00','Contabilidade Geral e Avançada','Estrutura conceitual (CPC 00)'],
+['revisao-ctbga-aula-22-cpc25','Contabilidade Geral e Avançada','Provisões e contingências (CPC 25)'],
+['revisao-ctbga-aula-23-cpc18','Contabilidade Geral e Avançada','Equivalência patrimonial (CPC 18)'],
+['revisao-ctbga-aula-31-cpc06','Contabilidade Geral e Avançada','Arrendamento (CPC 06)'],
+['revisao-ecofp-aulas-08-09-contas-nacionais-bp','Economia','Contas nacionais e balanço de pagamentos'],
+['revisao-ecofp-aulas-10-11-politica-monetaria','Economia','Política monetária e moeda'],
+['revisao-ecofp-aula-13-keynesiano','Economia','Modelo keynesiano']
 ];
 const cacheName='revisao-fiscal-infographics-v2';
 const grid=document.getElementById('infographic-grid');
