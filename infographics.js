@@ -50,7 +50,19 @@ const items=[
 ['revisao-ctbga-aula-31-cpc06','Contabilidade Geral e Avançada','Arrendamento (CPC 06)'],
 ['revisao-ecofp-aulas-08-09-contas-nacionais-bp','Economia','Contas nacionais e balanço de pagamentos'],
 ['revisao-ecofp-aulas-10-11-politica-monetaria','Economia','Política monetária e moeda'],
-['revisao-ecofp-aula-13-keynesiano','Economia','Modelo keynesiano']
+['revisao-ecofp-aula-13-keynesiano','Economia','Modelo keynesiano'],
+['revisao-dtrib-aula-00-especies','Direito Tributário','Tributo e espécies tributárias'],
+['revisao-dtrib-aula-01-principios','Direito Tributário','Anterioridade e limitações ao poder de tributar'],
+['revisao-dtrib-aula-02-imunidades','Direito Tributário','Imunidades tributárias'],
+['revisao-dtrib-aula-03-competencia','Direito Tributário','Competência tributária'],
+['revisao-dtrib-aula-04-legislacao','Direito Tributário','Legislação tributária no CTN'],
+['revisao-dtrib-aula-09-extincao','Direito Tributário','Extinção do crédito: decadência e prescrição'],
+['revisao-dtrib-aula-12-administracao','Direito Tributário','Administração tributária e LC 225/2026'],
+['revisao-dtrib-aula-14-estaduais','Direito Tributário','Impostos estaduais: ICMS, ITCMD e IPVA'],
+['revisao-dtrib-aula-15-municipais','Direito Tributário','Impostos municipais: IPTU, ITBI e ISS'],
+['revisao-dtrib-aula-16-ibs','Direito Tributário','IBS em uma página'],
+['revisao-dtrib-aula-17-cbs','Direito Tributário','CBS em uma página'],
+['revisao-dtrib-aula-18-reparticao','Direito Tributário','Repartição das receitas tributárias']
 ];
 const cacheName='revisao-fiscal-infographics-v2';
 const grid=document.getElementById('infographic-grid');
