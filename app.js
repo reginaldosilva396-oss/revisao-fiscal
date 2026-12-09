@@ -21,7 +21,7 @@ function tableNode(t){
  for(const r of t.rows)tb.append(el('tr',{},...r.map((x,i)=>el(i?'td':'th',{text:String(x)}))));return tb;
 }
 function sources(c){$('sources').replaceChildren(...c.sources.map(src=>{const li=el('li');if(/^https?:\/\//.test(src))li.append(el('a',{href:src,target:'_blank',rel:'noopener',text:src.replace(/^https?:\/\/(www\.)?/,'')}));else li.textContent=src;return li;}));}
-function patternLabel(c){const p=c.pattern||R.guessPattern(c);return p?('P'+p+' · '+PAT[p]+(c.pattern?'':' (sugerido)')):'';}
+function patternLabel(c){const p=c.pattern||R.guessPattern(c);return p?(PAT[p]+(c.pattern?'':' (sugerido)')):'';}
 function showCard(c){
  current=c;revealed=false;ceAnswer=null;
  $('answer').hidden=true;$('grades').hidden=true;$('hint').hidden=true;
@@ -32,7 +32,7 @@ function showCard(c){
  $('front').textContent=c.front;
  $('cardmeta').textContent=c.subject+' / '+c.topic+(isCe?' · Certo ou Errado?':'')+(c.kind==='complementar'?' · revisão complementar':c.kind==='erro'?' · erro no Tec':'');
  $('hint').textContent=c.hint?'Dica: '+c.hint:'';
- $('back').textContent=isCe?(c.answer+'. '+c.back):c.back;
+ $('back').textContent=R.cleanBack(c);
  $('explanation').textContent=c.explanation||'';
  $('correction').replaceChildren();if(c.correction)$('correction').append(el('span',{class:'eyebrow',text:'CORREÇÃO '}),correctionNode(c.correction));
  $('table').replaceChildren();if(c.type==='par'&&c.table)$('table').append(tableNode(c.table));
@@ -45,9 +45,10 @@ function reveal(){
  $('answer').hidden=false;$('grades').hidden=false;$('reveal').hidden=true;$('ce-choice').hidden=true;
  const pv=R.preview(s,current.id);
  document.querySelectorAll('[data-grade]').forEach(b=>{b.querySelector('.when').textContent=R.intervalLabel(pv[b.dataset.grade]);b.classList.remove('suggest');});
+ if(current.type==='ce'&&!ceAnswer){$('verdict').replaceChildren(el('strong',{text:'Gabarito'}),el('span',{text:current.answer.toUpperCase()}));$('verdict').className='verdict neutral';}
  if(current.type==='ce'&&ceAnswer){
   const ok=ceAnswer===current.answer;
-  $('verdict').textContent=ok?'Você marcou '+ceAnswer+' e acertou.':'Você marcou '+ceAnswer+', mas o gabarito é '+current.answer+'.';
+  $('verdict').replaceChildren(el('strong',{text:ok?'✓ Acertou':'✗ Errou'}),el('span',{text:'Gabarito: '+current.answer.toUpperCase()+(ok?'':' · você marcou '+ceAnswer)}));
   $('verdict').className='verdict '+(ok?'ok':'bad');
   document.querySelector(ok?'[data-grade="4"]':'[data-grade="0"]').classList.add('suggest');
  }
@@ -94,7 +95,7 @@ function render(){
 // ---------- biblioteca ----------
 function library(){
  if(!s)return;
- const sel=$('lib-pattern');if(sel.options.length<2)sel.append(...Object.entries(PAT).map(([k,v])=>new Option('P'+k+' · '+v,k)),new Option('Sem padrão','0'));
+ const sel=$('lib-pattern');if(sel.options.length<2)sel.append(...Object.entries(PAT).map(([k,v])=>new Option(v,k)),new Option('Sem tipo','0'));
  const query=$('search').value.toLocaleLowerCase('pt-BR'),pf=sel.value;
  const list=s.cards.filter(c=>[c.front,c.back,c.subject,c.topic].join(' ').toLocaleLowerCase('pt-BR').includes(query)&&(pf===''||String(R.patternOf(c))===pf));
  $('lib-count').textContent=list.length+' de '+s.cards.length+' cartões'+(list.length>150?' (mostrando 150; refine a busca)':'');

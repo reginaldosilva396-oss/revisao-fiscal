@@ -105,6 +105,15 @@ function guessPattern(c){
  return 0;
 }
 const patternOf=c=>c.pattern||guessPattern(c)||0;
+// verso sem o 'Certo.'/'Errado.' inicial (o gabarito já aparece no veredito); "Errado (art. 198)." vira "Fonte: art. 198."
+function cleanBack(c){
+ let b=String(c.back||'');if(c.type!=='ce')return b;
+ for(let k=0;k<3;k++){
+  const m=b.match(/^\s*(Certo|Errado)\s*(?:(\(([^()]*(?:\([^()]*\)[^()]*)*)\))\s*[.:,;—–-]?|[.:,;—–-])\s*/i);
+  if(!m)break;b=(m[3]?'Fonte: '+m[3]+'. ':'')+b.slice(m[0].length);
+ }
+ b=b.trim();return b?b.charAt(0).toUpperCase()+b.slice(1):String(c.back);
+}
 
 // ---------- validação ----------
 function validateCard(c,ids){
@@ -224,6 +233,6 @@ function stats(s,now=new Date()){
 const retrievability=(p,now=new Date())=>Number.isFinite(p?.s)?retr(Math.max(0,(+new Date(now)-Date.parse(p.lastReview||now))/DAY),p.s):0;
 
 const api={empty,validateBatch,importBatch,queue,review,undo,validateBackup,migrate,preview,intervalLabel,day,dueLimit,streak,stats,live,
- guessPattern,patternOf,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
+ guessPattern,patternOf,cleanBack,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
 if(typeof module!=='undefined')module.exports=api;else root.Revisao=api;
 })(globalThis);

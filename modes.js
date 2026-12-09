@@ -18,7 +18,7 @@
  function groups(){
   const c=active();
   if(mode==='pattern'){
-   return Object.entries(PAT).map(([k,v])=>({value:k,label:'P'+k+' · '+v,cards:c.filter(x=>String(R.patternOf(x))===k)}));
+   return Object.entries(PAT).map(([k,v])=>({value:k,label:v,cards:c.filter(x=>String(R.patternOf(x))===k)}));
   }
   if(mode==='contrast'){
    const pool=c.filter(x=>x.type==='par'||R.patternOf(x)===1);
@@ -83,9 +83,9 @@
   $('setup-start').disabled=!n;
  }
  const TEXT={
-  pattern:['Padrão','Até 30 cartões do padrão escolhido: primeiro os vencidos, depois os de memória mais fraca. Padrões sem marcação no cartão são sugeridos pelo app; corrija na edição do cartão se estiver errado.'],
+  pattern:['Tipo de erro','Até 30 cartões do tipo de erro escolhido: primeiro os vencidos, depois os de memória mais fraca. Cartões sem tipo marcado recebem uma sugestão do app; corrija na edição do cartão se estiver errado.'],
   contrast:['Matéria','Cartões de pares que você confunde (P1) e tabelas A × B, até 30 por vez.'],
-  pretest:['Aula ou assunto','Para as atividades de Revisão e os reforços do Guruja: os seus erros dos cadernos daquela aula ou assunto, com placar por padrão e a lista do que errou no fim. Nos Testes do Guruja, não revise antes: eles valem como simulado.'],
+  pretest:['Aula ou assunto','Para as atividades de Revisão e os reforços do Guruja: os seus erros dos cadernos daquela aula ou assunto, com placar por tipo de erro e a lista do que errou no fim. Nos Testes do Guruja, não revise antes: eles valem como simulado.'],
  };
  function setMode(m){
   mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));
@@ -140,12 +140,18 @@
   const ok=ids.filter(id=>se.firstTry[id]).length,wrong=ids.filter(id=>!se.firstTry[id]);
   const byP=new Map();for(const id of ids){const c=s.cards.find(x=>x.id===id);if(!c)continue;const p=R.patternOf(c);if(!byP.has(p))byP.set(p,{ok:0,n:0});const a=byP.get(p);a.n++;if(se.firstTry[id])a.ok++;}
   const box=$('summary');box.hidden=false;
-  const rows=[...byP.entries()].sort((a,b)=>a[0]-b[0]).map(([p,v])=>el('tr',{},el('td',{text:p?'P'+p+' · '+PAT[p]:'Sem padrão'}),el('td',{text:v.ok+'/'+v.n}),el('td',{text:Math.round(v.ok/v.n*100)+'%'})));
-  const list=el('ol');for(const id of wrong){const c=s.cards.find(x=>x.id===id);if(c)list.append(el('li',{},el('b',{text:c.subject+': '}),c.front));}
+  const rows=[...byP.entries()].sort((a,b)=>a[0]-b[0]).map(([p,v])=>el('tr',{},el('td',{text:p?PAT[p]:'Sem tipo'}),el('td',{text:v.ok+'/'+v.n}),el('td',{text:Math.round(v.ok/v.n*100)+'%'})));
+  // erros com a resposta certa; a matéria aparece uma vez por grupo
+  const list=el('div');let lastSubj=null,ol=null;
+  for(const id of wrong){const c=s.cards.find(x=>x.id===id);if(!c)continue;
+   if(c.subject!==lastSubj){lastSubj=c.subject;list.append(el('p',{class:'wl-subj',text:c.subject}));ol=el('ol',{class:'wrong-list'});list.append(ol);}
+   const ans=c.type==='ce'?el('span',{class:'wl-gab',text:c.answer.toUpperCase()}):null;
+   const txt=R.cleanBack(c);const short=txt.length>260?txt.slice(0,txt.lastIndexOf(' ',250))+'…':txt;
+   ol.append(el('li',{},el('span',{class:'wl-q',text:c.front}),ans,el('span',{class:'wl-a',text:short})));}
   box.replaceChildren(
    el('p',{class:'eyebrow',text:'RESULTADO'}),el('h2',{text:se.title}),
    el('p',{class:'score',text:ok+' de '+ids.length+' certos de primeira ('+(ids.length?Math.round(ok/ids.length*100):0)+'%)'}),
-   rows.length?el('table',{class:'pair'},el('tr',{},el('th',{text:'Padrão'}),el('th',{text:'Acertos'}),el('th',{text:'%'})),...rows):null,
+   rows.length?el('table',{class:'pair'},el('tr',{},el('th',{text:'Tipo de erro'}),el('th',{text:'Acertos'}),el('th',{text:'%'})),...rows):null,
    wrong.length?el('h3',{text:'O que você errou'}):el('p',{text:'Nenhum erro de primeira. Bom sinal para o Teste.'}),wrong.length?list:null,
    el('div',{class:'focus-actions'},
     wrong.length?el('button',{class:'primary',text:'Treinar só os errados',onclick:()=>start('Errados · '+se.title,wrong,se.kind)}):null,

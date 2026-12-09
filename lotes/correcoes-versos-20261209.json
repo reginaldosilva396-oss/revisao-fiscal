@@ -1,0 +1,1596 @@
+{
+ "schemaVersion": 1,
+ "batchId": "correcoes-versos-20261209",
+ "source": "Reescrita de versos vagos (09/12/2026): explicação completa no lugar de \"você marcou…\" ou só o artigo",
+ "cards": [
+  {
+   "id": "tec-dtrib-20261207-001",
+   "conceptId": "dtrib-tec-3043737",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "Vincular a fundo a parcela do ICMS que pertence aos Municípios ofende a vedação de vinculação de receita de impostos.",
+   "back": "Para a banca, não ofende. A vedação de vincular receita de impostos (art. 167, IV) protege a receita do próprio ente; a parcela de 25% do ICMS pertence aos Municípios (art. 158, IV), então direcioná-la a um fundo de repasse não é vincular receita do Estado. Você marcou que ofendia.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3043737",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-006",
+   "conceptId": "dtrib-tec-826486",
+   "subject": "Direito Tributário",
+   "topic": "Repartição de receitas",
+   "front": "10% do IPI vão aos Estados proporcionalmente às exportações de industrializados (teto de 20% por Estado), que repassam 25% aos Municípios.",
+   "back": "Exato: 10% do IPI vão aos Estados exportadores, proporcionalmente às exportações de industrializados; nenhum Estado recebe mais de 20% desse total; e cada Estado repassa 25% do que recebe aos seus Municípios (art. 159, II e §§2º e 3º).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/826486",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-009",
+   "conceptId": "dtrib-tec-1831704",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "Cabe à lei complementar prever casos de manutenção de crédito do ICMS em remessas para outro Estado e exportações (art. 155, §2º, XII, f).",
+   "back": "A CF reserva à lei complementar do ICMS prever os casos de manutenção de crédito nas remessas para outro Estado e nas exportações (art. 155, §2º, XII, f). Era a única alternativa certa da questão, e você a descartou.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1831704",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-012",
+   "conceptId": "dtrib-tec-3079701",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "Na venda a consumidor final de outro Estado, quem recolhe o DIFAL é o destinatário se for contribuinte; se não for, o remetente.",
+   "back": "O DIFAL (alíquota interna do destino menos a interestadual) vai ao Estado de destino. Quem recolhe: o destinatário, se for contribuinte do ICMS; o remetente, se o destinatário não for contribuinte (art. 155, §2º, VIII).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3079701",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-013",
+   "conceptId": "dtrib-tec-2924845",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "No ICMS monofásico sobre combustíveis derivados de petróleo, o imposto cabe ao Estado onde ocorrer o consumo.",
+   "back": "No ICMS monofásico sobre combustíveis derivados de petróleo, o imposto fica com o Estado onde ocorre o consumo, e não com o Estado produtor (art. 155, §4º, I).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2924845",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-015",
+   "conceptId": "dtrib-tec-1703278",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "A resolução do Senado que fixa alíquotas interestaduais de ICMS pode ser proposta pelo Presidente da República e, aprovada, observa a anterioridade.",
+   "back": "Não há vício de iniciativa: a resolução do Senado que fixa as alíquotas interestaduais pode ser proposta pelo Presidente da República ou por 1/3 dos senadores e é aprovada por maioria absoluta (art. 155, §2º, IV).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1703278",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-016",
+   "conceptId": "dtrib-tec-2223442",
+   "subject": "Direito Tributário",
+   "topic": "ICMS, IPVA e ITCMD",
+   "front": "O Estado fica com 50% do IPVA dos veículos licenciados em seu território; os outros 50% vão aos Municípios.",
+   "back": "IPVA: 50% ficam com o Estado e 50% vão ao Município onde o veículo foi licenciado (art. 158, III). A pegadinha da questão trocava para 30%.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223442",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-14"
+   ],
+   "infographic": "revisao-dtrib-aula-14-estaduais",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-022",
+   "conceptId": "dtrib-tec-2773159",
+   "subject": "Direito Tributário",
+   "topic": "Princípios tributários",
+   "front": "Isenção de tributo concedida a servidores públicos em razão da função viola a isonomia tributária.",
+   "back": "A CF proíbe tratar de forma desigual contribuintes em situação equivalente, vedada qualquer distinção em razão de ocupação profissional ou função exercida (art. 150, II). Isentar servidores por causa da função viola essa regra.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2773159",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-01"
+   ],
+   "infographic": "revisao-dtrib-aula-01-principios",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-024",
+   "conceptId": "dtrib-tec-2270047",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "O Distrito Federal tem competência cumulativa: institui os impostos estaduais e os municipais.",
+   "back": "O DF acumula as competências estaduais e municipais: cobra ICMS, IPVA e ITCMD e também IPTU, ITBI e ISS, porque não pode ser dividido em Municípios (arts. 32, 147 e 155).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2270047",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-025",
+   "conceptId": "dtrib-tec-2305157",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "Em Território Federal não dividido em Municípios, a União institui os impostos estaduais e os municipais.",
+   "back": "Em Território Federal, a União institui os impostos estaduais e, se o Território não for dividido em Municípios, também os municipais (art. 147).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2305157",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-028",
+   "conceptId": "dtrib-tec-1702870",
+   "subject": "Direito Tributário",
+   "topic": "Competência tributária",
+   "front": "Do produto do imposto residual da União, 20% pertencem aos Estados e ao DF.",
+   "back": "O imposto residual (art. 154, I) é da União, mas 20% do que ela arrecadar com ele pertencem aos Estados e ao DF (art. 157, II).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1702870",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-03"
+   ],
+   "infographic": "revisao-dtrib-aula-03-competencia",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-029",
+   "conceptId": "dtrib-tec-1071937",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "Cabe à lei complementar dispor sobre conflitos de competência, regular as limitações ao poder de tributar e estabelecer normas gerais.",
+   "back": "São as três funções da lei complementar tributária (art. 146): I – dispor sobre conflitos de competência; II – regular as limitações constitucionais ao poder de tributar; III – estabelecer normas gerais (fato gerador, base, contribuintes, obrigação, lançamento, crédito, prescrição e decadência etc.).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1071937",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-030",
+   "conceptId": "dtrib-tec-573372",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "O adequado tratamento tributário ao ato cooperativo das cooperativas exige lei complementar.",
+   "back": "O adequado tratamento tributário ao ato cooperativo está entre as normas gerais reservadas à lei complementar (art. 146, III, c). Você marcou lei ordinária.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/573372",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-031",
+   "conceptId": "dtrib-tec-758662",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "Só a lei pode estabelecer hipóteses de dispensa ou redução de penalidades.",
+   "back": "Legalidade no CTN: só a lei pode estabelecer hipóteses de exclusão, suspensão e extinção de créditos e de dispensa ou redução de penalidades (art. 97, VI). Decreto não pode.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/758662",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-032",
+   "conceptId": "dtrib-tec-2498178",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "A lei expressamente interpretativa aplica-se a ato pretérito, excluída a penalidade pela infração dos dispositivos interpretados.",
+   "back": "Lei expressamente interpretativa retroage (aplica-se a ato pretérito), mas sem aplicar penalidade pela infração dos dispositivos que ela interpreta (art. 106, I).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2498178",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-033",
+   "conceptId": "dtrib-tec-719762",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "A lei que deixa de definir um ato como infração aplica-se a ato pretérito não definitivamente julgado.",
+   "back": "Retroatividade benigna: a lei que deixa de definir um ato como infração aplica-se a atos passados, desde que ainda não definitivamente julgados (art. 106, II, a).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/719762",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-034",
+   "conceptId": "dtrib-tec-2223336",
+   "subject": "Direito Tributário",
+   "topic": "Legislação tributária",
+   "front": "A multa de ofício mais branda retroage se o processo administrativo terminou, mas o caso ainda pende de julgamento no Judiciário.",
+   "back": "Enquanto houver discussão no Judiciário, o ato não está definitivamente julgado, e a multa mais branda retroage (art. 106, II, c). Na mesma questão: parcelamento não se estende por analogia, porque norma que suspende o crédito se interpreta literalmente (art. 111).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223336",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-04"
+   ],
+   "infographic": "revisao-dtrib-aula-04-legislacao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-035",
+   "conceptId": "dtrib-tec-2848650",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "Para o STF, lei estadual (ordinária ou complementar) pode criar dação em pagamento de bens móveis ou imóveis para extinguir crédito tributário estadual.",
+   "back": "Para o STF (ADI 2.405), o próprio ente pode criar por lei ordinária a dação em pagamento de bens, inclusive móveis, para extinguir crédito tributário seu. Você exigiu lei complementar ou aceitou só imóveis.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2848650",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-036",
+   "conceptId": "dtrib-tec-1702821",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "Lei estadual ordinária pode instituir a dação em pagamento de bens imóveis para quitar tributos estaduais.",
+   "back": "Basta lei ordinária do Estado: o CTN prevê a dação em pagamento de imóveis \"na forma e condições estabelecidas em lei\" (art. 156, XI), sem exigir lei complementar.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1702821",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-037",
+   "conceptId": "dtrib-tec-3127766",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "O direito de pleitear a restituição do tributo pago indevidamente extingue-se em 5 anos da data do pagamento.",
+   "back": "Restituição: 5 anos contados da extinção do crédito, ou seja, do pagamento (art. 168, I). Juros e multas voltam na mesma proporção, salvo as multas por infração formal que não foram afetadas pela causa da restituição (art. 167); por isso não é \"sempre\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3127766",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-039",
+   "conceptId": "dtrib-tec-2223333",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "A confissão de dívida para parcelamento interrompe a prescrição; na execução fiscal, a interrupção se dá pelo despacho que ordena a citação.",
+   "back": "A prescrição se interrompe por ato inequívoco de reconhecimento do débito, como a confissão para parcelar (art. 174, p. ú., IV), e, na execução fiscal, pelo DESPACHO do juiz que ordena a citação (art. 174, p. ú., I), e não pela citação em si.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2223333",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-040",
+   "conceptId": "dtrib-tec-1896370",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "O pagamento do tributo devido (com juros) é condição para a denúncia espontânea excluir a responsabilidade do infrator.",
+   "back": "A denúncia espontânea afasta a multa se vier acompanhada do pagamento do tributo e dos juros de mora, ou do depósito do valor arbitrado (art. 138). Na mesma questão: a restituição do indébito não exige prévio protesto (art. 165).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1896370",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-041",
+   "conceptId": "dtrib-tec-955933",
+   "subject": "Direito Tributário",
+   "topic": "Extinção do crédito",
+   "front": "A consignação em pagamento é via adequada quando há dúvida sobre qual ente pode exigir o mesmo tributo sobre o mesmo fato gerador.",
+   "back": "Cabe consignação em pagamento quando mais de um ente exige tributo idêntico sobre o mesmo fato gerador (art. 164, III).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/955933",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-042",
+   "conceptId": "dtrib-tec-1813456",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "É compatível com o CTN lei municipal que obriga corretores e registradores de imóveis a informar vendas ao Fisco, permite compartilhar dados com União e Estados e prevê força contra quem resiste à fiscalização.",
+   "back": "O CTN permite: exigir de terceiros (como tabeliães e corretores) informações sobre bens e negócios (art. 197); trocar informações entre as Fazendas (art. 199); e requisitar força pública contra quem resiste à fiscalização (art. 200).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1813456",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-043",
+   "conceptId": "dtrib-tec-1790333",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "Intimados por escrito, leiloeiros e corretores devem informar ao Fisco sobre bens e negócios de terceiros, salvo o protegido por sigilo legal.",
+   "back": "Mediante intimação escrita, tabeliães, bancos, administradores de bens, corretores, leiloeiros, inventariantes e outros devem informar sobre bens e negócios de terceiros. Exceção: o que estiverem legalmente obrigados a manter em sigilo por função ou profissão (art. 197, p. ú.).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1790333",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-044",
+   "conceptId": "dtrib-tec-776451",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "A permuta de informações entre a Fazenda federal e as estaduais depende de lei ou convênio e pode incluir informações sigilosas.",
+   "back": "As Fazendas podem trocar informações, inclusive sigilosas, na forma de lei ou convênio (art. 199). Você restringiu a troca às informações não sigilosas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/776451",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-045",
+   "conceptId": "dtrib-tec-1626299",
+   "subject": "Direito Tributário",
+   "topic": "Administração tributária",
+   "front": "A CDA deve indicar o dispositivo de lei em que o crédito se funda; citar só o decreto a torna irregular.",
+   "back": "A CDA precisa indicar o dispositivo da LEI em que o crédito se funda (art. 202, III); citar só o decreto torna a inscrição irregular, e a omissão ou erro causa nulidade (art. 203).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1626299",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-12"
+   ],
+   "infographic": "revisao-dtrib-aula-12-administracao",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-049",
+   "conceptId": "dtrib-tec-3172571",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "Não se admitem benefícios fiscais de IBS e CBS além dos previstos no próprio texto constitucional.",
+   "back": "IBS e CBS não podem ter incentivos ou benefícios financeiros ou fiscais além das hipóteses previstas na própria Constituição (art. 156-A, §1º, X).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3172571",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-055",
+   "conceptId": "dtrib-tec-3228244",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "O Imposto Seletivo pode ter o mesmo fato gerador e base de outros tributos, e Estados podem manter contribuição transitória sobre produtos primários e semielaborados.",
+   "back": "As duas partes estão certas. O Imposto Seletivo pode ter o mesmo fato gerador e a mesma base de outros tributos (art. 153, §6º, IV). E a EC 132 permitiu aos Estados manter, até 2043, as contribuições sobre produtos primários e semielaborados que já cobravam como condição de regimes especiais de ICMS (art. 136 do ADCT). Na questão, o item errado era outro: dizer que o IPI vai a zero em todo o país (ele continua para produtos com industrialização incentivada na Zona Franca de Manaus).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3228244",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-050",
+   "conceptId": "dtrib-tec-3195388",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "Cada ente fixa sua alíquota própria de IBS por lei específica; aplica-se a soma das alíquotas do Estado e do Município de destino.",
+   "back": "Cada ente fixa por lei específica a sua alíquota de IBS; na operação, aplica-se a soma das alíquotas do Estado e do Município de DESTINO, não da origem (art. 156-A, §1º, V e VII).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195388",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 2,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-051",
+   "conceptId": "dtrib-tec-3228254",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "Apesar da não cumulatividade, a própria EC 132 previu incidência monofásica (ex.: combustíveis).",
+   "back": "A não cumulatividade é a regra do IBS, mas a própria EC 132 autorizou regimes específicos, como a incidência monofásica sobre combustíveis (art. 156-A, §6º, I).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3228254",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 2,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-dtrib-20261207-052",
+   "conceptId": "dtrib-tec-2991953",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "A EC 132 suprime o ISS (não o ITBI), e o IBS incidirá inclusive sobre operações com bens imóveis.",
+   "back": "O IBS substitui o ICMS e o ISS. O ITBI continua existindo como imposto municipal, e o IBS também alcança operações com bens imóveis, que têm regime específico (art. 156-A, §6º).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2991953",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 2,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-009",
+   "conceptId": "tec-metas32-33-20261207:150524",
+   "subject": "Direito Constitucional",
+   "topic": "Tribunal de Contas",
+   "front": "É atribuição do Tribunal de Contas certificar a regularidade da receita e da despesa da administração direta e indireta.",
+   "back": "No gabarito (FCC, TCE-RJ), \"certificar a regularidade da receita e da despesa\" não é atribuição do Tribunal de Contas. Cabem a ele, por exemplo, dar parecer prévio sobre as contas do Governador e julgar as contas de quem der causa a prejuízo ao erário (art. 71, I e II, por simetria).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/150524",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "type": "ce",
+   "answer": "Errado",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-021",
+   "conceptId": "tec-metas32-33-20261207:279730",
+   "subject": "Direito Constitucional",
+   "topic": "Ministério Público",
+   "front": "O MP estadual só pode responsabilizar gestores condenados pelo TC se provocado pelo MP de Contas.",
+   "back": "O MP estadual não depende de provocação do MP de Contas: tem legitimidade própria para agir (por exemplo, em ação de improbidade) e intervém sempre que cabível, em qualquer fase ou grau.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/279730",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-15"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-022",
+   "conceptId": "tec-metas32-33-20261207:2722829",
+   "subject": "Direito Constitucional",
+   "topic": "MP de Contas",
+   "front": "O MP junto ao Tribunal de Contas pode impetrar mandado de segurança contra acórdão do próprio Tribunal em que atua.",
+   "back": "Para o STF, o MP junto ao Tribunal de Contas não pode impetrar mandado de segurança contra acórdão do próprio Tribunal: ele atua só dentro da Corte de Contas. Na mesma questão: o PGR é nomeado pelo Presidente após aprovação do Senado, sem lista tríplice.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2722829",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-15"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-029",
+   "conceptId": "tec-metas32-33-20261207:2638616",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE: apresentação",
+   "front": "Na DRE, as receitas de juros devem ser segregadas das demais receitas.",
+   "back": "O CPC 26 (item 82) manda apresentar em linha própria da DRE as receitas de juros calculadas pelo método dos juros efetivos, separadas das demais receitas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2638616",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-06"
+   ],
+   "infographic": "revisao-ctbga-aulas-05-06-bp-dre",
+   "type": "ce",
+   "answer": "Certo",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-038",
+   "conceptId": "tec-metas32-33-20261207:3195200",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Reservas estatutárias",
+   "front": "As reservas estatutárias podem restringir o pagamento do dividendo obrigatório.",
+   "back": "As reservas estatutárias não podem ser aprovadas em prejuízo da distribuição do dividendo obrigatório (Lei 6.404, art. 198).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195200",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "infographic": "meta-32-ctbga-revisao-aulas-08-10",
+   "type": "ce",
+   "answer": "Errado",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-062",
+   "conceptId": "tec-metas32-33-20261207:3176884",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Estoques: divulgação",
+   "front": "O CPC 16 exige divulgar: valor reconhecido como despesa; valor escriturado; políticas e critérios de valoração?",
+   "back": "Sim, os três: o CPC 16 (item 36) exige divulgar as políticas de mensuração (inclusive o critério de valoração), o valor total escriturado dos estoques e o valor reconhecido como despesa no período.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3176884",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-18"
+   ],
+   "infographic": "revisao-ctbga-aulas-07-14-18-estoques",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-084",
+   "conceptId": "tec-metas32-33-20261207:3041626",
+   "subject": "Economia",
+   "topic": "Modelo keynesiano",
+   "front": "No modelo keynesiano, aumentar o salário mínimo aumenta a renda de equilíbrio.",
+   "back": "O salário mínimo não é variável do modelo keynesiano simples de determinação da renda (Y = C + I + G + X − M), então o modelo não prevê efeito direto dele sobre a renda de equilíbrio (gabarito CESPE 2024).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3041626",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano",
+   "type": "ce",
+   "answer": "Errado",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-085",
+   "conceptId": "tec-metas32-33-20261207:3047240",
+   "subject": "Economia",
+   "topic": "Clássico × keynesiano",
+   "front": "No modelo clássico, o produto é determinado por variáveis reais.",
+   "back": "Dicotomia clássica: o produto e as demais variáveis reais (emprego, salário real) dependem só de fatores reais (tecnologia, capital, trabalho); a moeda afeta apenas os preços. Na mesma questão: no modelo keynesiano o salário real não é pró-cíclico.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3047240",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-12",
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-aula-13-keynesiano",
+   "type": "ce",
+   "answer": "Certo",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-001",
+   "conceptId": "tinfo-tec-1937681",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1937681",
+    "Tec · caderno TINFO 00-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "O conhecimento dá suporte ao processo decisório; representa a informação tratada, confiável e íntegra.",
+   "back": "Dado é o fato bruto; informação é o dado com contexto; conhecimento é a informação interpretada e validada, que apoia a decisão. A afirmação está correta como escrita; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-002",
+   "conceptId": "tinfo-tec-259479",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/259479",
+    "Tec · caderno TINFO 00-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "SI com dados, informação, conhecimento e inteligência: certas II (inteligência = síntese, experiência e intuição, habilidade humana) e III (conhecimento exige análise e avaliação da confiabilidade).",
+   "back": "Itens certos: II (inteligência = síntese de conhecimento com experiência e intuição, habilidade humana) e III (conhecimento exige análise e avaliação da confiabilidade). O item I estava errado porque descrevia dados (fatos, textos e gráficos coletados), não informação; você marcou I e III.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-007",
+   "conceptId": "tinfo-tec-3293366",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3293366",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Números de contribuições, idade e valor de aposentadorias, isolados, são dados; comparados com projeções demográficas, viram informação.",
+   "back": "Dados isolados ganham sentido quando contextualizados: comparados com as projeções demográficas, viram informação. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-008",
+   "conceptId": "tinfo-tec-2876053",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2876053",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Dados estruturados encaixam-se nas tabelas e incluem tipos discretos como números, textos curtos e datas.",
+   "back": "Dados estruturados têm formato definido e cabem em linhas e colunas: números, textos curtos, datas. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-009",
+   "conceptId": "tinfo-tec-1870417",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1870417",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Fluxos de informação não estruturados (informais) são invisíveis e nem sempre registrados, mas podem ser apoiados por gestão do conhecimento.",
+   "back": "Fluxos informais (conversas, experiência das pessoas) não ficam registrados nem visíveis, mas a gestão do conhecimento pode capturá-los e apoiá-los. Você marcou que dava para tratar essa informação sem inseri-la nas práticas da organização.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-013",
+   "conceptId": "tinfo-tec-3195644",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195644",
+    "Tec · caderno TINFO TI I 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Exemplos de dados semiestruturados: grafos e documentos (itens II e III).",
+   "back": "Grafos e documentos (JSON, XML) são semiestruturados: têm estrutura ou marcação, mas sem o esquema rígido de uma tabela. Você marcou só os documentos.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-018",
+   "conceptId": "tinfo-tec-3113263",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3113263",
+    "Tec · caderno TINFO 01-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Restrição de integridade = assegura a conformidade com regras específicas (unicidade, validade dos valores).",
+   "back": "Restrição de integridade é uma regra que o SGBD impõe aos dados (chave única, domínio de valores, integridade referencial). Reverter transações pelo log é atomicidade e recuperação, outra coisa.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-021",
+   "conceptId": "tinfo-tec-2271459",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271459",
+    "Tec · caderno TINFO 02-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "A atomicidade é chave para manter os dados precisos e em conformidade com regras e políticas da empresa.",
+   "back": "A atomicidade (tudo ou nada) impede transações pela metade, o que mantém os dados consistentes com as regras da empresa. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-022",
+   "conceptId": "tinfo-tec-3195677",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195677",
+    "Tec · caderno TINFO 02-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "front": "Quais são as fases do projeto de banco de dados, em ordem?",
+   "back": "1) Levantamento e análise de requisitos · 2) projeto conceitual (MER, independente de SGBD) · 3) projeto lógico (modelo relacional, normalização) · 4) projeto físico (índices e armazenamento, específico do SGBD). Na questão do Tec, você aceitou um item a mais além dessas fases.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-026",
+   "conceptId": "tinfo-tec-2992299",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2992299",
+    "Tec · caderno TINFO 02,03-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "front": "Quais são os três níveis de abstração de um SGBD (ANSI/SPARC) e o que cada um descreve?",
+   "back": "Externo (visões: o que cada usuário ou aplicação vê) · conceitual ou lógico (o banco inteiro: entidades, relações, restrições) · interno ou físico (como os dados são gravados: arquivos, índices). Na questão do Tec, você trocou o terceiro e o quarto itens.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-027",
+   "conceptId": "tinfo-tec-2775900",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2775900",
+    "Tec · caderno TINFO 02,03-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Evitar redundância, função do SGBD, é impedir cópias dos mesmos dados em lugares diferentes.",
+   "back": "Controlar a redundância é função do SGBD: evitar que o mesmo dado fique copiado em lugares diferentes, o que gera inconsistência. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-029",
+   "conceptId": "tinfo-tec-2715203",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2715203",
+    "Tec · caderno TINFO 02-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Independência lógica: mudar o nível lógico sem afetar os programas; física: mudar arquivos e índices sem afetar o lógico.",
+   "back": "Independência lógica: mudar o esquema lógico sem mexer nos programas (as visões absorvem a mudança). Independência física: mudar arquivos, índices e armazenamento sem mexer no esquema lógico. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-034",
+   "conceptId": "tinfo-tec-1073913",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1073913",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "front": "Como transformar um DER em tabelas relacionais (regras de Heuser)?",
+   "back": "Cada entidade vira tabela · 1:N: a chave do lado 1 vira FK no lado N · N:N: tabela associativa com as duas chaves · 1:1: junta as tabelas ou põe FK em uma delas · atributo multivalorado: tabela própria. Na questão do Tec, só o item III estava certo e você marcou I e II.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-035",
+   "conceptId": "tinfo-tec-2152887",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2152887",
+    "Tec · caderno TINFO 03-C04 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Uma cardinalidade N:N gera três tabelas (as duas entidades + a associativa).",
+   "back": "Relacionamento N:N vira uma tabela associativa com as chaves das duas entidades: no total, 3 tabelas. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-038",
+   "conceptId": "tinfo-tec-3094593",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3094593",
+    "Tec · caderno TINFO 03-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "front": "DER (notação de Chen): o que representam o retângulo, o losango e a elipse? Para que serve o DER?",
+   "back": "Retângulo = entidade · losango = relacionamento · elipse = atributo · cardinalidades 1:1, 1:N e N:N. O DER serve ao projeto conceitual de banco de dados; você aceitou que ele era usado em projetos sem banco de dados.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-039",
+   "conceptId": "tinfo-tec-2589520",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2589520",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Na abordagem relacional, a propriedade de fechamento garante que a saída de uma operação sirva de entrada para outra.",
+   "back": "Fechamento da álgebra relacional: toda operação recebe relações e devolve uma relação, então o resultado de uma pode alimentar outra (consultas aninhadas). A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-042",
+   "conceptId": "tinfo-tec-1509488",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1509488",
+    "Tec · caderno TINFO 04-C06 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "No modelo relacional, os elementos ficam em tabelas bidimensionais (linhas e colunas) e se relacionam com elementos de outras tabelas.",
+   "back": "No modelo relacional, os dados ficam em relações (tabelas de linhas e colunas) ligadas por chaves a outras tabelas. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-043",
+   "conceptId": "tinfo-tec-2877484",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2877484",
+    "Tec · caderno TINFO 04-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Tabelas relacionais usam chaves primárias ou estrangeiras para criar relações entre os dados.",
+   "back": "As relações entre tabelas são feitas por chaves: a PK identifica cada linha e a FK aponta para a PK de outra tabela. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-046",
+   "conceptId": "tinfo-tec-3863461",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3863461",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "LANÇAMENTO_FISCAL em 3FN: Contribuinte (depende do CPF), Tributo (descrição e alíquota dependem do Código_Tributo) e Lançamento só com FKs e atributos do evento.",
+   "back": "Na 3FN, nenhum atributo não chave pode depender de outro atributo não chave. Descrição e alíquota dependem de Código_Tributo, e não do número do lançamento (Nº → Código_Tributo → Alíquota é dependência transitiva), então vão para a tabela Tributo. Você deixou esses campos no lançamento.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-050",
+   "conceptId": "tinfo-tec-3041190",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3041190",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Está na 3FN se estiver na 1FN e 2FN e todo atributo não chave puder ser obtido somente pela chave primária.",
+   "back": "3FN = estar na 2FN e não ter dependência transitiva: todo atributo não chave depende só da chave primária, e não de outro atributo não chave. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-051",
+   "conceptId": "tinfo-tec-3046590",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3046590",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "front": "Funcionário pode ter quantos dependentes quiser. Como modelar para ficar na 1FN?",
+   "back": "Criar a tabela DEPENDENTE com a chave do funcionário como FK: atributo multivalorado vira tabela própria. Colunas repetidas (dependente1, dependente2…) não resolvem. Na questão do Tec, você também aceitou uma alternativa errada.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-056",
+   "conceptId": "tinfo-tec-2792732",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2792732",
+    "Tec · caderno TINFO 06,07-C04 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "R(A,B,C,D,E) com A→B→C→D→E e D→A: A, B, C e D são chaves candidatas; uma tabela só, com A, B, C e D UNIQUE.",
+   "back": "Com A→B→C→D→E e D→A, A, B, C e D se determinam em ciclo, então todos são chaves candidatas e E depende de qualquer um deles. A relação já está na FNBC: basta uma tabela, com A, B, C e D únicos (UNIQUE). Você decompôs sem necessidade.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-057",
+   "conceptId": "tinfo-tec-2877427",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2877427",
+    "Tec · caderno TINFO 06-C20 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "SUM, AVG, MAX, MIN, COUNT e GROUP BY são exemplos de técnicas de agregação de dados.",
+   "back": "Funções de agregação (SUM, AVG, MAX, MIN, COUNT) com GROUP BY resumem várias linhas em um valor por grupo. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-059",
+   "conceptId": "tinfo-tec-2589525",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2589525",
+    "Tec · caderno TINFO 06-C20 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Comandos DDL criam estruturas do banco, e seu processamento inclui ou altera metadados.",
+   "back": "DDL (CREATE, ALTER, DROP) define as estruturas do banco, e o SGBD registra essas definições no catálogo, ou seja, altera metadados. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-072",
+   "conceptId": "tinfo-tec-3401358",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3401358",
+    "Tec · caderno TINFO 06-C08 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "SQL e valores faltantes: o que fazem NULLIF(comissao, 0) e COUNT(salario)?",
+   "back": "NULLIF(comissao, 0) devolve NULL quando comissao = 0 (senão, devolve a comissão). COUNT(coluna) NÃO conta as linhas com NULL; só COUNT(*) conta todas. Na questão do Tec, você aceitou que COUNT(salario) contava os nulos.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-080",
+   "conceptId": "tinfo-tec-3970294",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3970294",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "O SCD tipo 2 preserva o histórico completo criando um novo registro a cada alteração, mantendo o anterior.",
+   "back": "SCD tipo 2: a cada mudança, cria-se uma nova linha na dimensão (com nova surrogate key e vigência) e a antiga é mantida, preservando o histórico. O tipo 1 sobrescreve e perde o histórico. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-081",
+   "conceptId": "tinfo-tec-2271546",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271546",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "O esquema estrela tem tabela de fatos, várias dimensões e FKs da fato para as dimensões.",
+   "back": "Esquema estrela: uma tabela fato no centro, ligada por FKs a várias tabelas de dimensão desnormalizadas. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-085",
+   "conceptId": "tinfo-tec-3663365",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3663365",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "No OLAP, a operação de decomposição cria uma exibição bidimensional do cubo.",
+   "back": "Pelo gabarito, a decomposição (slice and dice) seleciona fatias do cubo e gera visões bidimensionais. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-086",
+   "conceptId": "tinfo-tec-1937664",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1937664",
+    "Tec · caderno TINFO 08-C14 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Drill-down mostra mais detalhe; drill-across move-se lateralmente para outro conjunto de dados, no mesmo nível de detalhe.",
+   "back": "Drill-down desce para mais detalhe (ano → mês). Drill-across passa para outra tabela fato ou cubo, mantendo o mesmo nível de detalhe. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-091",
+   "conceptId": "tinfo-tec-1510063",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1510063",
+    "Tec · caderno TINFO 08-C13 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Na estrela, a consulta passa primeiro pelas dimensões e depois pela fato, por meio das FKs.",
+   "back": "Na consulta em estrela, o SGBD filtra primeiro as dimensões (pelos atributos descritivos) e depois busca na fato as linhas com aquelas chaves. A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-tinfo-20261209-094",
+   "conceptId": "tinfo-tec-2271453",
+   "subject": "Tecnologia da Informação",
+   "topic": "Big Data",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271453",
+    "Tec · caderno TINFO 11-C17 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-11"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Variedade refere-se à quantidade de fontes que geram dados potencialmente muito desestruturados.",
+   "back": "Variedade (um dos Vs do Big Data) = diversidade de tipos e fontes de dados, muitas vezes não estruturados (texto, imagem, sensores). A afirmação está correta; você marcou Errado.",
+   "changeType": "wording"
+  }
+ ]
+}
