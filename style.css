@@ -199,3 +199,4 @@ dialog::backdrop{background:rgba(0,4,16,.75);backdrop-filter:blur(3px)}
 
 .pt-pick{display:grid;gap:10px;margin:4px 0 12px}.pt-pick label{display:flex;flex-direction:column;gap:4px}.pt-step{margin:4px 0 0!important}.pt-step small{color:var(--muted)}
 .pt-lessons{display:flex;flex-wrap:wrap;gap:8px}.pt-lessons button{padding:7px 12px;border:1px solid rgba(154,123,255,.45);border-radius:4px;background:transparent;color:var(--text);font:600 14px var(--hud,inherit);cursor:pointer}.pt-lessons button.on,.pt-lessons button.on:hover,.pt-lessons button.on:focus{background:rgba(110,80,255,.45)!important;border-color:#c9b8ff!important;color:#fff!important}.pt-lessons button small{opacity:.7;margin-left:4px}.pt-lessons .empty{color:var(--muted)}
+.pt-pick label.pt-weak{flex-direction:row;align-items:center;gap:8px}.pt-weak small{color:var(--muted)}.pt-weak input{width:18px;height:18px}

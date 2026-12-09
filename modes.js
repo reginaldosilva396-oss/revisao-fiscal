@@ -50,7 +50,7 @@
   for(const [k,n]of [...subs.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt')))ss.append(new Option(k+' ('+n+')',k));
   const last=ptMem('subject');if(last&&subs.has(last))ss.value=last;
   ss.onchange=()=>{ptMem('subject',ss.value);ptSel=new Set();ptFill();};
-  $('pt-topic').onchange=ptCount;
+  $('pt-topic').onchange=ptCount;$('pt-weak').onchange=()=>{ptMem('weak',$('pt-weak').checked);ptCount();};$('pt-weak').checked=!!ptMem('weak');
   ptSel=new Set((ptMem('lessons')||[]).filter(l=>ptData(ss.value).les.some(([k])=>k===l)));
   ptFill();
  }
@@ -65,11 +65,17 @@
  }
  function ptPicked(){
   const sub=$('pt-subject').value,d=ptData(sub),tp=$('pt-topic').value;
-  if(tp){const v=(d.top.find(([k])=>k===tp)||[,[]])[1];return {cards:v,label:sub+' · '+tp};}
+  if(tp){let v=(d.top.find(([k])=>k===tp)||[,[]])[1];if($('pt-weak').checked){const w=weakSet();v=v.filter(x=>w(x));}return {cards:v,label:sub+' · '+tp+($('pt-weak').checked?' · pontos fracos':'')};}
   const ls=d.les.filter(([k])=>ptSel.has(k)),seen=new Set(),cards=[];
   for(const [,v]of ls)for(const x of v)if(!seen.has(x.id)){seen.add(x.id);cards.push(x);}
-  const nums=ls.map(([k])=>shortLesson(k).replace('Aula ',''));
-  return {cards,label:sub+' · '+(nums.length>1?'Aulas '+nums.join(', '):ls.length?shortLesson(ls[0][0]):'')};
+  if($('pt-weak').checked){const w=weakSet();return {cards:cards.filter(x=>w(x)),label:ptLabel(sub,ls)+' · pontos fracos'};}
+  return {cards,label:ptLabel(sub,ls)};
+ }
+ function ptLabel(sub,ls){const nums=ls.map(([k])=>shortLesson(k).replace('Aula ',''));return sub+' · '+(nums.length>1?'Aulas '+nums.join(', '):ls.length?shortLesson(ls[0][0]):'');}
+ // ponto fraco: nunca visto, já errado no app (lapso ou última nota "Errei") ou com chance de lembrar abaixo de 85%
+ function weakSet(){
+  const s=A.state,last={};for(const h of s.history)if(!h.undone)last[h.cardId]=h.grade;
+  return c=>{const p=s.progress[c.id];if(!p||!p.due)return true;if((p.lapses||0)>0||last[c.id]===0)return true;const r=R.retrievability(p);return Number.isFinite(r)&&r<.85;};
  }
  function ptCount(){
   const p=ptPicked(),n=p.cards.length;
@@ -79,7 +85,7 @@
  const TEXT={
   pattern:['Padrão','Até 30 cartões do padrão escolhido: primeiro os vencidos, depois os de memória mais fraca. Padrões sem marcação no cartão são sugeridos pelo app; corrija na edição do cartão se estiver errado.'],
   contrast:['Matéria','Cartões de pares que você confunde (P1) e tabelas A × B, até 30 por vez.'],
-  pretest:['Aula ou assunto','Use antes de um Teste do Guruja: todos os cartões daquela aula ou assunto, com placar por padrão e a lista do que você errou no fim.'],
+  pretest:['Aula ou assunto','Para as atividades de Revisão e os reforços do Guruja: os seus erros dos cadernos daquela aula ou assunto, com placar por padrão e a lista do que errou no fim. Nos Testes do Guruja, não revise antes: eles valem como simulado.'],
  };
  function setMode(m){
   mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));
@@ -106,10 +112,10 @@
   render();
  }
  $('setup-start').onclick=()=>{
-  if(mode==='pretest'){const p=ptPicked();if(!p.cards.length)return A.notify('Marque pelo menos uma aula ou escolha um assunto.');return start('Pré-teste · '+p.label,p.cards.slice(0,MAX.pretest).map(c=>c.id),'pretest');}
+  if(mode==='pretest'){const p=ptPicked();if(!p.cards.length)return A.notify('Marque pelo menos uma aula ou escolha um assunto.');return start('Revisão · '+p.label,order(p.cards).slice(0,MAX.pretest).map(c=>c.id),'pretest');}
   const g=groups().find(x=>x.value===$('setup-select').value);if(!g)return;
   const list=mode==='pretest'?g.cards:order(g.cards);
-  start((mode==='pattern'?'Treino ':mode==='pretest'?'Pré-teste ':'Contraste ')+'· '+g.label,list.slice(0,MAX[mode]).map(c=>c.id),mode);
+  start((mode==='pattern'?'Treino ':mode==='pretest'?'Revisão ':'Contraste ')+'· '+g.label,list.slice(0,MAX[mode]).map(c=>c.id),mode);
  };
  function render(){
   const se=A.session;if(!se)return;
