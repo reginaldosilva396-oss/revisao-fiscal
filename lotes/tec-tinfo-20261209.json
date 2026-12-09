@@ -1,0 +1,2006 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-tinfo-20261209",
+ "source": "Erros do Tec em Tecnologia da Informação: 31 cadernos da subpasta TINFO, lidos em 08/12/2026 (mesmos da seção 3 dos PDFs de revisão teórica)",
+ "cards": [
+  {
+   "id": "tec-tinfo-20261209-001",
+   "conceptId": "tinfo-tec-1937681",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1937681",
+    "Tec · caderno TINFO 00-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "O conhecimento dá suporte ao processo decisório; representa a informação tratada, confiável e íntegra.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-002",
+   "conceptId": "tinfo-tec-259479",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/259479",
+    "Tec · caderno TINFO 00-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "SI com dados, informação, conhecimento e inteligência: certas II (inteligência = síntese, experiência e intuição, habilidade humana) e III (conhecimento exige análise e avaliação da confiabilidade).",
+   "back": "Certo. Seu erro: você marcou I e III: o item I descreve dados (fatos, textos, gráficos coletados), não informação."
+  },
+  {
+   "id": "tec-tinfo-20261209-003",
+   "conceptId": "tinfo-tec-1911791",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1911791",
+    "Tec · caderno TINFO 00-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "front": "Complete: Princípio em que \"todos os dados públicos são disponibilizados\" = ____.",
+   "back": "Princípio em que \"todos os dados públicos são disponibilizados\" = Completos. — Seu erro: você marcou \"acessíveis\" (= disponíveis ao público mais amplo e para os propósitos mais variados)."
+  },
+  {
+   "id": "tec-tinfo-20261209-004",
+   "conceptId": "tinfo-tec-1509483",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1509483",
+    "Tec · caderno TINFO 00-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Dados abertos podem ser reutilizados, mas não se permite combiná-los com conjuntos de dados não abertos.",
+   "back": "Errado. É permitida a combinação com outros conjuntos, inclusive não abertos."
+  },
+  {
+   "id": "tec-tinfo-20261209-005",
+   "conceptId": "tinfo-tec-1390274",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1390274",
+    "Tec · caderno TINFO 00-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A abertura de dados governamentais é prerrogativa de cada órgão, que dita as próprias normas.",
+   "back": "Errado. Há obrigação legal (Decreto 8.777/2016, LAI); não é escolha interna."
+  },
+  {
+   "id": "tec-tinfo-20261209-006",
+   "conceptId": "tinfo-tec-1628678",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1628678",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "O principal objetivo da ingestão de dados é organizar, armazenar e recuperar dados em tabelas relacionadas a entidades.",
+   "back": "Errado. Ingestão = capturar e trazer dados das fontes para o ambiente; organizar em tabelas é modelagem/armazenamento."
+  },
+  {
+   "id": "tec-tinfo-20261209-007",
+   "conceptId": "tinfo-tec-3293366",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3293366",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Números de contribuições, idade e valor de aposentadorias, isolados, são dados; comparados com projeções demográficas, viram informação.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-008",
+   "conceptId": "tinfo-tec-2876053",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2876053",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Dados estruturados encaixam-se nas tabelas e incluem tipos discretos como números, textos curtos e datas.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-009",
+   "conceptId": "tinfo-tec-1870417",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1870417",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Fluxos de informação não estruturados (informais) são invisíveis e nem sempre registrados, mas podem ser apoiados por gestão do conhecimento.",
+   "back": "Certo. Seu erro: você marcou que dá para tratar a informação mesmo sem inseri-la nas práticas organizacionais."
+  },
+  {
+   "id": "tec-tinfo-20261209-010",
+   "conceptId": "tinfo-tec-3600983",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3600983",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "front": "Complete: Dados do CAFIR (Receita) usados num relatório: são dados ____, livremente acessáveis, que podem estar desatualizados e exigir pré-processamento.",
+   "back": "Dados do CAFIR (Receita) usados num relatório: são dados abertos, livremente acessáveis, que podem estar desatualizados e exigir pré-processamento. — Seu erro: você marcou \"não abertos, com restrição de compartilhamento\"."
+  },
+  {
+   "id": "tec-tinfo-20261209-011",
+   "conceptId": "tinfo-tec-3437476",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3437476",
+    "Tec · caderno TINFO 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Dados abertos devem ser entendidos como aqueles de acesso público sem restrições.",
+   "back": "Errado. Dado público ≠ dado aberto: abertos exigem formato aberto, processável por máquina e licença que permita reuso; e pode haver a exigência de citar a fonte."
+  },
+  {
+   "id": "tec-tinfo-20261209-012",
+   "conceptId": "tinfo-tec-2152896",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2152896",
+    "Tec · caderno TINFO TI I 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "O conhecimento é obtido a partir de informações inseridas num mesmo e específico contexto.",
+   "back": "Errado. Isso descreve a informação (dado em contexto); conhecimento é subjetivo, informação interiorizada."
+  },
+  {
+   "id": "tec-tinfo-20261209-013",
+   "conceptId": "tinfo-tec-3195644",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195644",
+    "Tec · caderno TINFO TI I 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Exemplos de dados semiestruturados: grafos e documentos (itens II e III).",
+   "back": "Certo. Seu erro: você marcou só o III."
+  },
+  {
+   "id": "tec-tinfo-20261209-014",
+   "conceptId": "tinfo-tec-1990055",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1990055",
+    "Tec · caderno TINFO TI I 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "front": "Complete: Semiestruturados: o esquema costuma ser definido ____ dos dados, e nem sempre existirá (I); certas I e III.",
+   "back": "Semiestruturados: o esquema costuma ser definido depois dos dados, e nem sempre existirá (I); certas I e III. — Seu erro: você descartou a I."
+  },
+  {
+   "id": "tec-tinfo-20261209-015",
+   "conceptId": "tinfo-tec-2943852",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2943852",
+    "Tec · caderno TINFO TI I 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "front": "Complete: Dados abertos 5 estrelas: ____ = estruturados e em formato ____ (ex.: CSV).",
+   "back": "Dados abertos 5 estrelas: 3 estrelas = estruturados e em formato não proprietário (ex.: CSV). — Seu erro: você marcou RDF (isso é 4 estrelas)."
+  },
+  {
+   "id": "tec-tinfo-20261209-016",
+   "conceptId": "tinfo-tec-2876050",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2876050",
+    "Tec · caderno TINFO TI I 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Num portal de dados abertos, o atributo da inclusão permite aos usuários publicar informações no portal.",
+   "back": "Errado. Inclusão/acesso não discriminatório = qualquer um acessa, sem cadastro; não dá direito de publicar."
+  },
+  {
+   "id": "tec-tinfo-20261209-017",
+   "conceptId": "tinfo-tec-1990659",
+   "subject": "Tecnologia da Informação",
+   "topic": "Dados, informação e dados abertos",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1990659",
+    "Tec · caderno TINFO TI I 00-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-00"
+   ],
+   "front": "Complete: Características dos dados abertos: os itens I e II estavam com as definições ____ (disponibilidade × reuso); só III estava certo.",
+   "back": "Características dos dados abertos: os itens I e II estavam com as definições trocadas (disponibilidade × reuso); só III estava certo. — Seu erro: você marcou II e III."
+  },
+  {
+   "id": "tec-tinfo-20261209-018",
+   "conceptId": "tinfo-tec-3113263",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3113263",
+    "Tec · caderno TINFO 01-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Restrição de integridade = assegura a conformidade com regras específicas (unicidade, validade dos valores).",
+   "back": "Certo. Seu erro: você marcou reversão de transações com log, que é atomicidade/recuperação."
+  },
+  {
+   "id": "tec-tinfo-20261209-019",
+   "conceptId": "tinfo-tec-2716685",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2716685",
+    "Tec · caderno TINFO 01-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "No isolamento, ou todas as operações da transação são refletidas no banco, ou nenhuma.",
+   "back": "Errado. \"Tudo ou nada\" é atomicidade; isolamento = transações simultâneas não interferem."
+  },
+  {
+   "id": "tec-tinfo-20261209-020",
+   "conceptId": "tinfo-tec-2589519",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2589519",
+    "Tec · caderno TINFO 02-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "O modelo conceitual decompõe os requisitos em entidades e atributos atômicos e aplica regras para evitar redundância.",
+   "back": "Errado. Evitar redundância (normalização) é tarefa do modelo lógico; o conceitual é a visão abstrata do negócio."
+  },
+  {
+   "id": "tec-tinfo-20261209-021",
+   "conceptId": "tinfo-tec-2271459",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271459",
+    "Tec · caderno TINFO 02-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "A atomicidade é chave para manter os dados precisos e em conformidade com regras e políticas da empresa.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-022",
+   "conceptId": "tinfo-tec-3195677",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195677",
+    "Tec · caderno TINFO 02-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Fases do projeto de BD: certas I, II e IV.",
+   "back": "Certo. Seu erro: você marcou I, II, III e IV."
+  },
+  {
+   "id": "tec-tinfo-20261209-023",
+   "conceptId": "tinfo-tec-2876861",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2876861",
+    "Tec · caderno TINFO 02-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Os bancos relacionais, evolução dos hierárquicos e em rede, usam caminhos predefinidos por ligações e nós.",
+   "back": "Errado. Caminhos predefinidos (ponteiros) são dos modelos hierárquico e em rede; o relacional acessa por valores e chaves."
+  },
+  {
+   "id": "tec-tinfo-20261209-024",
+   "conceptId": "tinfo-tec-1930385",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1930385",
+    "Tec · caderno TINFO 02-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "front": "Complete: SGBD: item I falso, pois a propriedade é a ____ entre dados e programas (catálogo separado).",
+   "back": "SGBD: item I falso, pois a propriedade é a independência entre dados e programas (catálogo separado). — Seu erro: você marcou tudo verdadeiro."
+  },
+  {
+   "id": "tec-tinfo-20261209-025",
+   "conceptId": "tinfo-tec-3803665",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3803665",
+    "Tec · caderno TINFO 02,03-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "front": "Complete: ANSI/SPARC: ____ = modificar a estrutura de armazenamento sem afetar o esquema conceitual.",
+   "back": "ANSI/SPARC: independência física = modificar a estrutura de armazenamento sem afetar o esquema conceitual. — Seu erro: você marcou fragmentação horizontal (distribuição), que não é conceito da arquitetura de três níveis."
+  },
+  {
+   "id": "tec-tinfo-20261209-026",
+   "conceptId": "tinfo-tec-2992299",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2992299",
+    "Tec · caderno TINFO 02,03-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Níveis de abstração do SGBD: gabarito F – V – F – V.",
+   "back": "Certo. Seu erro: você marcou F – V – V – F."
+  },
+  {
+   "id": "tec-tinfo-20261209-027",
+   "conceptId": "tinfo-tec-2775900",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2775900",
+    "Tec · caderno TINFO 02,03-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Evitar redundância, função do SGBD, é impedir cópias dos mesmos dados em lugares diferentes.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-028",
+   "conceptId": "tinfo-tec-3195670",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195670",
+    "Tec · caderno TINFO 02-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "front": "Complete: Níveis de abstração: o nível ____ descreve o banco inteiro em estruturas simples, escondendo a complexidade física.",
+   "back": "Níveis de abstração: o nível lógico descreve o banco inteiro em estruturas simples, escondendo a complexidade física. — Seu erro: você marcou que as várias visões são definidas pelos mecanismos de busca (é pelos usuários)."
+  },
+  {
+   "id": "tec-tinfo-20261209-029",
+   "conceptId": "tinfo-tec-2715203",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2715203",
+    "Tec · caderno TINFO 02-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Independência lógica: mudar o nível lógico sem afetar os programas; física: mudar arquivos e índices sem afetar o lógico.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-030",
+   "conceptId": "tinfo-tec-3008462",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3008462",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Uma role do SGBD armazena a lógica de negócio no banco e pode ser executada pela aplicação.",
+   "back": "Errado. Lógica de negócio no banco = stored procedure; role é um conjunto de permissões."
+  },
+  {
+   "id": "tec-tinfo-20261209-031",
+   "conceptId": "tinfo-tec-3052807",
+   "subject": "Tecnologia da Informação",
+   "topic": "SGBD, transações e projeto de BD",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3052807",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-02"
+   ],
+   "front": "Complete: Integridade de ____ garante que as operações não sejam executadas parcialmente.",
+   "back": "Integridade de transações garante que as operações não sejam executadas parcialmente. — Seu erro: você marcou \"integridade construtiva garante as relações entre tabelas\" (isso é a referencial)."
+  },
+  {
+   "id": "tec-tinfo-20261209-032",
+   "conceptId": "tinfo-tec-2799139",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2799139",
+    "Tec · caderno TINFO 02,03-C01 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "O objetivo principal do MER é especificar a estrutura física geral do banco.",
+   "back": "Errado. O MER é conceitual: estrutura lógica abstrata, não física."
+  },
+  {
+   "id": "tec-tinfo-20261209-033",
+   "conceptId": "tinfo-tec-881778",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/881778",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "front": "Complete: No MER, entre dois conjuntos de entidades pode haver ____ conjunto de relacionamentos.",
+   "back": "No MER, entre dois conjuntos de entidades pode haver mais de um conjunto de relacionamentos. — Seu erro: você marcou que o relacionamento recursivo envolve pelo menos 3 conjuntos (envolve um, consigo mesmo)."
+  },
+  {
+   "id": "tec-tinfo-20261209-034",
+   "conceptId": "tinfo-tec-1073913",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1073913",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Esquemas relacionais a partir do DER (Heuser): só o III estava certo.",
+   "back": "Certo. Seu erro: você marcou I e II."
+  },
+  {
+   "id": "tec-tinfo-20261209-035",
+   "conceptId": "tinfo-tec-2152887",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2152887",
+    "Tec · caderno TINFO 03-C04 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Uma cardinalidade N:N gera três tabelas (as duas entidades + a associativa).",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-036",
+   "conceptId": "tinfo-tec-2239540",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2239540",
+    "Tec · caderno TINFO 03-C04 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "front": "Complete: Entidade identificada pela chave de outra + identificador próprio = ____.",
+   "back": "Entidade identificada pela chave de outra + identificador próprio = entidade fraca. — Seu erro: você marcou entidade associativa (que nasce de relacionamento N:N com atributos)."
+  },
+  {
+   "id": "tec-tinfo-20261209-037",
+   "conceptId": "tinfo-tec-2877387",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2877387",
+    "Tec · caderno TINFO 03-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "No relacionamento 1:N, a referência lógica (FK) fica na entidade do lado um.",
+   "back": "Errado. Fica no lado N: a PK do lado 1 vira FK no lado N."
+  },
+  {
+   "id": "tec-tinfo-20261209-038",
+   "conceptId": "tinfo-tec-3094593",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo entidade-relacionamento",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3094593",
+    "Tec · caderno TINFO 03-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "DER: certas II (1:1, 1:n, n:n) e III (elipses = atributos).",
+   "back": "Certo. Seu erro: você aceitou a I (\"usado em projetos que não usam banco de dados\")."
+  },
+  {
+   "id": "tec-tinfo-20261209-039",
+   "conceptId": "tinfo-tec-2589520",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2589520",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Na abordagem relacional, a propriedade de fechamento garante que a saída de uma operação sirva de entrada para outra.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-040",
+   "conceptId": "tinfo-tec-2271461",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271461",
+    "Tec · caderno TINFO 02,03,04-C03 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Visões no esquema externo exibem aos aplicativos as alterações feitas no esquema conceitual.",
+   "back": "Errado. É o contrário: as visões escondem as mudanças do conceitual (independência lógica)."
+  },
+  {
+   "id": "tec-tinfo-20261209-041",
+   "conceptId": "tinfo-tec-3046707",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3046707",
+    "Tec · caderno TINFO 04-C06 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "front": "Complete: Com candidato_ID como FK em Tabela_Concurso, um candidato pode ser lançado em ____ concursos.",
+   "back": "Com candidato_ID como FK em Tabela_Concurso, um candidato pode ser lançado em vários concursos. — Seu erro: você marcou que só é possível um concurso por candidato."
+  },
+  {
+   "id": "tec-tinfo-20261209-042",
+   "conceptId": "tinfo-tec-1509488",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1509488",
+    "Tec · caderno TINFO 04-C06 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "No modelo relacional, os elementos ficam em tabelas bidimensionais (linhas e colunas) e se relacionam com elementos de outras tabelas.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-043",
+   "conceptId": "tinfo-tec-2877484",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2877484",
+    "Tec · caderno TINFO 04-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Tabelas relacionais usam chaves primárias ou estrangeiras para criar relações entre os dados.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-044",
+   "conceptId": "tinfo-tec-1937639",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1937639",
+    "Tec · caderno TINFO 04-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Esquema de banco é a representação gráfica e simbológica dos componentes de um banco comercial, industrial ou residencial.",
+   "back": "Errado. Esquema = descrição/estrutura do banco (metadados); a definição do item é inventada."
+  },
+  {
+   "id": "tec-tinfo-20261209-045",
+   "conceptId": "tinfo-tec-3685193",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelo relacional",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3685193",
+    "Tec · caderno TINFO 04,05-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-04"
+   ],
+   "front": "Complete: Restrição que exige valores distintos e ____ = ____.",
+   "back": "Restrição que exige valores distintos e permite NULL = chave única (UNIQUE). — Seu erro: você marcou chave estrangeira."
+  },
+  {
+   "id": "tec-tinfo-20261209-046",
+   "conceptId": "tinfo-tec-3863461",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3863461",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "LANÇAMENTO_FISCAL em 3FN: Contribuinte (depende do CPF), Tributo (descrição e alíquota dependem do Código_Tributo) e Lançamento só com FKs e atributos do evento.",
+   "back": "Certo. Seu erro: você manteve descrição e alíquota no lançamento: é dependência transitiva (Nº → Código_Tributo → Alíquota)."
+  },
+  {
+   "id": "tec-tinfo-20261209-047",
+   "conceptId": "tinfo-tec-3251524",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3251524",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "front": "Complete: Formas normais baseadas em dependências ____: ____.",
+   "back": "Formas normais baseadas em dependências multivaloradas e de junção: 4FN e 5FN. — Seu erro: você marcou 3FN e FNBC (baseadas em dependências funcionais)."
+  },
+  {
+   "id": "tec-tinfo-20261209-048",
+   "conceptId": "tinfo-tec-3685179",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3685179",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "front": "Complete: Se toda coluna não chave depende ____ da PK (sem transitividade), a tabela está no mínimo na ____.",
+   "back": "Se toda coluna não chave depende diretamente da PK (sem transitividade), a tabela está no mínimo na 3FN. — Seu erro: você marcou 1FN."
+  },
+  {
+   "id": "tec-tinfo-20261209-049",
+   "conceptId": "tinfo-tec-3173544",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3173544",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A 1FN sugere separar informações repetitivas, como endereços de clientes, em outra tabela.",
+   "back": "Errado. A 1FN exige valores atômicos (sem multivalorados/compostos); separar por redundância é 2FN/3FN."
+  },
+  {
+   "id": "tec-tinfo-20261209-050",
+   "conceptId": "tinfo-tec-3041190",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3041190",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Está na 3FN se estiver na 1FN e 2FN e todo atributo não chave puder ser obtido somente pela chave primária.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-051",
+   "conceptId": "tinfo-tec-3046590",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3046590",
+    "Tec · caderno TINFO 05-C07 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Dependentes sem limite, na 1FN: só a II (criar tabela de dependentes ligada ao funcionário).",
+   "back": "Certo. Seu erro: você também aceitou a III."
+  },
+  {
+   "id": "tec-tinfo-20261209-052",
+   "conceptId": "tinfo-tec-1786325",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1786325",
+    "Tec · caderno TINFO 04,05-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "front": "Complete: DFs a→b, a→c, a→d, b→c, c→a: ____, ____ e ____ são chaves candidatas; cada uma vira um UNIQUE separado.",
+   "back": "DFs a→b, a→c, a→d, b→c, c→a: a, b e c são chaves candidatas; cada uma vira um UNIQUE separado. — Seu erro: você marcou um UNIQUE composto (a, b, c): isso só proíbe repetir a combinação."
+  },
+  {
+   "id": "tec-tinfo-20261209-053",
+   "conceptId": "tinfo-tec-1916085",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1916085",
+    "Tec · caderno TINFO 04,05-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "front": "Complete: DFs X→Y, X→Z, Z→X, Z→W: X e Z são chaves candidatas → ____ e ____ separados.",
+   "back": "DFs X→Y, X→Z, Z→X, Z→W: X e Z são chaves candidatas → unique (X) e unique (Z) separados. — Seu erro: você marcou unique (X, Z) composto."
+  },
+  {
+   "id": "tec-tinfo-20261209-054",
+   "conceptId": "tinfo-tec-2046914",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2046914",
+    "Tec · caderno TINFO 04,05-C02 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "front": "Complete: Definição: \"está na ____ se, para cada DF não trivial X → A, X é ____ ou A é membro de chave candidata\".",
+   "back": "Definição: \"está na 3FN se, para cada DF não trivial X → A, X é superchave ou A é membro de chave candidata\". — Seu erro: você marcou FNBC (na FNBC, X tem de ser superchave sempre, sem a alternativa do A)."
+  },
+  {
+   "id": "tec-tinfo-20261209-055",
+   "conceptId": "tinfo-tec-1989818",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1989818",
+    "Tec · caderno TINFO 06-C20 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "front": "Complete: DFs A→B, C→A, C→D, D→C, para a FNBC: ____, ____ e ____ separados (todo determinante tem de ser chave).",
+   "back": "DFs A→B, C→A, C→D, D→C, para a FNBC: UNIQUE (A), UNIQUE (C) e UNIQUE (D) separados (todo determinante tem de ser chave). — Seu erro: você marcou UNIQUE (A, C, D) composto."
+  },
+  {
+   "id": "tec-tinfo-20261209-056",
+   "conceptId": "tinfo-tec-2792732",
+   "subject": "Tecnologia da Informação",
+   "topic": "Normalização",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2792732",
+    "Tec · caderno TINFO 06,07-C04 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "TINFO-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "R(A,B,C,D,E) com A→B→C→D→E e D→A: A, B, C e D são chaves candidatas; uma tabela só, com A, B, C e D UNIQUE.",
+   "back": "Certo. Seu erro: você decompôs em R1 e R2 sem necessidade."
+  },
+  {
+   "id": "tec-tinfo-20261209-057",
+   "conceptId": "tinfo-tec-2877427",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2877427",
+    "Tec · caderno TINFO 06-C20 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "SUM, AVG, MAX, MIN, COUNT e GROUP BY são exemplos de técnicas de agregação de dados.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-058",
+   "conceptId": "tinfo-tec-2865834",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2865834",
+    "Tec · caderno TINFO 06-C20 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "Complete: Consulta que não dá erro e não retorna nada: ____ (condição sempre falsa).",
+   "back": "Consulta que não dá erro e não retorna nada: WHERE 2=1 (condição sempre falsa). — Seu erro: você marcou IN ('A'), que retorna a linha \"A\"."
+  },
+  {
+   "id": "tec-tinfo-20261209-059",
+   "conceptId": "tinfo-tec-2589525",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2589525",
+    "Tec · caderno TINFO 06-C20 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Comandos DDL criam estruturas do banco, e seu processamento inclui ou altera metadados.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-060",
+   "conceptId": "tinfo-tec-2589527",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2589527",
+    "Tec · caderno TINFO 06-C20 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A DML só permite descrever os dados desejados, sem especificar como obtê-los.",
+   "back": "Errado. Existe DML procedural (diz como obter) e não procedural/declarativa; o \"apenas\" torna o item errado."
+  },
+  {
+   "id": "tec-tinfo-20261209-061",
+   "conceptId": "tinfo-tec-2346704",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2346704",
+    "Tec · caderno TINFO 06,07-C04 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "Complete: Três DELETEs sobre a mesma instância de R: apagam 6, ____ e 6 registros.",
+   "back": "Três DELETEs sobre a mesma instância de R: apagam 6, 5 e 6 registros. — Seu erro: você marcou 6, 6 e 6: confira linha a linha o WHERE do comando II."
+  },
+  {
+   "id": "tec-tinfo-20261209-062",
+   "conceptId": "tinfo-tec-1937630",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1937630",
+    "Tec · caderno TINFO 06,07-C04 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "\"select campo from tabela2 except select campo from tabela1\" retorna 5, 5, 8, 8, 9.",
+   "back": "Errado. EXCEPT elimina duplicatas e o 7 (presente nas duas): o resultado é 5, 8, 9."
+  },
+  {
+   "id": "tec-tinfo-20261209-063",
+   "conceptId": "tinfo-tec-3291765",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3291765",
+    "Tec · caderno TINFO 06-C12 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "SELECT * FROM PESSOA LIMIT 5, 10 retorna 10 registros a partir do 6º.",
+   "back": "Certo. No MySQL, LIMIT deslocamento, quantidade: pula 5, traz 10."
+  },
+  {
+   "id": "tec-tinfo-20261209-064",
+   "conceptId": "tinfo-tec-2876860",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2876860",
+    "Tec · caderno TINFO 06-C15 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A cláusula FROM corresponde à seleção do predicado sobre os atributos da relação definida no SELECT.",
+   "back": "Errado. Predicado (filtro) é o WHERE; o FROM indica as tabelas."
+  },
+  {
+   "id": "tec-tinfo-20261209-065",
+   "conceptId": "tinfo-tec-2771987",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2771987",
+    "Tec · caderno TINFO 06-C15 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "Complete: LIKE: o curinga de um caractere é o ____, não o hífen; gabarito F – F – V.",
+   "back": "LIKE: o curinga de um caractere é o sublinhado (_), não o hífen; gabarito F – F – V. — Seu erro: você marcou F – V – V."
+  },
+  {
+   "id": "tec-tinfo-20261209-066",
+   "conceptId": "tinfo-tec-2589526",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2589526",
+    "Tec · caderno TINFO 06-C15 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "Com UNION é possível unir o resultado de duas instruções SELECT quaisquer.",
+   "back": "Errado. Os SELECTs têm de ser compatíveis: mesmo número de colunas e tipos."
+  },
+  {
+   "id": "tec-tinfo-20261209-067",
+   "conceptId": "tinfo-tec-2271463",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271463",
+    "Tec · caderno TINFO 06-C15 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "No SELECT, a cláusula WHERE define que o resultado é o produto cartesiano das tabelas.",
+   "back": "Errado. O produto cartesiano vem do FROM com várias tabelas; o WHERE filtra."
+  },
+  {
+   "id": "tec-tinfo-20261209-068",
+   "conceptId": "tinfo-tec-2157881",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2157881",
+    "Tec · caderno TINFO 06-C15 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "O CREATE cria tabelas e domínios, mas não é usado para criar views.",
+   "back": "Errado. Views são criadas com CREATE VIEW."
+  },
+  {
+   "id": "tec-tinfo-20261209-069",
+   "conceptId": "tinfo-tec-3401337",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3401337",
+    "Tec · caderno TINFO 06-C09 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "Complete: WHERE filtra antes do GROUP BY; HAVING, depois; e é possível usar WHERE e HAVING na mesma consulta: ____.",
+   "back": "WHERE filtra antes do GROUP BY; HAVING, depois; e é possível usar WHERE e HAVING na mesma consulta: V – V – V. — Seu erro: você marcou o terceiro como falso."
+  },
+  {
+   "id": "tec-tinfo-20261209-070",
+   "conceptId": "tinfo-tec-3685182",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3685182",
+    "Tec · caderno TINFO 06-C09 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "Complete: CRUD (criar, ler, atualizar, apagar registros) é exemplo de ____.",
+   "back": "CRUD (criar, ler, atualizar, apagar registros) é exemplo de DML. — Seu erro: você marcou DDL."
+  },
+  {
+   "id": "tec-tinfo-20261209-071",
+   "conceptId": "tinfo-tec-3685190",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3685190",
+    "Tec · caderno TINFO 06-C08 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "Complete: Tabela com 100 linhas: LIMIT 20 OFFSET 90 pula 90 e traz os registros ____ (só sobram 10).",
+   "back": "Tabela com 100 linhas: LIMIT 20 OFFSET 90 pula 90 e traz os registros 91 a 100 (só sobram 10). — Seu erro: você marcou 71 a 90."
+  },
+  {
+   "id": "tec-tinfo-20261209-072",
+   "conceptId": "tinfo-tec-3401358",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3401358",
+    "Tec · caderno TINFO 06-C08 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Valores faltantes: só a II está certa (NULLIF(comissao, 0) retorna NULL só quando comissao = 0).",
+   "back": "Certo. Seu erro: você marcou I, II e III; mas COUNT(salario) não conta os NULL."
+  },
+  {
+   "id": "tec-tinfo-20261209-073",
+   "conceptId": "tinfo-tec-3663350",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3663350",
+    "Tec · caderno TINFO 06-C08 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "O JOIN permite apresentar informações de diversas tabelas em um ou mais conjuntos de resultados.",
+   "back": "Errado. O JOIN gera um conjunto de resultado."
+  },
+  {
+   "id": "tec-tinfo-20261209-074",
+   "conceptId": "tinfo-tec-3365789",
+   "subject": "Tecnologia da Informação",
+   "topic": "SQL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3365789",
+    "Tec · caderno TINFO 06-C08 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-06"
+   ],
+   "front": "Complete: Listar pagamentos com fornecedor: INNER JOIN Fornecedores ON p.____ = f.____.",
+   "back": "Listar pagamentos com fornecedor: INNER JOIN Fornecedores ON p.IDFornecedor = f.IDFornecedor. — Seu erro: você marcou LEFT JOIN ligando IDPagamento a IDFornecedor (chaves erradas)."
+  },
+  {
+   "id": "tec-tinfo-20261209-075",
+   "conceptId": "tinfo-tec-3400964",
+   "subject": "Tecnologia da Informação",
+   "topic": "BI, DW e ETL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3400964",
+    "Tec · caderno TINFO 07-C10 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-07"
+   ],
+   "front": "Complete: BI gera consultas e relatórios para a gestão (V); \"ambiente que ingere grande quantidade de dados de vários tipos\" descreve ____ (F): V – F – V – F.",
+   "back": "BI gera consultas e relatórios para a gestão (V); \"ambiente que ingere grande quantidade de dados de vários tipos\" descreve Data Lake (F): V – F – V – F. — Seu erro: você marcou a segunda como verdadeira."
+  },
+  {
+   "id": "tec-tinfo-20261209-076",
+   "conceptId": "tinfo-tec-2877414",
+   "subject": "Tecnologia da Informação",
+   "topic": "BI, DW e ETL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2877414",
+    "Tec · caderno TINFO 07-C10 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-07"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "DWs são orientados por assunto, variáveis no tempo e não voláteis, mas não são a melhor opção para dados históricos.",
+   "back": "Errado. Guardar histórico é justamente característica do DW."
+  },
+  {
+   "id": "tec-tinfo-20261209-077",
+   "conceptId": "tinfo-tec-3400962",
+   "subject": "Tecnologia da Informação",
+   "topic": "BI, DW e ETL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3400962",
+    "Tec · caderno TINFO 07-C10 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-07"
+   ],
+   "front": "Complete: Resumir dados agrupando e aplicando soma, média, contagem, máximo ou mínimo = ____.",
+   "back": "Resumir dados agrupando e aplicando soma, média, contagem, máximo ou mínimo = agregação. — Seu erro: você marcou junção."
+  },
+  {
+   "id": "tec-tinfo-20261209-078",
+   "conceptId": "tinfo-tec-3663364",
+   "subject": "Tecnologia da Informação",
+   "topic": "BI, DW e ETL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3663364",
+    "Tec · caderno TINFO 07-C10 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-07"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A junção do ETL aplica regras de negócio para obter novos valores a partir dos existentes.",
+   "back": "Errado. Isso é derivação; junção (integração) vincula dados de fontes diferentes."
+  },
+  {
+   "id": "tec-tinfo-20261209-079",
+   "conceptId": "tinfo-tec-3872535",
+   "subject": "Tecnologia da Informação",
+   "topic": "BI, DW e ETL",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3872535",
+    "Tec · caderno TINFO 07-C10 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-07"
+   ],
+   "front": "Complete: Junção/integração no ETL = ____.",
+   "back": "Junção/integração no ETL = vincular dados semelhantes de diferentes fontes. — Seu erro: você marcou \"aplicar regras de negócio para calcular novos valores\" (derivação)."
+  },
+  {
+   "id": "tec-tinfo-20261209-080",
+   "conceptId": "tinfo-tec-3970294",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3970294",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "O SCD tipo 2 preserva o histórico completo criando um novo registro a cada alteração, mantendo o anterior.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-081",
+   "conceptId": "tinfo-tec-2271546",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271546",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "O esquema estrela tem tabela de fatos, várias dimensões e FKs da fato para as dimensões.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-082",
+   "conceptId": "tinfo-tec-576922",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/576922",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A fato deve se ligar às dimensões pela chave primária da fonte original, com o mesmo valor, para manter o histórico.",
+   "back": "Errado. Usa-se surrogate key (artificial) nas dimensões; é ela que permite o histórico (SCD 2)."
+  },
+  {
+   "id": "tec-tinfo-20261209-083",
+   "conceptId": "tinfo-tec-1813373",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1813373",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "front": "Complete: Fato ligada diretamente às tabelas de dimensão = ____.",
+   "back": "Fato ligada diretamente às tabelas de dimensão = star schema. — Seu erro: você marcou snowflake (dimensões normalizadas em subdimensões)."
+  },
+  {
+   "id": "tec-tinfo-20261209-084",
+   "conceptId": "tinfo-tec-726122",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/726122",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "front": "Complete: Navegar até detalhes que estão ____ (a origem) = ____.",
+   "back": "Navegar até detalhes que estão em outra estrutura (a origem) = drill-through. — Seu erro: você marcou drill-across (vai para outra fato, no mesmo nível)."
+  },
+  {
+   "id": "tec-tinfo-20261209-085",
+   "conceptId": "tinfo-tec-3663365",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3663365",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "No OLAP, a operação de decomposição cria uma exibição bidimensional do cubo.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-086",
+   "conceptId": "tinfo-tec-1937664",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1937664",
+    "Tec · caderno TINFO 08-C14 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Drill-down mostra mais detalhe; drill-across move-se lateralmente para outro conjunto de dados, no mesmo nível de detalhe.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-087",
+   "conceptId": "tinfo-tec-3558078",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3558078",
+    "Tec · caderno TINFO 08-C13 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "front": "Complete: Benefício da modelagem multidimensional para órgãos de controle: ____ dos gastos.",
+   "back": "Benefício da modelagem multidimensional para órgãos de controle: transparência e auditoria dos gastos. — Seu erro: você marcou redução do tempo de cadastro de servidores (tarefa transacional)."
+  },
+  {
+   "id": "tec-tinfo-20261209-088",
+   "conceptId": "tinfo-tec-3663368",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3663368",
+    "Tec · caderno TINFO 08-C13 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A dimensão traz domínio (tipo de produto) e a fato traz informações de evento, como a data da venda e o nome do cliente.",
+   "back": "Errado. Data e nome do cliente são descritivos (dimensões Tempo e Cliente); na fato ficam medidas e FKs."
+  },
+  {
+   "id": "tec-tinfo-20261209-089",
+   "conceptId": "tinfo-tec-2792643",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2792643",
+    "Tec · caderno TINFO 08-C13 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "front": "Complete: Dimensão tempo ligada à fato duas vezes (data de início e de fim) = ____.",
+   "back": "Dimensão tempo ligada à fato duas vezes (data de início e de fim) = role-playing dimension. — Seu erro: você marcou degenerada (atributo guardado na própria fato)."
+  },
+  {
+   "id": "tec-tinfo-20261209-090",
+   "conceptId": "tinfo-tec-2579736",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2579736",
+    "Tec · caderno TINFO 08-C13 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "front": "Complete: Floco de neve, em relação à estrela, ____ (dimensões normalizadas).",
+   "back": "Floco de neve, em relação à estrela, reduz o espaço em disco (dimensões normalizadas). — Seu erro: você marcou \"drill up para aumento e drill down para diminuição do detalhe\": está invertido."
+  },
+  {
+   "id": "tec-tinfo-20261209-091",
+   "conceptId": "tinfo-tec-1510063",
+   "subject": "Tecnologia da Informação",
+   "topic": "Modelagem dimensional e OLAP",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1510063",
+    "Tec · caderno TINFO 08-C13 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Na estrela, a consulta passa primeiro pelas dimensões e depois pela fato, por meio das FKs.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-092",
+   "conceptId": "tinfo-tec-3201948",
+   "subject": "Tecnologia da Informação",
+   "topic": "Big Data",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3201948",
+    "Tec · caderno TINFO 08,11-C05 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-11"
+   ],
+   "front": "Complete: Camada de processamento da arquitetura de Big Data: ____ os dados com algoritmos.",
+   "back": "Camada de processamento da arquitetura de Big Data: transforma e analisa os dados com algoritmos. — Seu erro: você marcou gestão de segurança e acesso (camada de governança)."
+  },
+  {
+   "id": "tec-tinfo-20261209-093",
+   "conceptId": "tinfo-tec-3052801",
+   "subject": "Tecnologia da Informação",
+   "topic": "Big Data",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3052801",
+    "Tec · caderno TINFO 11-C17 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-11"
+   ],
+   "front": "Complete: Arquitetura que mais se assemelha a Big Data: ____ (dados brutos, todos os tipos, grande volume).",
+   "back": "Arquitetura que mais se assemelha a Big Data: data lake (dados brutos, todos os tipos, grande volume). — Seu erro: você marcou data lakehouse."
+  },
+  {
+   "id": "tec-tinfo-20261209-094",
+   "conceptId": "tinfo-tec-2271453",
+   "subject": "Tecnologia da Informação",
+   "topic": "Big Data",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271453",
+    "Tec · caderno TINFO 11-C17 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-11"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "front": "Variedade refere-se à quantidade de fontes que geram dados potencialmente muito desestruturados.",
+   "back": "Certo. Você marcou Errado (o enunciado está correto como escrito)."
+  },
+  {
+   "id": "tec-tinfo-20261209-095",
+   "conceptId": "tinfo-tec-621113",
+   "subject": "Tecnologia da Informação",
+   "topic": "Big Data",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/621113",
+    "Tec · caderno TINFO 11-C17 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-11"
+   ],
+   "front": "Complete: Big Data: ____ coletam automaticamente dados de sites de navegação ruim ou bancos difíceis.",
+   "back": "Big Data: scrapers coletam automaticamente dados de sites de navegação ruim ou bancos difíceis. — Seu erro: você marcou que sistemas de recomendação são métodos de computação distribuída para programar clusters (isso descreve Hadoop/Spark)."
+  },
+  {
+   "id": "tec-tinfo-20261209-096",
+   "conceptId": "tinfo-tec-1718741",
+   "subject": "Tecnologia da Informação",
+   "topic": "Big Data",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1718741",
+    "Tec · caderno TINFO 11-C16 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-11"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "front": "A variedade é o V relacionado a métodos para identificar se um conjunto de dados é Big Data.",
+   "back": "Errado. Variedade = diversidade de tipos e formatos."
+  },
+  {
+   "id": "tec-tinfo-20261209-097",
+   "conceptId": "tinfo-tec-2690370",
+   "subject": "Tecnologia da Informação",
+   "topic": "Hadoop, Spark e Kafka",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2690370",
+    "Tec · caderno TINFO 12-C19 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-12"
+   ],
+   "front": "Complete: Para ampliar o armazenamento (persistência) do cluster Kafka: novos ____.",
+   "back": "Para ampliar o armazenamento (persistência) do cluster Kafka: novos brokers. — Seu erro: você marcou producers (quem publica eventos)."
+  },
+  {
+   "id": "tec-tinfo-20261209-098",
+   "conceptId": "tinfo-tec-3558071",
+   "subject": "Tecnologia da Informação",
+   "topic": "Hadoop, Spark e Kafka",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3558071",
+    "Tec · caderno TINFO 12-C18 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-12"
+   ],
+   "front": "Complete: Principal benefício do Hadoop para dados fiscais na questão: ____ com eficiência.",
+   "back": "Principal benefício do Hadoop para dados fiscais na questão: identificar fraudes e evasão com eficiência. — Seu erro: você marcou redução de custos e latência paralela."
+  },
+  {
+   "id": "tec-tinfo-20261209-099",
+   "conceptId": "tinfo-tec-2266839",
+   "subject": "Tecnologia da Informação",
+   "topic": "Hadoop, Spark e Kafka",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2266839",
+    "Tec · caderno TINFO 12-C18 (pasta ÁREA FISCAL - GURUJA)"
+   ],
+   "revision": 1,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-12"
+   ],
+   "front": "Complete: Afirmativa INCORRETA sobre replicação no HDFS: \"bloco replicado com segurança quando as ____ réplicas são verificadas\".",
+   "back": "Afirmativa INCORRETA sobre replicação no HDFS: \"bloco replicado com segurança quando as três réplicas são verificadas\". — Seu erro: você marcou outra; atenção ao \"incorreta\" do comando."
+  }
+ ]
+}

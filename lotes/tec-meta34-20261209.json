@@ -1,0 +1,538 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-meta34-20261209",
+ "source": "Erros do Tec da Meta 34 do Guruja: DTRIB Teste 16-18 (C14), CTBGA CPC 12 (C29), TINFO NoSQL (C21), RLOG aula 05 (C07) — lidos em 09/12/2026",
+ "cards": [
+  {
+   "id": "tec-meta34-20261209-001",
+   "conceptId": "dtrib-tec-2867723-1",
+   "subject": "Direito Tributário",
+   "topic": "IBS: bens de capital",
+   "front": "A lei complementar do IBS pode desonerar a aquisição de bens de capital por meio de imunidade.",
+   "back": "Errado. Os três meios do art. 156-A, §5º, V, são: crédito integral e imediato, diferimento ou redução em 100% das alíquotas. Imunidade não está na lista (e \"redução de 50%\" também não). Você marcou I e II; o gabarito era só I.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2867723",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-meta34-20261209-002",
+   "conceptId": "dtrib-tec-2867723-2",
+   "subject": "Direito Tributário",
+   "topic": "IBS: bens de capital",
+   "front": "IBS/CBS: quais são os 3 meios de desonerar a aquisição de bens de capital (art. 156-A, §5º, V)?",
+   "back": "1) Crédito integral e imediato · 2) diferimento · 3) redução em 100% das alíquotas. Pegadinhas da banca: \"imunidade\" e \"redução de 50%\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2867723",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-meta34-20261209-003",
+   "conceptId": "dtrib-tec-3195392-3",
+   "subject": "Direito Tributário",
+   "topic": "Comitê Gestor do IBS",
+   "front": "O Comitê Gestor do IBS instrui os processos do contencioso administrativo, cabendo a decisão final ao CONFAZ.",
+   "back": "Errado. O próprio Comitê Gestor DECIDE o contencioso administrativo (art. 156-B, III). CONFAZ, CARF e STN não entram. Você marcou esta; o gabarito era \"efetuar as compensações\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195392",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-meta34-20261209-004",
+   "conceptId": "dtrib-tec-3195392-4",
+   "subject": "Direito Tributário",
+   "topic": "Comitê Gestor do IBS",
+   "front": "Quais são as competências do Comitê Gestor do IBS (art. 156-B)?",
+   "back": "I · editar regulamento ÚNICO e uniformizar a interpretação · II · arrecadar, efetuar as COMPENSAÇÕES e distribuir o produto da arrecadação aos entes · III · DECIDIR o contencioso administrativo. Tudo dentro do próprio Comitê, sem CONFAZ, CARF ou STN.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195392",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "tec-meta34-20261209-005",
+   "conceptId": "dtrib-tec-3195504-5",
+   "subject": "Direito Tributário",
+   "topic": "Reforma: lei ordinária × LC",
+   "front": "Reforma tributária × veículo: o que vai por lei ordinária e o que exige lei complementar?",
+   "back": "Só a ALÍQUOTA sai por lei ordinária (CBS: lei federal; IBS: lei específica de cada ente). Você marcou \"distribuição do produto do IBS\", que é matéria de LC.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195504",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Lei ordinária",
+    "b": "Lei complementar",
+    "rows": [
+     [
+      "Alíquota da CBS",
+      "Sim (lei federal)",
+      "—"
+     ],
+     [
+      "Alíquota do IBS",
+      "Sim (lei específica de cada ente)",
+      "—"
+     ],
+     [
+      "Distribuição do produto do IBS",
+      "—",
+      "Sim"
+     ],
+     [
+      "IBS não recolhido no prazo",
+      "—",
+      "Sim"
+     ],
+     [
+      "Processo administrativo fiscal do IBS",
+      "—",
+      "Sim"
+     ],
+     [
+      "Produtos da cesta básica com alíquota zero",
+      "—",
+      "Sim"
+     ]
+    ]
+   },
+   "infographic": "revisao-dtrib-aula-17-cbs"
+  },
+  {
+   "id": "tec-meta34-20261209-006",
+   "conceptId": "dtrib-tec-2782695-6",
+   "subject": "Direito Tributário",
+   "topic": "Repartição: Estados",
+   "front": "Cabem aos Estados 50% do ITR relativo aos imóveis neles situados.",
+   "back": "Errado. O ITR é repartido com os MUNICÍPIOS: 50%, ou 100% se o Município optar por fiscalizar e cobrar (art. 158, II). Você marcou esta; o gabarito era 10% do IPI proporcional às exportações (art. 159, II).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2782695",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-007",
+   "conceptId": "dtrib-tec-2782695-7",
+   "subject": "Direito Tributário",
+   "topic": "Repartição: Estados",
+   "front": "Repasses da União aos ESTADOS e DF: quais e quanto?",
+   "back": "FPE: 21,5% do IR e do IPI (art. 159, I, a) · IPI-exportação: 10%, proporcional às exportações (art. 159, II) · imposto residual: 20% (art. 157, II) · CIDE-combustíveis: 29% (art. 159, III) · IRRF que o próprio Estado retém: 100% (art. 157, I). A EC 132 acrescentou o Imposto Seletivo às bases do FPE e do IPI-exportação.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2782695",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-008",
+   "conceptId": "dtrib-tec-2266218-8",
+   "subject": "Direito Tributário",
+   "topic": "Repartição: IPI",
+   "front": "Do IPI, os Estados e o DF recebem 21,5% pelo FPE e 20% proporcionalmente às exportações de produtos industrializados.",
+   "back": "Errado. São 21,5% pelo FPE e 10% pelas exportações (gabarito E). 20% é a parte dos Estados no imposto RESIDUAL. Você trocou os números.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2266218",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-009",
+   "conceptId": "dtrib-tec-2230222-9",
+   "subject": "Direito Tributário",
+   "topic": "Repartição: CIDE e cálculo das cotas",
+   "front": "A União entrega 29% do produto da CIDE-combustíveis aos Estados e ao DF, distribuídos na forma da lei.",
+   "back": "Certo (art. 159, III). Você marcou \"20% do IPI pelas exportações\", mas são 10%. Outras pegadinhas da questão: FPE é 21,5% (não 22,5%), há exceções à vedação de retenção (art. 160, §1º) e quem calcula as cotas dos fundos é o TCU, não o TCE (art. 161, parágrafo único).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2230222",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-010",
+   "conceptId": "dtrib-tec-2888283-10",
+   "subject": "Direito Tributário",
+   "topic": "Repartição: jurisprudência",
+   "front": "É vedado à União conceder incentivos e isenções de IR e IPI que reduzam as cotas do FPM.",
+   "back": "Errado. Para o STF (Tema 653), a União pode conceder benefícios de IR e IPI mesmo que isso reduza o FPM: a repartição incide sobre o que for efetivamente arrecadado. Na mesma questão: o IRRF sobre pagamentos do Município a pessoas físicas ou jurídicas contratadas pertence ao MUNICÍPIO, não à União (Tema 1130); e o FNDR foi criado pela reforma (V). Gabarito F – F – V.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2888283",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-011",
+   "conceptId": "dtrib-tec-3129632-11",
+   "subject": "Direito Tributário",
+   "topic": "IRRF de servidor estadual",
+   "front": "Servidor estadual quer restituir IR retido a maior no contracheque. Contra quem é a ação?",
+   "back": "Só contra o ESTADO: ele é o destinatário integral do IRRF que retém (art. 157, I; Súmula 447 do STJ). Não há litisconsórcio com a União, apesar de ela ser a instituidora. Você marcou litisconsórcio necessário.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3129632",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-012",
+   "conceptId": "dtrib-tec-2590731-12",
+   "subject": "Direito Tributário",
+   "topic": "Repartição: retenção e condicionamento",
+   "front": "Os Estados podem condicionar a entrega dos recursos da repartição aos Municípios ao pagamento de créditos de suas autarquias.",
+   "back": "Certo (art. 160, §1º, I). A vedação de reter tem exceções: pagamento de créditos do ente, inclusive de suas autarquias (I); cumprimento dos mínimos de saúde (II); e renegociações de débitos com a União podem prever dedução das cotas do FPM ou de precatórios federais (§2º). Gabarito V, V, V; você marcou F, V, F.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2590731",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-013",
+   "conceptId": "dtrib-tec-2274878-13",
+   "subject": "Direito Tributário",
+   "topic": "Repartição: retenção e condicionamento",
+   "front": "É vedado à União e aos Estados restringir ou condicionar a entrega de recursos do FPM a qualquer critério.",
+   "back": "Errado: \"qualquer critério\" ignora as exceções do art. 160, §1º (créditos do ente e de suas autarquias; mínimos da saúde). Na mesma questão: o IRRF do Município alcança também pagamentos a pessoas jurídicas (Tema 1130), e o ITCMD não é repartido. Gabarito: só II certo; você marcou II e III.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2274878",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-014",
+   "conceptId": "dtrib-tec-1702846-14",
+   "subject": "Direito Tributário",
+   "topic": "ICMS dos Municípios (EC 108)",
+   "front": "Parcela do ICMS dos Municípios (25%) após a EC 108/2020: como é distribuída?",
+   "back": "No MÍNIMO 65% pelo valor adicionado em cada território · ATÉ 35% conforme lei estadual, com no mínimo 10 pontos percentuais por indicadores de educação (aprendizagem e equidade) (art. 158, parágrafo único). Você aceitou \"65% no máximo\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1702846",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-015",
+   "conceptId": "dtrib-tec-614152-15",
+   "subject": "Direito Tributário",
+   "topic": "ICMS: benefícios e repasse",
+   "front": "A concessão de benefícios fiscais de ICMS pelo Estado não pode reduzir o repasse de 25% aos Municípios, porque a titularidade dessa receita não é exclusiva do Estado.",
+   "back": "Certo, segundo o gabarito (CESPE, PGE-PE 2018): as duas asserções são verdadeiras e a II justifica a I (STF, RE 572.762). Você marcou que a II não justificava a I. Contraste: benefício de IR/IPI concedido pela União PODE reduzir o FPM (Tema 653).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/614152",
+    "Tec · Aulas 16,17,18 - C14. DTRIB (Teste - Geral) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-18"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "infographic": "revisao-dtrib-aula-18-reparticao"
+  },
+  {
+   "id": "tec-meta34-20261209-016",
+   "conceptId": "ctbga-tec-856338-16",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 12: venda a prazo",
+   "front": "Venda de 100.000 a receber em 10 meses; VP 86.000; após 1 mês, VP 87.000. Receita financeira total e do 1º mês? Lançamento?",
+   "back": "Total 14.000 (100.000 − 86.000); 1º mês 1.000 (87.000 − 86.000). D Juros a apropriar (retificadora do ativo, saldo CREDOR) / C Receita financeira. Ao apropriar, a retificadora é DEBITADA. Você marcou \"a crédito\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/856338",
+    "Tec · Aula 33 - C29. CTBGA (Questões) — CPC 12 · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "tec-meta34-20261209-017",
+   "conceptId": "ctbga-tec-856339-17",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 12: compra a prazo",
+   "front": "Imobilizado de 80.000 em 10 × 8.000; VP 75.500. Como registrar o financiamento e apropriar os juros?",
+   "back": "Financiamento 80.000 com retificadora \"encargos financeiros a transcorrer\" de 4.500 (saldo DEVEDOR); ativo a 75.500. A apropriação NÃO é linear (taxa efetiva) e CREDITA a retificadora: D Despesa financeira / C Encargos a transcorrer. Você marcou 450 por mês, a débito.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/856339",
+    "Tec · Aula 33 - C29. CTBGA (Questões) — CPC 12 · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "tec-meta34-20261209-018",
+   "conceptId": "ctbga-tec-856339-18",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 12: AVP",
+   "front": "AVP do ativo (venda a prazo) × AVP do passivo (compra a prazo)",
+   "back": "Regra de ouro: ao apropriar, a retificadora vai \"desfazendo\" o próprio saldo. Do ativo, saldo credor → debita; do passivo, saldo devedor → credita.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/856339",
+    "Tec · Aula 33 - C29. CTBGA (Questões) — CPC 12 · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Ativo: venda a prazo",
+    "b": "Passivo: compra a prazo",
+    "rows": [
+     [
+      "Retificadora",
+      "Juros a apropriar (saldo credor)",
+      "Encargos a transcorrer (saldo devedor)"
+     ],
+     [
+      "Ao apropriar",
+      "DEBITA a retificadora",
+      "CREDITA a retificadora"
+     ],
+     [
+      "Contrapartida",
+      "C Receita financeira",
+      "D Despesa financeira"
+     ],
+     [
+      "Cálculo",
+      "Taxa efetiva (não linear)",
+      "Taxa efetiva (não linear)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tec-meta34-20261209-019",
+   "conceptId": "tinfo-tec-2876864-19",
+   "subject": "Tecnologia da Informação",
+   "topic": "NoSQL: escalabilidade",
+   "front": "Embora o armazenamento NoSQL costume ser mais otimizado que o relacional, o ganho de escalabilidade diminui à medida que o modelo de dados fica mais complexo.",
+   "back": "Certo. NoSQL escala bem com modelos simples (chave-valor, documento); com muitos relacionamentos e consultas complexas a vantagem cai. Você marcou Errado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2876864",
+    "Tec · Aula 13 - C21.TINFO I (Questões) — NoSQL · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "infographic": "meta-32-ti-nosql"
+  },
+  {
+   "id": "tec-meta34-20261209-020",
+   "conceptId": "rlog-tec-3249754-20",
+   "subject": "Raciocínio Lógico",
+   "topic": "Dedução, indução e abdução",
+   "front": "\"João e Maria têm cabelo preto; logo, os filhos deles terão cabelo preto\": a conclusão é abdutiva.",
+   "back": "Errado. É INDUÇÃO: projeta de casos observados para uma generalização ou previsão. Abdução parte de um fato observado para a hipótese que melhor o EXPLICA (\"a rua está molhada → deve ter chovido\"). Você marcou Certo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3249754",
+    "Tec · Aula 05 - C07. RLOG (Questões) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "RLOG-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "meta-31-rlog-argumentacao-logica"
+  },
+  {
+   "id": "tec-meta34-20261209-021",
+   "conceptId": "rlog-tec-3249754-21",
+   "subject": "Raciocínio Lógico",
+   "topic": "Dedução, indução e abdução",
+   "front": "Dedução × indução × abdução",
+   "back": "Pergunta-teste: a conclusão é garantida (dedução), uma generalização/previsão (indução) ou a melhor explicação de um fato (abdução)?",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3249754",
+    "Tec · Aula 05 - C07. RLOG (Questões) · Meta 34 do Guruja"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "RLOG-AULA-05"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Indução",
+    "b": "Abdução",
+    "rows": [
+     [
+      "Direção",
+      "Casos → generalização ou previsão",
+      "Fato observado → causa provável"
+     ],
+     [
+      "Exemplo",
+      "Pais de cabelo preto → filhos de cabelo preto",
+      "Rua molhada → choveu"
+     ],
+     [
+      "Certeza",
+      "Provável",
+      "Plausível (melhor explicação)"
+     ],
+     [
+      "Dedução (contraste)",
+      "Conclusão necessária se as premissas forem verdadeiras",
+      "—"
+     ]
+    ]
+   },
+   "infographic": "meta-31-rlog-argumentacao-logica"
+  }
+ ]
+}
