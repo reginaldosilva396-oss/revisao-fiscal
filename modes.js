@@ -78,7 +78,7 @@
   return c=>{const p=s.progress[c.id];if(!p||!p.due)return true;if((p.lapses||0)>0||last[c.id]===0)return true;const r=R.retrievability(p);return Number.isFinite(r)&&r<.85;};
  }
  function ptCount(){
-  const p=ptPicked(),n=p.cards.length;
+  const p=ptPicked(),n=p.cards.length;window.Material?.showPick($('pt-subject').value,[...ptSel],!!$('pt-topic').value);
   $('pt-count').textContent=n?n+' cartões'+(n>MAX.pretest?' (o pré-teste usa os primeiros '+MAX.pretest+')':''):'Marque uma ou mais aulas, ou escolha um assunto.';
   $('setup-start').disabled=!n;
  }

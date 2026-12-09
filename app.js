@@ -52,6 +52,7 @@ function reveal(){
   document.querySelector(ok?'[data-grade="4"]':'[data-grade="0"]').classList.add('suggest');
  }
  const info=window.Infograficos?.match(current);$('info-link').hidden=!info;$('info-link').onclick=()=>info&&window.Infograficos.open(info);
+ window.Material?.showFor(current);
 }
 function grade(g){
  if(!current||!s||!revealed)return;
