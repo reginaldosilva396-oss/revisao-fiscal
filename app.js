@@ -16,7 +16,19 @@ function correctionNode(text){
  while((m=re.exec(rest))){if(m.index>last)p.append(rest.slice(last,m.index));p.append(m[1]!==undefined?el('del',{text:m[1]}):el('ins',{text:m[2]}));last=re.lastIndex;}
  if(last<rest.length)p.append(rest.slice(last));return p;
 }
+function backNodes(text){
+ const p=R.backParts(text);if(!p)return [el('p',{text})];
+ const out=[];if(p.intro)out.push(el('p',{class:'back-intro',text:p.intro}));
+ out.push(el(p.ordered?'ol':'ul',{class:'back-list'},...p.items.map(x=>el('li',{text:x}))));
+ if(p.outro)out.push(el('p',{class:'back-outro',text:p.outro}));return out;
+}
 function tableNode(t){
+ // no celular a tabela vira blocos empilhados (critério → A e B), sem estourar a margem
+ const wrap=el('div',{class:'pair-wrap'});
+ const stack=el('div',{class:'pair-stack'},...t.rows.map(r=>el('div',{class:'ps-row'},el('b',{text:String(r[0])}),el('div',{class:'ps-line'},el('span',{class:'ps-k',text:t.a||'A'}),el('span',{text:String(r[1])})),el('div',{class:'ps-line'},el('span',{class:'ps-k b',text:t.b||'B'}),el('span',{text:String(r[2])})))));
+ wrap.append(tableNode0(t),stack);return wrap;
+}
+function tableNode0(t){
  const tb=el('table',{class:'pair'}),head=el('tr',{},el('th',{text:'Critério'}),el('th',{text:t.a||'A'}),el('th',{text:t.b||'B'}));tb.append(head);
  for(const r of t.rows)tb.append(el('tr',{},...r.map((x,i)=>el(i?'td':'th',{text:String(x)}))));return tb;
 }
@@ -32,7 +44,7 @@ function showCard(c){
  $('front').textContent=c.front;
  $('cardmeta').textContent=c.subject+' / '+c.topic+(isCe?' · Certo ou Errado?':'')+(c.kind==='complementar'?' · revisão complementar':c.kind==='erro'?' · erro no Tec':'');
  $('hint').textContent=c.hint?'Dica: '+c.hint:'';
- $('back').textContent=R.cleanBack(c);
+ $('back').replaceChildren(...backNodes(R.cleanBack(c)));
  $('explanation').textContent=c.explanation||'';
  $('correction').replaceChildren();if(c.correction)$('correction').append(el('span',{class:'eyebrow',text:'CORREÇÃO '}),correctionNode(c.correction));
  $('table').replaceChildren();if(c.type==='par'&&c.table)$('table').append(tableNode(c.table));

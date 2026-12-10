@@ -106,6 +106,29 @@ function guessPattern(c){
 }
 const patternOf=c=>c.pattern||guessPattern(c)||0;
 // verso sem o 'Certo.'/'Errado.' inicial (o gabarito já aparece no veredito); "Errado (art. 198)." vira "Fonte: art. 198."
+// Divide um texto por separador, ignorando o que está entre parênteses
+function splitTop(s,sep){const out=[];let depth=0,cur='';for(let i=0;i<s.length;i++){const ch=s[i];if(ch==='(')depth++;else if(ch===')')depth=Math.max(0,depth-1);if(depth===0&&s.startsWith(sep,i)){out.push(cur);cur='';i+=sep.length-1;continue;}cur+=ch;}out.push(cur);return out.map(x=>x.trim()).filter(Boolean);}
+// Verso com muitos itens → {intro, items, ordered, outro}; senão null
+function backParts(text){
+ const t=String(text).trim();
+ // 1) 2) 3) ...
+ const num=t.split(/\s*(?=\b\d\)\s)/);if(num.length>=3&&/^\d\)/.test(num[1])){const intro=/^\d\)/.test(num[0])?'':num.shift();return finish(intro,num.map(x=>x.replace(/^\d\)\s*/,'').replace(/\s*·\s*$/,'')),true);}
+ for(const sep of [' · ','; ']){
+  // introdução até o primeiro ":" fora de parênteses, se houver
+  let intro='',body=t;const m=t.match(/^([^:]{3,160}?:)\s+(.+)$/s);
+  // introdução só se for frase (tem espaço), para não engolir rótulos como "FPE:"
+  if(m&&/\s/.test(m[1].trim())&&splitTop(m[2],sep).length>=3){intro=m[1];body=m[2];}
+  const items=splitTop(body,sep);
+  if(items.length>=3)return finish(intro,items,false);
+ }
+ return null;
+ function finish(intro,items,ordered){
+  // frase final que não é item (ex.: "Você marcou…") vira fecho
+  let outro='';const last=items[items.length-1],k=last.search(/\.\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕ])/);
+  if(k>0&&k<last.length-2){items[items.length-1]=last.slice(0,k+1);outro=last.slice(k+1).trim();}
+  return {intro,items:items.map(x=>x.replace(/[.;]$/,'')).map(x=>x.charAt(0).toUpperCase()+x.slice(1)),ordered,outro};
+ }
+}
 function cleanBack(c){
  let b=String(c.back||'');if(c.type!=='ce')return b;
  for(let k=0;k<3;k++){
@@ -233,6 +256,6 @@ function stats(s,now=new Date()){
 const retrievability=(p,now=new Date())=>Number.isFinite(p?.s)?retr(Math.max(0,(+new Date(now)-Date.parse(p.lastReview||now))/DAY),p.s):0;
 
 const api={empty,validateBatch,importBatch,queue,review,undo,validateBackup,migrate,preview,intervalLabel,day,dueLimit,streak,stats,live,
- guessPattern,patternOf,cleanBack,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
+ guessPattern,patternOf,cleanBack,backParts,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
 if(typeof module!=='undefined')module.exports=api;else root.Revisao=api;
 })(globalThis);
