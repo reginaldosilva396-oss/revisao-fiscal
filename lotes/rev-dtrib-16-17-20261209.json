@@ -1,0 +1,917 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dtrib-16-17-20261209",
+ "source": "Revisão aulas 16-17 (IBS e CBS) da meta 34 do Guruja: os 7 pontos do comando",
+ "cards": [
+  {
+   "id": "rev-dtrib-16-17-20261209-001",
+   "conceptId": "dtrib-rev1617-001",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 1 Incidência",
+   "front": "O IBS e a CBS incidem sobre operações com bens materiais ou imateriais, inclusive direitos, e com serviços.",
+   "back": "Campo amplo de incidência (art. 156-A, §1º, I, e art. 195, V). Não há mais a divisão \"mercadoria para o ICMS, serviço para o ISS\".",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-002",
+   "conceptId": "dtrib-rev1617-002",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 1 Incidência",
+   "front": "Como a lei complementar pode definir \"serviço\" para o IBS e a CBS?",
+   "back": "De forma residual: serviço é qualquer operação que não seja com bens materiais ou imateriais, inclusive direitos (art. 156-A, §8º). Assim nenhuma operação fica de fora.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-003",
+   "conceptId": "dtrib-rev1617-003",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 1 Incidência",
+   "front": "O IBS incide na importação de bens por pessoa física, ainda que não habitual e para uso próprio.",
+   "back": "Incide na importação por pessoa física ou jurídica, ainda que não seja sujeito passivo habitual, qualquer que seja a finalidade (art. 156-A, §1º, II).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-004",
+   "conceptId": "dtrib-rev1617-004",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 1 Incidência",
+   "front": "Na exportação o IBS não incide, mas o exportador deve estornar os créditos das etapas anteriores.",
+   "back": "Não incide na exportação e o exportador MANTÉM e aproveita os créditos das etapas anteriores (art. 156-A, §1º, III). É o que desonera de fato a exportação.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-005",
+   "conceptId": "dtrib-rev1617-005",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 1 Incidência",
+   "front": "O IBS não incide sobre os serviços de radiodifusão sonora e de sons e imagens de recepção livre e gratuita.",
+   "back": "É uma das hipóteses de não incidência da própria CF (art. 156-A, §1º, XI). Vale também para a CBS, pelas regras comuns.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-006",
+   "conceptId": "dtrib-rev1617-006",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 2 Não cumulatividade",
+   "front": "Na não cumulatividade do IBS e da CBS, qual é a exceção geral ao direito de crédito?",
+   "back": "Crédito sobre TODAS as aquisições de bens e serviços, exceto as de uso ou consumo pessoal (definidas em lei complementar) e as hipóteses previstas na própria CF (art. 156-A, §1º, VIII). É o chamado crédito financeiro amplo.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-007",
+   "conceptId": "dtrib-rev1617-007",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 2 Não cumulatividade",
+   "front": "No IBS, o contribuinte só toma crédito sobre bens destinados à revenda e insumos aplicados na produção.",
+   "back": "Isso era a lógica restrita do crédito físico. No IBS e na CBS o crédito é amplo: todas as aquisições, salvo uso ou consumo pessoal e as exceções da CF.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-008",
+   "conceptId": "dtrib-rev1617-008",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 2 Não cumulatividade",
+   "front": "A aquisição de mercadoria isenta de IBS dá crédito ao comprador na etapa seguinte.",
+   "back": "Isenção e imunidade não geram crédito para a etapa seguinte e anulam o crédito das operações anteriores. Exceção: na imunidade, a lei complementar pode dispor em contrário (art. 156-A, §7º).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-009",
+   "conceptId": "dtrib-rev1617-009",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 2 Não cumulatividade",
+   "front": "A lei complementar pode condicionar o crédito de IBS ao efetivo recolhimento do imposto na etapa anterior.",
+   "back": "Pode, quando o próprio adquirente puder recolher o imposto ou quando o recolhimento ocorrer na liquidação financeira da operação, o chamado split payment (art. 156-A, §5º, II).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-010",
+   "conceptId": "dtrib-rev1617-010",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 3 Regras comuns",
+   "front": "Pelo art. 149-B, o que o IBS e a CBS devem ter em comum?",
+   "back": "Os mesmos: fatos geradores, bases de cálculo, hipóteses de não incidência e sujeitos passivos; imunidades; regimes específicos, diferenciados ou favorecidos; e regras de não cumulatividade e creditamento. O que muda é o titular (entes subnacionais × União) e a alíquota.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-011",
+   "conceptId": "dtrib-rev1617-011",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 3 Regras comuns",
+   "front": "Pelas regras comuns, a imunidade das entidades beneficentes de assistência social (art. 195, §7º) também alcança o IBS e a CBS.",
+   "back": "O art. 149-B, parágrafo único, aplica aos dois as imunidades do art. 150, VI, mas afasta expressamente a do art. 195, §7º.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-012",
+   "conceptId": "dtrib-rev1617-012",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 3 Regras comuns",
+   "front": "Embora seja contribuição, a CBS está sujeita às imunidades do art. 150, VI (como templos, partidos e livros).",
+   "back": "Sim: as regras comuns estendem à CBS as imunidades genéricas dos impostos (art. 149-B, parágrafo único).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-013",
+   "conceptId": "dtrib-rev1617-013",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 3 Regras comuns",
+   "front": "IBS × CBS",
+   "back": "Os fatos geradores e as bases são iguais; mudam o titular, a lei da alíquota e quem administra.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "par",
+   "table": {
+    "a": "IBS",
+    "b": "CBS",
+    "rows": [
+     [
+      "Espécie",
+      "Imposto (art. 156-A)",
+      "Contribuição social (art. 195, V)"
+     ],
+     [
+      "Titular",
+      "Estados, DF e Municípios (compartilhado)",
+      "União"
+     ],
+     [
+      "Substitui",
+      "ICMS e ISS",
+      "PIS e COFINS"
+     ],
+     [
+      "Instituição",
+      "Lei complementar",
+      "Lei complementar"
+     ],
+     [
+      "Alíquota",
+      "Lei específica de cada ente",
+      "Lei ordinária da União"
+     ],
+     [
+      "Cashback",
+      "Lei complementar",
+      "Lei ordinária"
+     ],
+     [
+      "Administração",
+      "Comitê Gestor + fiscos dos entes",
+      "Receita Federal"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-014",
+   "conceptId": "dtrib-rev1617-014",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 4 Cálculo por fora",
+   "front": "O IBS integra a base de cálculo da CBS.",
+   "back": "O IBS não integra a própria base nem a do Imposto Seletivo, do PIS/COFINS e da CBS; e vice-versa (art. 156-A, §1º, IX). É o cálculo \"por fora\".",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-015",
+   "conceptId": "dtrib-rev1617-015",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 4 Cálculo por fora",
+   "front": "Cálculo por fora × por dentro: produto de R$ 1.000 sem tributos e IBS + CBS de 26,5%. Quanto se paga? E no ICMS de 18% \"por dentro\", com preço final de R$ 1.000?",
+   "back": "1) Por fora: tributo = 1.000 × 26,5% = 265; o comprador paga 1.265. 2) Por dentro: o imposto está no preço: 18% × 1.000 = 180; o valor sem imposto é 820, então a carga efetiva é 180 ÷ 820 ≈ 21,95%. Por fora, a alíquota nominal É a carga efetiva.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-016",
+   "conceptId": "dtrib-rev1617-016",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 4 Cálculo por fora",
+   "front": "ICMS, ISS, IPI e PIS/COFINS não integram a base de cálculo do IBS e da CBS durante a transição.",
+   "back": "O ADCT (art. 133) exclui esses tributos antigos da base dos novos, para não haver tributo sobre tributo enquanto convivem.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-017",
+   "conceptId": "dtrib-rev1617-017",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 5 Alíquotas",
+   "front": "Como se fixa e se aplica a alíquota do IBS?",
+   "back": "Cada ente fixa a sua por lei específica, a mesma para todas as operações (salvo exceções da CF). Na operação, aplica-se a SOMA das alíquotas do Estado e do Município de DESTINO (art. 156-A, §1º, V a VII).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-018",
+   "conceptId": "dtrib-rev1617-018",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 5 Alíquotas",
+   "front": "Na operação com IBS, aplica-se a soma das alíquotas do Estado e do Município de origem do bem.",
+   "back": "É a soma das alíquotas do Estado e do Município de DESTINO (art. 156-A, §1º, VII): a arrecadação vai para onde está o consumo.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-019",
+   "conceptId": "dtrib-rev1617-019",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 5 Alíquotas",
+   "front": "O que é a alíquota de referência do IBS e da CBS e quem a fixa?",
+   "back": "É fixada por resolução do Senado Federal para cada esfera (estadual, municipal e federal). Vale quando o ente não fixa a sua, e o ente pode vincular a sua à de referência. Serve para manter a arrecadação durante a transição.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-020",
+   "conceptId": "dtrib-rev1617-020",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 5 Alíquotas",
+   "front": "A alíquota da CBS deve ser fixada por lei complementar.",
+   "back": "A CBS é instituída por lei complementar, mas a ALÍQUOTA sai por lei ordinária da União. No IBS, cada ente fixa a sua por lei específica.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-021",
+   "conceptId": "dtrib-rev1617-021",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "Regime diferenciado: quais setores têm redução de 60% das alíquotas do IBS e da CBS?",
+   "back": "Educação; saúde; dispositivos médicos e de acessibilidade para PcD; medicamentos; produtos de cuidados básicos à saúde menstrual; alimentos destinados ao consumo humano; higiene pessoal e limpeza de baixa renda; produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas in natura; insumos agropecuários; produções artísticas, culturais, jornalísticas e audiovisuais nacionais e atividades desportivas; segurança e soberania nacional, segurança da informação e cibernética (art. 9º da EC 132).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-022",
+   "conceptId": "dtrib-rev1617-022",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "Regime diferenciado: o que tem redução de 30%?",
+   "back": "Serviços de profissão intelectual, de natureza científica, literária ou artística, submetidas à fiscalização por conselho profissional (advogados, contadores, engenheiros etc.) (art. 9º da EC 132).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-023",
+   "conceptId": "dtrib-rev1617-023",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "Redução de 100% (alíquota zero): quais as principais hipóteses?",
+   "back": "Produtos hortícolas, frutas e ovos; Cesta Básica Nacional de Alimentos; serviços de instituições científicas e tecnológicas (ICT) sem fins lucrativos; automóveis para pessoas com deficiência ou TEA e para taxistas; certos dispositivos médicos e medicamentos. Só na CBS: ensino superior no Prouni.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-024",
+   "conceptId": "dtrib-rev1617-024",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "A lei complementar pode criar, no regime diferenciado, reduções de 40% ou 50% para outros setores.",
+   "back": "Os percentuais de redução são os previstos na CF e na EC 132 (30%, 60% e 100%); é vedado fixar percentual diferente para os setores beneficiados.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-025",
+   "conceptId": "dtrib-rev1617-025",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "O transporte público coletivo de passageiros rodoviário e metroviário urbano, semiurbano e metropolitano pode ser isento de IBS e CBS.",
+   "back": "É hipótese de isenção prevista na EC 132 (art. 9º), separada das reduções de alíquota.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-026",
+   "conceptId": "dtrib-rev1617-026",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "Regimes ESPECÍFICOS do IBS e da CBS (art. 156-A, §6º): quais os principais?",
+   "back": "Combustíveis (incidência uma única vez, monofásica); serviços financeiros; operações com bens imóveis; planos de assistência à saúde; concursos de prognósticos; sociedades cooperativas; bares e restaurantes, hotelaria, parques de diversão e temáticos, agências de viagens e turismo; e outros que a LC listar. Neles a LC pode mudar base, alíquota e regras de crédito.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-027",
+   "conceptId": "dtrib-rev1617-027",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "Regime diferenciado × regime específico",
+   "back": "Diferenciado = mesmo imposto com alíquota menor (ou zero, ou isenção). Específico = regra própria de cálculo para setores difíceis de tributar no modelo padrão.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "par",
+   "table": {
+    "a": "Diferenciado (art. 9º da EC 132)",
+    "b": "Específico (art. 156-A, §6º)",
+    "rows": [
+     [
+      "O que muda",
+      "O percentual da alíquota",
+      "A forma de cálculo (base, alíquota, créditos)"
+     ],
+     [
+      "Exemplos",
+      "Saúde e educação (−60%), profissionais (−30%), cesta básica (zero)",
+      "Combustíveis, serviços financeiros, imóveis, cooperativas"
+     ],
+     [
+      "Objetivo",
+      "Desonerar setores essenciais",
+      "Adaptar o IVA a setores peculiares"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-028",
+   "conceptId": "dtrib-rev1617-028",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "Regimes FAVORECIDOS: Simples Nacional e Zona Franca de Manaus — como ficam?",
+   "back": "Simples: o optante pode recolher IBS e CBS dentro do regime único (aí o comprador só credita o montante cobrado no Simples) ou optar por recolhê-los por fora (crédito integral para o comprador). Zona Franca de Manaus e áreas de livre comércio: mantêm o diferencial competitivo assegurado pela CF.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-029",
+   "conceptId": "dtrib-rev1617-029",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "O produtor rural pessoa física com receita anual abaixo de R$ 3,6 milhões pode optar por não ser contribuinte do IBS e da CBS.",
+   "back": "Sim. E quem compra dele pode ter crédito presumido, para não perder a não cumulatividade na cadeia.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-030",
+   "conceptId": "dtrib-rev1617-030",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 6 Regimes",
+   "front": "Cashback do IBS e da CBS: o que é e onde é obrigatório?",
+   "back": "Devolução de parte do tributo a pessoas físicas, para reduzir desigualdades de renda. É obrigatório no fornecimento de energia elétrica e de gás liquefeito de petróleo (GLP) ao consumidor de baixa renda. No IBS, regras em lei complementar; na CBS, em lei ordinária.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-031",
+   "conceptId": "dtrib-rev1617-031",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "Transição ano a ano: novos × antigos tributos",
+   "back": "Âncoras: 2026 teste (0,9% + 0,1%) · 2027 CBS cheia e fim do PIS/COFINS · 2029 começa a cair o ICMS/ISS · 2033 fim do ICMS/ISS.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "par",
+   "table": {
+    "a": "IBS e CBS",
+    "b": "ICMS, ISS, PIS/COFINS, IPI",
+    "rows": [
+     [
+      "2026",
+      "Teste: CBS 0,9% + IBS 0,1%, compensáveis com PIS/COFINS",
+      "Todos integrais"
+     ],
+     [
+      "2027–2028",
+      "CBS cheia (−0,1 p.p.); IBS 0,1% (0,05% estadual + 0,05% municipal)",
+      "PIS/COFINS extintos; IPI zerado (exceto ZFM); IS começa"
+     ],
+     [
+      "2029",
+      "IBS sobe",
+      "ICMS e ISS a 90%"
+     ],
+     [
+      "2030",
+      "IBS sobe",
+      "ICMS e ISS a 80%"
+     ],
+     [
+      "2031",
+      "IBS sobe",
+      "ICMS e ISS a 70%"
+     ],
+     [
+      "2032",
+      "IBS sobe",
+      "ICMS e ISS a 60%"
+     ],
+     [
+      "2033",
+      "IBS integral",
+      "ICMS e ISS extintos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-032",
+   "conceptId": "dtrib-rev1617-032",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "Em 2026, a CBS é cobrada a 0,9% e o IBS a 0,1%, e os valores podem ser compensados com o PIS/COFINS devido.",
+   "back": "É o ano de teste (ADCT, art. 125): a cobrança serve para calibrar os sistemas, sem aumentar a carga.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-033",
+   "conceptId": "dtrib-rev1617-033",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "O PIS e a COFINS são extintos em 2029, quando começa a redução do ICMS e do ISS.",
+   "back": "PIS e COFINS acabam em 2027, quando a CBS passa a ser cobrada. Em 2029 começa a redução gradual do ICMS e do ISS (90%, 80%, 70%, 60%).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-034",
+   "conceptId": "dtrib-rev1617-034",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "Em 2027 o IBS já passa a ser cobrado com a alíquota cheia.",
+   "back": "Em 2027 e 2028 o IBS é de só 0,1% (0,05% estadual + 0,05% municipal). Quem fica cheia em 2027 é a CBS (reduzida em 0,1 p.p. nesses dois anos).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-035",
+   "conceptId": "dtrib-rev1617-035",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "O ICMS e o ISS são extintos em 2032.",
+   "back": "Em 2032 eles ainda existem a 60% das alíquotas. A extinção é em 2033, quando o IBS fica integral.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-036",
+   "conceptId": "dtrib-rev1617-036",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "Na transição, em que percentual ficam as alíquotas de ICMS e ISS em 2029, 2030, 2031 e 2032?",
+   "back": "2029: 90% · 2030: 80% · 2031: 70% · 2032: 60% das alíquotas vigentes. Em 2033, extintos. Dica: cai 10 pontos por ano a partir de 2029.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-037",
+   "conceptId": "dtrib-rev1617-037",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "A partir de 2027, o IPI é extinto para todos os produtos.",
+   "back": "O IPI tem alíquota reduzida a zero a partir de 2027, mas continua incidindo sobre produtos que tenham industrialização incentivada na Zona Franca de Manaus, para manter a vantagem dela.",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-16-17-20261209-038",
+   "conceptId": "dtrib-rev1617-038",
+   "subject": "Direito Tributário",
+   "topic": "IBS/CBS · 7 Transição",
+   "front": "O Imposto Seletivo começa a ser cobrado em 2027, junto com a extinção do PIS e da COFINS.",
+   "back": "O IS (bens e serviços prejudiciais à saúde ou ao meio ambiente) entra em 2027, no mesmo ano em que o IPI é zerado (exceto ZFM).",
+   "sources": [
+    "PDF de revisão teórica DTRIB Aulas 16 e 17 (Estratégia) · comando da atividade Revisão aulas 16-17 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17"
+   ],
+   "infographic": "revisao-dtrib-aula-17-cbs",
+   "type": "ce",
+   "answer": "Certo"
+  }
+ ]
+}
