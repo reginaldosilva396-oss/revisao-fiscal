@@ -1,0 +1,30 @@
+{
+ "schemaVersion": 1,
+ "batchId": "correcoes-versos-20261209b",
+ "source": "Verso do cartão de incidência monofásica explicado (09/12/2026)",
+ "cards": [
+  {
+   "id": "tec-dtrib-20261207-051",
+   "conceptId": "dtrib-tec-3228254",
+   "subject": "Direito Tributário",
+   "topic": "IBS",
+   "front": "Apesar da não cumulatividade, a própria EC 132 previu incidência monofásica (ex.: combustíveis).",
+   "back": "Não cumulatividade (regra) = cobrar em TODAS as etapas da cadeia, cada uma abatendo como crédito o que a anterior pagou. Incidência monofásica (exceção) = cobrar UMA vez só, numa etapa (refinaria ou importação), com alíquota fixa por litro que já considera a cadeia inteira; distribuidora e posto não pagam, por isso não há crédito a compensar. A EC 132 admitiu essa exceção para os combustíveis como regime específico (art. 156-A, §6º, I): poucos produtores e milhares de postos, então cobrar na origem é mais simples e reduz a sonegação. Atenção: aqui é IBS e CBS, não a CIDE-combustíveis.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3228254",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 3,
+   "priority": 60,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "infographic": "revisao-dtrib-aula-16-ibs",
+   "changeType": "wording"
+  }
+ ]
+}
