@@ -212,3 +212,26 @@ dialog::backdrop{background:rgba(0,4,16,.75);backdrop-filter:blur(3px)}
 .flashcard #back{white-space:normal}.flashcard #back p{margin:0 0 10px}.back-list{margin:4px 0 12px;padding-left:22px;font-size:18px;font-weight:500;line-height:1.45}.back-list li{margin:6px 0;padding-left:4px}.back-list li::marker{color:var(--cyan)}.back-intro{font-weight:700}.back-outro{color:var(--muted);font-size:16px;font-weight:500}
 table.pair{table-layout:fixed}table.pair th,table.pair td{overflow-wrap:anywhere;hyphens:auto}.pair-stack{display:none}
 @media (max-width:640px){.pair-wrap table.pair{display:none}.pair-stack{display:grid;gap:10px;margin:12px 0}.ps-row{border:1px solid var(--line2);border-radius:4px;padding:10px 12px;background:rgba(10,26,56,.45)}.ps-row>b{display:block;color:#fff;font-family:var(--hud);letter-spacing:.05em;margin-bottom:6px}.ps-line{display:grid;grid-template-columns:auto 1fr;gap:8px;font-size:15px;line-height:1.4;margin:3px 0}.ps-k{font:700 12px var(--hud);letter-spacing:.06em;color:var(--cyan);padding-top:2px;min-width:3.5em}.ps-k.b{color:#c9b8ff}}
+
+/* ---------- Sistema do Caçador ---------- */
+.hunter{display:grid;gap:10px}.hunter .note{margin:0 0 6px}
+.hunter-top{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:18px;align-items:start}
+.hunter-avatar{border:1px solid var(--line2);border-radius:6px;overflow:hidden;box-shadow:0 0 30px rgba(79,184,255,.18)}.hunter-svg{display:block;width:100%;height:auto}
+.hunter-svg .flames{animation:flick 2.4s ease-in-out infinite alternate;transform-origin:50% 100%}@keyframes flick{from{transform:scaleY(.96)}to{transform:scaleY(1.04)}}
+.hunter-id small{display:block;font:700 12px var(--hud);letter-spacing:.22em;color:var(--blue)}
+.h-lvl{display:flex;align-items:baseline;gap:10px;margin:6px 0 2px}.h-lvl b{font:800 64px/1 var(--hud);color:#fff;text-shadow:0 0 18px var(--blue)}.h-lvl span{font:700 13px var(--hud);letter-spacing:.25em;color:var(--muted)}
+.h-title{margin:0 0 8px;font:700 18px var(--hud);letter-spacing:.06em;color:var(--gold)}.h-xp,.h-aura{margin:6px 0 0;color:var(--muted);font-size:14px}
+.h-gear{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px}
+.h-gear li{border:1px dashed var(--line2);border-radius:3px;padding:6px 8px;opacity:.55}.h-gear li span{display:block;font:700 13px var(--hud);letter-spacing:.05em;color:#fff}.h-gear li small{color:var(--muted);font-size:12px}
+.h-gear li.half{opacity:.8;border-style:solid}.h-gear li.on{opacity:1;border:1px solid var(--cyan);box-shadow:0 0 10px rgba(79,184,255,.25)}
+.h-sec{margin:14px 0 2px;font:700 14px var(--hud);letter-spacing:.22em;text-transform:uppercase;color:var(--cyan)}
+.h-attrs,.h-dungeons{display:grid;gap:6px}.h-attr,.dg{display:grid;grid-template-columns:minmax(110px,32%) 1fr 54px;gap:10px;align-items:center;font-size:14px}.h-attr b,.dg b{font-family:var(--hud);color:#fff;text-align:right}
+.bar{height:10px;background:rgba(0,0,0,.45);border:1px solid var(--line2);border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2b7bff,var(--cyan));box-shadow:0 0 8px var(--blue)}
+.dg.done span{color:var(--ok)}.dg.done .bar i{background:linear-gradient(90deg,#0e9f6e,var(--ok))}
+.h-pen{list-style:none;padding:0;margin:0;display:grid;gap:4px}.h-pen li{display:flex;justify-content:space-between;gap:10px;padding:6px 10px;border:1px solid var(--line2);border-radius:3px;font-size:14px}.h-pen li b{font-family:var(--hud);color:#fff;white-space:nowrap}.h-pen li.bad{border-color:rgba(255,77,109,.6);background:rgba(255,77,109,.08)}.h-pen li.bad b{color:var(--bad)}
+.boss{display:grid;gap:6px;padding:10px 12px;border:1px solid rgba(255,77,109,.5);border-radius:4px;background:rgba(60,0,20,.25)}.boss span{font-size:14px;color:var(--muted)}.bar.hp i{background:linear-gradient(90deg,#b5179e,#ff4d6d);box-shadow:0 0 8px #ff4d6d}.boss b{font-family:var(--hud);color:#ff8fa3}
+.h-titles{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px}.tt{text-align:left;padding:8px 10px;border:1px solid var(--line2);border-radius:3px;background:rgba(0,10,30,.45);color:var(--muted);cursor:default}.tt b{display:block;font:700 13px var(--hud);letter-spacing:.05em}.tt small{font-size:12px}.tt.ok{color:var(--text);cursor:pointer;border-color:rgba(255,211,107,.5)}.tt.ok b{color:var(--gold)}.tt.on{box-shadow:0 0 12px rgba(255,211,107,.4);background:rgba(60,45,0,.3)}
+.levelup.penalty div{border-color:var(--bad);box-shadow:0 0 40px rgba(255,77,109,.55)}.levelup.penalty small{color:var(--bad)}.levelup.penalty b{color:#ff8fa3;text-shadow:0 0 18px #ff4d6d}
+@media (max-width:640px){.hunter-top{grid-template-columns:1fr}.hunter-avatar{max-width:300px;margin:0 auto}.h-attr,.dg{grid-template-columns:96px 1fr 46px}}
+.h-gear li small{font-family:inherit;letter-spacing:0;font-size:12px}.h-attr,.dg{grid-template-columns:132px 1fr 52px}.dg-count{margin:0 0 4px;color:var(--muted);font-size:14px}.h-dungeons details summary{cursor:pointer;color:var(--cyan);font-size:14px;margin:6px 0}.h-dungeons details .dg{margin:6px 0}
+.tt small{font-family:inherit;letter-spacing:0;display:block;line-height:1.35}
