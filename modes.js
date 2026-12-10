@@ -88,8 +88,9 @@
   pretest:['Aula ou assunto','Para as atividades de Revisão e os reforços do Guruja: os seus erros dos cadernos daquela aula ou assunto, com placar por tipo de erro e a lista do que errou no fim. Nos Testes do Guruja, não revise antes: eles valem como simulado.'],
  };
  function setMode(m){
+  setTimeout(showResume,0);
   mode=m;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===m));
-  if(A.session)stop(false);
+  if(A.session){saveSess();A.setSession(null);$('session-bar').hidden=true;}
   $('day-filters').hidden=m!=='day';$('setup').hidden=m==='day';$('summary').hidden=true;
   document.querySelector('.flashcard').hidden=m!=='day';window.Foco?.visible(m==='day');
   if(m==='day'){A.render();return;}
@@ -104,10 +105,34 @@
   const first=[...sel.options].find(o=>!o.disabled);if(first)sel.value=first.value;
   $('setup-start').disabled=!first;
  }
+
+ // ---------- sessão salva: fechar o app não perde a revisão ----------
+ const SKEY='rf-session';
+ function saveSess(){try{const se=A.session;if(se&&se.pos<se.ids.length)localStorage.setItem(SKEY,JSON.stringify({...se,mode,savedAt:Date.now()}));}catch(e){}}
+ function clearSess(){try{localStorage.removeItem(SKEY);}catch(e){}}
+ function loadSess(){
+  try{const x=JSON.parse(localStorage.getItem(SKEY)||'null');
+   if(!x||!Array.isArray(x.ids)||!(x.pos<x.ids.length)||Date.now()-(x.savedAt||0)>7*864e5)return null;
+   const have=new Set(A.state.cards.map(c=>c.id));if(!x.ids.slice(x.pos).some(id=>have.has(id)))return null;return x;}catch(e){return null;}
+ }
+ function showResume(){
+  const box=$('resume');const x=!A.session&&loadSess();if(!x){box.hidden=true;return;}
+  box.hidden=false;box.replaceChildren(
+   el('div',{},el('b',{text:'Revisão em andamento'}),el('span',{text:x.title.replace(/^(Revisão|Treino|Contraste|Errados) · /,'')+' — '+x.pos+' / '+x.ids.length})),
+   el('div',{class:'resume-actions'},el('button',{class:'primary',text:'Continuar',onclick:resume}),el('button',{text:'Descartar',onclick:()=>{clearSess();showResume();}})));
+ }
+ function resume(){
+  const x=loadSess();if(!x)return showResume();
+  mode=x.mode||x.kind||'pretest';delete x.mode;delete x.savedAt;
+  document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));
+  $('day-filters').hidden=true;$('setup').hidden=true;$('summary').hidden=true;$('resume').hidden=true;
+  A.setSession(x);$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;window.Foco?.visible(false);
+  render();
+ }
  function start(title,ids,kind){
   if(!ids.length)return A.notify('Não há cartões para esse treino.');
   A.setSession({kind,title,ids,pos:0,results:{},firstTry:{},seen:{}});
-  $('setup').hidden=true;$('summary').hidden=true;$('session-bar').hidden=false;
+  $('setup').hidden=true;$('summary').hidden=true;$('session-bar').hidden=false;$('resume').hidden=true;
   document.querySelector('.flashcard').hidden=false;window.Foco?.visible(false);
   render();
  }
@@ -120,7 +145,7 @@
  function render(){
   const se=A.session;if(!se)return;
   const total=se.ids.length,done=Math.min(se.pos,total);
-  $('session-title').textContent=se.title;$('session-count').textContent=done+' de '+total;
+  $('session-title').textContent=se.title;$('session-count').textContent=done+' / '+total;saveSess();
   $('session-fill').style.width=(total?done/total*100:0)+'%';
   if(se.pos>=total)return summary();
   const c=A.state.cards.find(x=>x.id===se.ids[se.pos]);
@@ -158,10 +183,11 @@
     el('button',{text:'Voltar',onclick:()=>setMode(mode)}),
     el('button',{text:'Revisão do dia',onclick:()=>setMode('day')}))
   );
-  A.setSession(null);
+  A.setSession(null);clearSess();
  }
- function stop(show=true){A.setSession(null);$('session-bar').hidden=true;if(show)setMode(mode);}
+ function stop(show=true){A.setSession(null);clearSess();$('session-bar').hidden=true;if(show)setMode(mode);}
  $('session-stop').onclick=()=>{const se=A.session;if(se&&Object.keys(se.firstTry).length){se.ids=se.ids.slice(0,se.pos);summary();}else stop();};
  document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
- window.Modes={render,record,order,restore(sess){A.setSession(sess);$('summary').hidden=true;$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;},start:(title,ids,kind='pattern')=>{document.querySelector('[data-tab="review"]').click();mode=kind;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===kind));$('day-filters').hidden=true;start(title,ids,kind);},setMode};
+ showResume();
+ window.Modes={showResume,render,record,order,restore(sess){A.setSession(sess);$('summary').hidden=true;$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;},start:(title,ids,kind='pattern')=>{document.querySelector('[data-tab="review"]').click();mode=kind;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===kind));$('day-filters').hidden=true;start(title,ids,kind);},setMode};
 })();
