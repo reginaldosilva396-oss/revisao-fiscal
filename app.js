@@ -166,7 +166,17 @@ async function importNovos(){
 }
 window.App={get state(){return s;},persist,showCard,render,notify,el,reveal,get current(){return current;},setSession(v){session=v;current=null;},get session(){return session;},patternLabel,openEditor};
 render();
-if('serviceWorker'in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>notify('Cache offline indisponível; mantenha o servidor local aberto.'));
+if('serviceWorker'in navigator&&location.protocol!=='file:'){
+ // Atualização automática: procura versão nova ao abrir e ao voltar para o app; quando ela assume, recarrega uma vez
+ // (a revisão em andamento fica salva e aparece em "Continuar").
+ let hadController=!!navigator.serviceWorker.controller,reloaded=false;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!reloaded){reloaded=true;location.reload();}hadController=true;});
+ navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>{
+  const check=()=>reg.update().catch(()=>{});
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')check();});
+  window.addEventListener('online',check);
+ }).catch(()=>notify('Cache offline indisponível; mantenha o servidor local aberto.'));
+}
 setTimeout(async()=>{await importBolso();await importNovos();},1500);
 window.addEventListener('online',()=>setTimeout(importNovos,1000));
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')importNovos();});

@@ -1,6 +1,6 @@
-const CACHE='revisao-fiscal-mobile-v33';
+const CACHE='revisao-fiscal-mobile-v34';
 const IMAGE_CACHE='revisao-fiscal-infographics-v3';
-const ASSETS=['./','./index.html','./style.css?v=20','./infographics.css?v=11','./core.js?v=14','./app.js?v=17','./focus.js?v=13','./sync-core.js?v=14','./sync.js?v=14','./mobile.js?v=2','./infographics.js?v=20','./modes.js?v=6','./material-data.js?v=1','./material.js?v=1','./dash.js?v=2','./player.js?v=1','./lotes/revisao-de-bolso.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
+const ASSETS=['./','./index.html','./style.css?v=20','./infographics.css?v=11','./core.js?v=14','./app.js?v=18','./focus.js?v=13','./sync-core.js?v=14','./sync.js?v=14','./mobile.js?v=2','./infographics.js?v=20','./modes.js?v=6','./material-data.js?v=1','./material.js?v=1','./dash.js?v=2','./player.js?v=1','./lotes/revisao-de-bolso.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(url=>new Request(url,{credentials:'include',cache:'reload'})))).then(()=>self.skipWaiting())));
 // Apaga versões antigas do app e o cache de imagens PNG (substituídas por WebP)
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('revisao-fiscal-mobile-')&&k!==CACHE)||(k.startsWith('revisao-fiscal-infographics-')&&k!==IMAGE_CACHE)).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
@@ -16,6 +16,6 @@ self.addEventListener('fetch',e=>{
   }));return;
  }
  if(!ASSETS.some(a=>new URL(a,self.registration.scope).pathname===u.pathname))return;
- if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match('./index.html')));return;}
+ if(e.request.mode==='navigate'){e.respondWith(fetch(e.request.url,{cache:'no-store',credentials:'include'}).catch(()=>caches.match('./index.html')));return;} // sempre a página nova quando há internet
  e.respondWith(caches.match(e.request,{ignoreSearch:u.pathname.endsWith('.json')}).then(c=>c||fetch(e.request)));
 });
