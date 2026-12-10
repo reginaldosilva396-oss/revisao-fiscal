@@ -45,6 +45,8 @@ function reveal(){
  $('answer').hidden=false;$('grades').hidden=false;$('reveal').hidden=true;$('ce-choice').hidden=true;
  const pv=R.preview(s,current.id);
  document.querySelectorAll('[data-grade]').forEach(b=>{b.querySelector('.when').textContent=R.intervalLabel(pv[b.dataset.grade]);b.classList.remove('suggest');});
+ // errou hoje (reaprendendo): todas as notas positivas dão 'amanhã'; avisa o porquê
+ {const p=s.progress[current.id];$('grade-note').hidden=!(p&&(p.state==='learning'||p.state==='relearning')&&pv[5]<=1);}
  if(current.type==='ce'&&!ceAnswer){$('verdict').replaceChildren(el('strong',{text:'Gabarito'}),el('span',{text:current.answer.toUpperCase()}));$('verdict').className='verdict neutral';}
  if(current.type==='ce'&&ceAnswer){
   const ok=ceAnswer===current.answer;
