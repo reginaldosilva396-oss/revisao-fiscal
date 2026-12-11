@@ -1,0 +1,46 @@
+{
+ "schemaVersion": 1,
+ "batchId": "correcoes-orcamento-equilibrado-20261210",
+ "source": "Correção de versos pedida pelo usuário (10/12/2026)",
+ "cards": [
+  {
+   "id": "ecofp-macro-aula13-20261205-01",
+   "conceptId": "ecofp-macro-aula13-20261205:01",
+   "subject": "Economia",
+   "topic": "Teorema do orçamento equilibrado",
+   "front": "Teorema do orçamento equilibrado: o gasto do governo e os impostos sobem 10 cada. Quanto variam a renda (Y) e o consumo das famílias?",
+   "back": "Resposta:\n- Renda (Y): sobe 10.\n- Consumo das famílias: não muda.\n\nPor quê, passo a passo (exemplo com PMgC = 0,8):\n- Gasto do governo +10: o governo compra 10 a mais e isso vira renda de alguém, que gasta parte, e assim por diante. Multiplicador do gasto = 1 ÷ (1 − 0,8) = 5 → renda +50.\n- Impostos +10: as famílias ficam com 10 a menos e cortam 8 de compras (0,8 × 10), que também se multiplicam. Multiplicador do imposto = −0,8 ÷ 0,2 = −4 → renda −40.\n- Juntando: +50 − 40 = +10. A renda sobe exatamente o valor do gasto (multiplicador do orçamento equilibrado = 1).\n\nPor que o consumo das famílias não muda:\n- A renda delas sobe 10, mas o imposto também sobe 10.\n- Sobra no bolso (renda disponível = Y − T) o mesmo de antes, então elas compram o mesmo.\n- A única compra a mais na economia é a do próprio governo (os 10).",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q18"
+   ],
+   "revision": 2,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "changeType": "wording"
+  },
+  {
+   "id": "ecofp-macro-aula13-20261205-02",
+   "conceptId": "ecofp-macro-aula13-20261205:02",
+   "subject": "Economia",
+   "topic": "Teorema do orçamento equilibrado",
+   "front": "Pelo teorema do orçamento equilibrado, se o gasto do governo e os impostos sobem 10 cada, o consumo privado cai na mesma proporção e a renda não varia.",
+   "back": "A afirmação erra nas duas partes:\n- A renda não fica parada: sobe 10, o mesmo valor do aumento do gasto (multiplicador do orçamento equilibrado = 1).\n- O consumo das famílias não cai: a renda delas sobe 10 e o imposto também sobe 10, então a renda disponível (Y − T) fica igual e elas compram o mesmo.\n- O aumento de 10 na renda vem só das compras a mais do governo.",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q18"
+   ],
+   "revision": 2,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-a renda não varia-] {+a renda sobe 10+}",
+   "changeType": "wording"
+  }
+ ]
+}
