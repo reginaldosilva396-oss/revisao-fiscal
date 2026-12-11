@@ -1,0 +1,199 @@
+{
+ "schemaVersion": 1,
+ "batchId": "graficos-ecofp-aula13-20261210",
+ "source": "Gráficos para cartões da aula 13 de ECOFP (10/12/2026)",
+ "cards": [
+  {
+   "id": "ecofp-macro-aula13-20261205-04",
+   "conceptId": "ecofp-macro-aula13-20261205:04",
+   "subject": "Economia",
+   "topic": "Cruz keynesiana",
+   "front": "Na cruz keynesiana, consumo abaixo da reta de 45° indica poupança positiva.",
+   "back": "Abaixo da reta de 45°, o consumo é menor que a renda, então S = Y − C > 0. A propensão marginal a poupar (1 − c) é maior que zero.",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q2"
+   ],
+   "revision": 2,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "infographic": "revisao-ecofp-a13-cruz-keynesiana",
+   "changeType": "wording"
+  },
+  {
+   "id": "ecofp-macro-aula13-20261205-05",
+   "conceptId": "ecofp-macro-aula13-20261205:05",
+   "subject": "Economia",
+   "topic": "Cruz keynesiana",
+   "front": "Na cruz keynesiana, o equilíbrio é o ponto em que a renda se iguala à despesa planejada.",
+   "back": "Se Y for maior que a despesa planejada (C + I + G), sobra estoque e as empresas reduzem a produção; se for menor, aumentam. O equilíbrio fica onde a demanda agregada cruza a reta de 45°.",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q19"
+   ],
+   "revision": 2,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "infographic": "revisao-ecofp-a13-cruz-keynesiana",
+   "changeType": "wording"
+  },
+  {
+   "id": "ecofp-macro-aula13-20261205-01",
+   "conceptId": "ecofp-macro-aula13-20261205:01",
+   "subject": "Economia",
+   "topic": "Teorema do orçamento equilibrado",
+   "front": "Teorema do orçamento equilibrado: o gasto do governo e os impostos sobem 10 cada. Quanto variam a renda (Y) e o consumo das famílias?",
+   "back": "Resposta:\n- Renda (Y): sobe 10.\n- Consumo das famílias: não muda.\n\nPor quê, passo a passo (exemplo com PMgC = 0,8):\n- Gasto do governo +10: o governo compra 10 a mais e isso vira renda de alguém, que gasta parte, e assim por diante. Multiplicador do gasto = 1 ÷ (1 − 0,8) = 5 → renda +50.\n- Impostos +10: as famílias ficam com 10 a menos e cortam 8 de compras (0,8 × 10), que também se multiplicam. Multiplicador do imposto = −0,8 ÷ 0,2 = −4 → renda −40.\n- Juntando: +50 − 40 = +10. A renda sobe exatamente o valor do gasto (multiplicador do orçamento equilibrado = 1).\n\nPor que o consumo das famílias não muda:\n- A renda delas sobe 10, mas o imposto também sobe 10.\n- Sobra no bolso (renda disponível = Y − T) o mesmo de antes, então elas compram o mesmo.\n- A única compra a mais na economia é a do próprio governo (os 10).",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q18"
+   ],
+   "revision": 3,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "changeType": "wording",
+   "infographic": "revisao-ecofp-a13-multiplicador"
+  },
+  {
+   "id": "ecofp-macro-aula13-20261205-02",
+   "conceptId": "ecofp-macro-aula13-20261205:02",
+   "subject": "Economia",
+   "topic": "Teorema do orçamento equilibrado",
+   "front": "Pelo teorema do orçamento equilibrado, se o gasto do governo e os impostos sobem 10 cada, o consumo privado cai na mesma proporção e a renda não varia.",
+   "back": "A afirmação erra nas duas partes:\n- A renda não fica parada: sobe 10, o mesmo valor do aumento do gasto (multiplicador do orçamento equilibrado = 1).\n- O consumo das famílias não cai: a renda delas sobe 10 e o imposto também sobe 10, então a renda disponível (Y − T) fica igual e elas compram o mesmo.\n- O aumento de 10 na renda vem só das compras a mais do governo.",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q18"
+   ],
+   "revision": 3,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-a renda não varia-] {+a renda sobe 10+}",
+   "changeType": "wording",
+   "infographic": "revisao-ecofp-a13-multiplicador"
+  },
+  {
+   "id": "ecofp-macro-aula13-20261205-06",
+   "conceptId": "ecofp-macro-aula13-20261205:06",
+   "subject": "Economia",
+   "topic": "Multiplicador keynesiano",
+   "front": "No modelo keynesiano básico, o aumento da renda é maior que o aumento do gasto do governo que o causou.",
+   "back": "Multiplicador 1/(1−c) > 1. Exemplo: c = 0,8 dá multiplicador 5, então um gasto 10 maior eleva a renda em 50.",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q20"
+   ],
+   "revision": 2,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "infographic": "revisao-ecofp-a13-multiplicador",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-086",
+   "conceptId": "tec-metas32-33-20261207:3099853",
+   "subject": "Economia",
+   "topic": "Demanda efetiva",
+   "front": "No gráfico Z = φ(N) × D = f(N), o que é o ponto de interseção e como é a curva D?",
+   "back": "É o ponto de demanda efetiva: define o emprego N(e) e maximiza as expectativas de lucro; o valor de D ali é a demanda efetiva. D é uma curva expectacional.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3099853",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 2,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-a13-demanda-efetiva",
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-metas32-33-20261207-087",
+   "conceptId": "tec-metas32-33-20261207:2450523",
+   "subject": "Economia",
+   "topic": "Demanda efetiva",
+   "front": "Para Keynes, a definição do volume de emprego é atribuição do governo, não dos empresários.",
+   "back": "Errado. O emprego é definido pelos empresários, pelo ponto de demanda efetiva. Pleno emprego é caso especial.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2450523",
+    "Tec · pasta ÁREA FISCAL - GURUJA (metas 32-33)"
+   ],
+   "revision": 2,
+   "priority": 60,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "infographic": "revisao-ecofp-a13-demanda-efetiva",
+   "type": "ce",
+   "answer": "Errado",
+   "changeType": "wording"
+  },
+  {
+   "id": "ecofp-macro-aula13-20261205-03",
+   "conceptId": "ecofp-macro-aula13-20261205:03",
+   "subject": "Economia",
+   "topic": "Oferta agregada",
+   "front": "A teoria keynesiana dos salários flexíveis explica a oferta agregada vertical no longo prazo.",
+   "back": "Salário flexível com oferta vertical é ideia clássica. A marca keynesiana é o salário nominal rígido, com oferta horizontal ou inclinada no curto prazo.",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q12"
+   ],
+   "revision": 2,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-keynesiana dos salários flexíveis-] {+clássica dos salários flexíveis+}",
+   "infographic": "revisao-ecofp-a13-oferta-agregada",
+   "changeType": "wording"
+  },
+  {
+   "id": "ecofp-macro-aula13-20261205-07",
+   "conceptId": "ecofp-macro-aula13-20261205:07",
+   "subject": "Economia",
+   "topic": "Mercado de trabalho e oferta agregada",
+   "front": "Um aumento do nível esperado de preços reduz o emprego e eleva o produto.",
+   "back": "No curto prazo, menos emprego significa menos produto. Os trabalhadores pedem salário nominal maior, o emprego cai, o produto cai e a oferta agregada se desloca para a esquerda.",
+   "sources": [
+    "Aula 13 ECOFP (Estratégia) · lista Certo/Errado · Q22"
+   ],
+   "revision": 2,
+   "priority": 50,
+   "kind": "erro",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "[-eleva o produto-] {+reduz o produto+}",
+   "infographic": "revisao-ecofp-a13-oferta-agregada",
+   "changeType": "wording"
+  }
+ ]
+}
