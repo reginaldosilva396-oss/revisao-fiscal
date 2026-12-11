@@ -167,13 +167,16 @@ async function importNovos(){
  if(!s||!navigator.onLine||importNovos.busy)return;importNovos.busy=true;
  try{
   const res=await fetch('./lotes/index.json?t='+Date.now(),{cache:'no-store'});if(!res.ok)return;
-  const idx=await res.json();let tot=0,n=0;
+  const idx=await res.json();let tot=0,n=0,upd=0;
   for(const f of idx.batches||[]){
    const r1=await fetch('./lotes/'+f+'?t='+Date.now(),{cache:'no-store'});if(!r1.ok)continue;
    const b=await r1.json();if(!s||s.imports.some(i=>i.batchId===b.batchId))continue;
-   const r=R.importBatch(s,b);if(persist(r.state)){tot+=r.result.added;n++;}
+   const r=R.importBatch(s,b);if(persist(r.state)){tot+=r.result.added;upd+=r.result.updated||0;n++;}
   }
-  if(n)notify(`${tot} cartões novos chegaram automaticamente (${n} lote${n>1?'s':''}).`);
+  // cartão aberto que acabou de ser corrigido: mostra o texto novo na hora
+  if(upd&&current){const nc=s.cards.find(x=>x.id===current.id);if(nc&&(nc.back!==current.back||nc.front!==current.front)){const rv=revealed;showCard(nc);if(rv)reveal();}}
+  if(tot)notify(`${tot} cartões novos chegaram automaticamente (${n} lote${n>1?'s':''}).`);
+  if(upd)notify(`${upd} cartão${upd>1?'ões':''} corrigido${upd>1?'s':''} automaticamente.`);
  }catch(e){console.warn('Lotes automáticos',e);}finally{importNovos.busy=false;}
 }
 window.App={get state(){return s;},persist,showCard,render,notify,el,reveal,get current(){return current;},setSession(v){session=v;current=null;},get session(){return session;},patternLabel,openEditor};
