@@ -1,0 +1,840 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dadm-08-20261212",
+ "source": "Revisão Aula 08 (Licitações, Lei 14.133, parte 2) da meta 34 do Guruja: os 5 pontos do comando",
+ "cards": [
+  {
+   "id": "rev-dadm-08-20261212-001",
+   "conceptId": "dadm-rev08-001",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 1 Alienação de bens",
+   "front": "Alienação de imóvel × de móvel (art. 76)",
+   "back": "A diferença é a autorização legislativa.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "par",
+   "table": {
+    "a": "Imóvel",
+    "b": "Móvel",
+    "rows": [
+     [
+      "Interesse público justificado",
+      "Sim",
+      "Sim"
+     ],
+     [
+      "Avaliação prévia",
+      "Sim",
+      "Sim"
+     ],
+     [
+      "Autorização legislativa",
+      "Sim (em regra)",
+      "Não"
+     ],
+     [
+      "Licitação",
+      "Leilão, maior lance",
+      "Leilão, maior lance"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-08-20261212-002",
+   "conceptId": "dadm-rev08-002",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 1 Alienação de bens",
+   "front": "Na Lei 14.133, a alienação de bens imóveis pode ser feita por concorrência ou leilão, conforme o valor.",
+   "back": "Quando há licitação na alienação, a modalidade é SEMPRE o leilão, com critério de maior lance, qualquer que seja o valor ou a natureza do bem. A concorrência para imóveis era da lei antiga.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-003",
+   "conceptId": "dadm-rev08-003",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 1 Alienação de bens",
+   "front": "O imóvel que a Administração adquiriu por procedimento judicial ou dação em pagamento pode ser alienado sem autorização legislativa.",
+   "back": "Art. 76, §1º: dispensa a autorização legislativa, mas exige avaliação prévia e leilão.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-004",
+   "conceptId": "dadm-rev08-004",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 1 Alienação de bens",
+   "front": "Dação em pagamento feita PELA Administração × feita AO Estado: qual a diferença na alienação?",
+   "back": "- Feita pela Administração (ela paga uma dívida sua entregando um imóvel): licitação DISPENSADA (art. 76, I, a).\n- Feita ao Estado (o particular pagou com o imóvel) e depois a Administração quer vender: leilão SEM autorização legislativa (art. 76, §1º).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao"
+  },
+  {
+   "id": "rev-dadm-08-20261212-005",
+   "conceptId": "dadm-rev08-005",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 1 Alienação de bens",
+   "front": "Toda alienação de bens públicos ocorre por licitação dispensada.",
+   "back": "Todos os casos de licitação dispensada são de alienação, mas nem toda alienação é dispensada: a regra é licitar por leilão.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-006",
+   "conceptId": "dadm-rev08-006",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 1 Alienação de bens",
+   "front": "A doação com encargo dispensa licitação.",
+   "back": "A doação com encargo SERÁ licitada, salvo interesse público justificado. O instrumento deve trazer os encargos, o prazo e a cláusula de reversão, sob pena de nulidade.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-007",
+   "conceptId": "dadm-rev08-007",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 1 Alienação de bens",
+   "front": "Na venda de imóvel, tem preferência o licitante que comprovar a ocupação do imóvel e se submeter às regras do edital.",
+   "back": "É o direito de preferência do ocupante (art. 77), como o do inquilino na venda de um apartamento alugado.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-008",
+   "conceptId": "dadm-rev08-008",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 2 Modo de disputa",
+   "front": "Modo aberto × fechado (art. 56)",
+   "back": "Lances públicos ou propostas sigilosas.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "par",
+   "table": {
+    "a": "Aberto",
+    "b": "Fechado",
+    "rows": [
+     [
+      "Como funciona",
+      "Lances públicos e sucessivos, crescentes ou decrescentes",
+      "Propostas em sigilo até a data e hora da divulgação"
+     ],
+     [
+      "Pode melhorar a oferta?",
+      "Sim, a cada lance",
+      "Não"
+     ],
+     [
+      "Vedação",
+      "Proibido com técnica e preço (sozinho ou combinado)",
+      "Proibido SOZINHO com menor preço ou maior desconto"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-08-20261212-009",
+   "conceptId": "dadm-rev08-009",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 2 Modo de disputa",
+   "front": "É vedado o modo de disputa aberto quando adotado o critério de julgamento técnica e preço.",
+   "back": "Art. 56, §2º. A vedação é absoluta: nem sozinho, nem combinado com o fechado.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-010",
+   "conceptId": "dadm-rev08-010",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 2 Modo de disputa",
+   "front": "É vedado o modo de disputa fechado quando o critério de julgamento for menor preço.",
+   "back": "O que se veda é o uso ISOLADO do fechado com menor preço ou maior desconto (art. 56, §1º). Combinado com o aberto, ele pode ser usado.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-011",
+   "conceptId": "dadm-rev08-011",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 2 Modo de disputa",
+   "front": "Quando cabe o reinício da disputa aberta?",
+   "back": "Se o edital prever, depois de definida a melhor proposta, para definir as demais colocações, quando a diferença entre a 1ª e a 2ª proposta for de pelo menos 5% (art. 56, §4º).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao"
+  },
+  {
+   "id": "rev-dadm-08-20261212-012",
+   "conceptId": "dadm-rev08-012",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 2 Modo de disputa",
+   "front": "No critério de maior lance, admitem-se lances intermediários iguais ou inferiores ao maior lance já ofertado.",
+   "back": "Lances intermediários servem para disputar as demais colocações. No maior lance: iguais ou inferiores ao maior já ofertado. Nos demais critérios: iguais ou superiores ao menor já ofertado (art. 56, §3º).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-013",
+   "conceptId": "dadm-rev08-013",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 3 Margem de preferência",
+   "front": "Para que bens cabe margem de preferência e qual o limite?",
+   "back": "- Bens manufaturados e serviços nacionais que atendam a normas técnicas brasileiras; e bens reciclados, recicláveis ou biodegradáveis.\n- Até 10%, em regra.\n- Até 20% para bens manufaturados e serviços nacionais resultantes de desenvolvimento e inovação tecnológica no País (art. 26).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao"
+  },
+  {
+   "id": "rev-dadm-08-20261212-014",
+   "conceptId": "dadm-rev08-014",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 3 Margem de preferência",
+   "front": "A margem de preferência de até 20% se aplica aos bens reciclados, recicláveis ou biodegradáveis.",
+   "back": "Os 20% são só para bens manufaturados e serviços NACIONAIS resultantes de desenvolvimento e inovação tecnológica no País. Os reciclados ficam no limite geral de até 10%.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-015",
+   "conceptId": "dadm-rev08-015",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 3 Margem de preferência",
+   "front": "A margem de preferência aplica-se mesmo que a capacidade de produção nacional seja inferior à quantidade a ser adquirida.",
+   "back": "Não se aplica se a capacidade de produção ou de prestação no País for inferior à quantidade a contratar (ou às parcelas do objeto).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-016",
+   "conceptId": "dadm-rev08-016",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 3 Margem de preferência",
+   "front": "A margem de preferência pode ser estendida a bens e serviços do Mercosul, desde que haja reciprocidade prevista em acordo internacional aprovado pelo Congresso e ratificado pelo Presidente.",
+   "back": "Previsão do art. 26, §1º. Para os bens e serviços nacionais, a margem é definida em decisão fundamentada do Poder Executivo federal.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-017",
+   "conceptId": "dadm-rev08-017",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 3 Margem de preferência",
+   "front": "Produto nacional a R$ 108 e importado a R$ 100, com margem de preferência de 10%. O nacional pode vencer?",
+   "back": "Pode. A diferença é de 8% sobre o preço do importado (108 − 100 = 8; 8 ÷ 100 = 8%), dentro da margem de 10%. Com o nacional a R$ 112, a diferença (12%) passaria da margem.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao"
+  },
+  {
+   "id": "rev-dadm-08-20261212-018",
+   "conceptId": "dadm-rev08-018",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "Inexigível × dispensável × dispensada",
+   "back": "Impossível, autorizada ou proibida.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "par",
+   "table": {
+    "a": "Inexigibilidade (art. 74)",
+    "b": "Dispensável (75) · Dispensada (76)",
+    "rows": [
+     [
+      "Ideia",
+      "Competição impossível",
+      "Lei autoriza não licitar · Lei proíbe licitar"
+     ],
+     [
+      "Lista",
+      "Exemplificativa",
+      "Taxativa · Taxativa"
+     ],
+     [
+      "Natureza",
+      "—",
+      "Discricionária · Vinculada"
+     ],
+     [
+      "Assunto",
+      "Diversos",
+      "Diversos · Só alienação de bens"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-08-20261212-019",
+   "conceptId": "dadm-rev08-019",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "Na contratação direta não há processo administrativo, bastando a autorização da autoridade competente.",
+   "back": "Não há licitação, mas há processo (art. 72): formalização da demanda, estimativa de despesa, parecer jurídico, recursos orçamentários, habilitação do contratado, razão da escolha, justificativa de preço e autorização. O ato ou extrato é divulgado em sítio oficial.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-020",
+   "conceptId": "dadm-rev08-020",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "Na contratação direta indevida com dolo, fraude ou erro grosseiro, o contratado e o agente público respondem solidariamente pelo dano ao erário.",
+   "back": "Art. 73, sem prejuízo de outras sanções. Solidariamente = o ressarcimento pode ser cobrado de qualquer um dos dois.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-021",
+   "conceptId": "dadm-rev08-021",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "É inexigível a licitação para serviços de publicidade e divulgação prestados por profissional de notória especialização.",
+   "back": "A inexigibilidade por serviço técnico especializado com notória especialização é VEDADA para publicidade e divulgação. Também é vedado subcontratar ou trocar os profissionais que justificaram a escolha.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-022",
+   "conceptId": "dadm-rev08-022",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "É inexigível a contratação de artista consagrado por meio de empresário com exclusividade restrita ao evento.",
+   "back": "A exclusividade do empresário deve ser permanente e contínua; não vale a exclusividade só para um evento ou local específico.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-023",
+   "conceptId": "dadm-rev08-023",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "Fornecedor exclusivo × credenciamento: por que os dois são inexigibilidade?",
+   "back": "- Fornecedor exclusivo: só UM pode fornecer, então não há com quem competir (vedada a preferência por marca).\n- Credenciamento: TODOS os que cumprem os requisitos são contratados, então ninguém precisa competir.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2"
+  },
+  {
+   "id": "rev-dadm-08-20261212-024",
+   "conceptId": "dadm-rev08-024",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "É dispensável a licitação para obras de valor até R$ 100 mil (valor da lei).",
+   "back": "O texto é \"valores INFERIORES a\" R$ 100 mil (obras, serviços de engenharia e manutenção de veículos); R$ 50 mil para compras e outros serviços. Exatamente R$ 100 mil não pode. Valores atualizados para 2026: R$ 130.984,20 e R$ 65.492,11.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-025",
+   "conceptId": "dadm-rev08-025",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "Como se apura o limite da dispensa por valor? Há exceção?",
+   "back": "Soma-se o que a mesma UNIDADE GESTORA gastou no EXERCÍCIO financeiro com objetos da MESMA NATUREZA (mesmo ramo).\nExceção: manutenção de veículos da entidade, com peças, até R$ 8 mil (R$ 10.478,74 em 2026) é avaliada compra a compra (art. 75, §7º).\nLimites em dobro para consórcio público e agência executiva.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2"
+  },
+  {
+   "id": "rev-dadm-08-20261212-026",
+   "conceptId": "dadm-rev08-026",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "Na dispensa por emergência, o contrato pode ser prorrogado enquanto a situação persistir.",
+   "back": "Só para o necessário e para parcelas concluídas em até 1 ano da ocorrência, vedadas a prorrogação e a recontratação da empresa com base nesse inciso (art. 75, VIII). STF, ADI 6890: a vedação atinge só a mesma emergência; a empresa pode ser contratada por outro fundamento ou nova emergência.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-027",
+   "conceptId": "dadm-rev08-027",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "É dispensável a licitação quando a licitação realizada há menos de 1 ano foi deserta, mantidas todas as condições do edital.",
+   "back": "Art. 75, III: também se não houve proposta válida ou se os preços estavam acima do mercado (fracassada).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-028",
+   "conceptId": "dadm-rev08-028",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 4 Contratação direta",
+   "front": "É dispensável a licitação para contratar associação de pessoas com deficiência, com ou sem fins lucrativos, que preste os serviços com seus associados.",
+   "back": "A associação tem de ser SEM fins lucrativos e de comprovada idoneidade, com os serviços prestados pelas pessoas com deficiência (art. 75, XIV).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "meta-32-dadm-revisao-aula-08-pagina-2",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-029",
+   "conceptId": "dadm-rev08-029",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "Qual a ordem das fases da licitação (art. 17)?",
+   "back": "1) Preparatória → 2) divulgação do edital → 3) apresentação de propostas e lances → 4) julgamento → 5) habilitação → 6) recursal → 7) homologação.\nA habilitação pode vir antes do julgamento por ato motivado, com previsão no edital.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao"
+  },
+  {
+   "id": "rev-dadm-08-20261212-030",
+   "conceptId": "dadm-rev08-030",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "Na Lei 14.133, a habilitação de todos os licitantes ocorre antes do julgamento das propostas, como regra.",
+   "back": "A regra é julgar primeiro e habilitar depois, exigindo documentos só do vencedor. A inversão é exceção motivada. Mesmo invertida, a regularidade fiscal é exigida depois do julgamento e só do 1º colocado.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-031",
+   "conceptId": "dadm-rev08-031",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "Prazos mínimos do edital às propostas: pregão de bens, pregão de serviços comuns, leilão, concurso e contratação integrada.",
+   "back": "- Pregão de bens (menor preço ou maior desconto): 8 dias úteis\n- Serviços comuns e obras/serviços comuns de engenharia: 10 dias úteis\n- Leilão (maior lance): 15 dias úteis\n- Concurso (melhor técnica): 35 dias úteis\n- Contratação integrada: 60 dias úteis",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao"
+  },
+  {
+   "id": "rev-dadm-08-20261212-032",
+   "conceptId": "dadm-rev08-032",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "Quais os critérios de desempate, na ordem?",
+   "back": "1) Disputa final (nova proposta na hora)\n2) Avaliação do desempenho contratual anterior\n3) Ações de equidade entre homens e mulheres\n4) Programa de integridade\nPersistindo: preferência para empresas do estado do órgão (município: o estado onde fica), brasileiras, que investem em pesquisa no País e que praticam mitigação. Não há sorteio. Mantém-se a preferência das ME/EPP.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao"
+  },
+  {
+   "id": "rev-dadm-08-20261212-033",
+   "conceptId": "dadm-rev08-033",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "Em obras e serviços de engenharia, é inexequível a proposta inferior a 75% do valor orçado pela Administração.",
+   "back": "E proposta abaixo de 85% do valor orçado exige garantia adicional igual à diferença entre o valor orçado e o da proposta.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-08-20261212-034",
+   "conceptId": "dadm-rev08-034",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "Revogação × anulação da licitação (art. 71)",
+   "back": "Ambas pela autoridade superior, com manifestação prévia dos interessados.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "par",
+   "table": {
+    "a": "Revogação",
+    "b": "Anulação",
+    "rows": [
+     [
+      "Motivo",
+      "Conveniência por fato superveniente comprovado",
+      "Ilegalidade insanável"
+     ],
+     [
+      "Alcance",
+      "Sempre total",
+      "Total ou parcial"
+     ],
+     [
+      "Depois do contrato?",
+      "Não",
+      "Sim"
+     ],
+     [
+      "Outros",
+      "—",
+      "Apura responsabilidade; indeniza o contratado, salvo se ele deu causa"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-08-20261212-035",
+   "conceptId": "dadm-rev08-035",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "A homologação é o ato que atribui o objeto da licitação ao vencedor.",
+   "back": "Isso é a ADJUDICAÇÃO. A homologação atesta a legalidade do procedimento e é o ato final da licitação. As duas cabem à autoridade superior, não ao agente de contratação.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-08-20261212-036",
+   "conceptId": "dadm-rev08-036",
+   "subject": "Direito Administrativo",
+   "topic": "Licitações II · 5 Fases",
+   "front": "O orçamento estimado pode ser sigiloso, se justificado, mas o sigilo não vale contra os órgãos de controle interno e externo.",
+   "back": "Art. 24. No critério maior desconto, o preço estimado ou máximo aceitável deve constar do edital.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 08 (Estratégia) · comando da atividade Revisão Aula 08 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-08"
+   ],
+   "infographic": "revisao-dadm-aula-08-fases-alienacao",
+   "type": "ce",
+   "answer": "Certo"
+  }
+ ]
+}

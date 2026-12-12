@@ -1,0 +1,948 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dadm-06-20261212",
+ "source": "Revisão Aula 06 (Atos administrativos) da meta 34 do Guruja: os 8 pontos do comando",
+ "cards": [
+  {
+   "id": "rev-dadm-06-20261212-001",
+   "conceptId": "dadm-rev06-001",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 1 Atos × fatos",
+   "front": "Qual a diferença entre ato administrativo e fato administrativo?",
+   "back": "Ato = manifestação de VONTADE da Administração, unilateral, sob regime de direito público, que produz efeito jurídico imediato (ex.: a ordem de demolição).\nFato = algo que ACONTECE e tem efeito para a Administração, sem ser manifestação de vontade: a execução material de um ato (a demolição feita pelo trator), uma conduta sem ato formal (mudar um setor de andar) ou um evento da natureza (raio que destrói um bem; morte de servidor que vaga o cargo).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-002",
+   "conceptId": "dadm-rev06-002",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 1 Atos × fatos",
+   "front": "A expressão \"ato administrativo\" é mais ampla que \"ato da Administração\", pois inclui os atos de direito privado praticados pelo poder público.",
+   "back": "É o contrário. \"Atos da Administração\" é o gênero (inclui atos privados, políticos, contratos, atos materiais e os atos administrativos). O ato administrativo é a espécie: unilateral e sob regime de direito público.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-003",
+   "conceptId": "dadm-rev06-003",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 1 Atos × fatos",
+   "front": "O silêncio da Administração diante de um pedido é um ato administrativo tácito.",
+   "back": "O silêncio não é ato: é FATO jurídico administrativo. Só produz o efeito que a lei disser (aprovação ou negativa tácita).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-004",
+   "conceptId": "dadm-rev06-004",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 1 Atos × fatos",
+   "front": "O silêncio administrativo, quando se refere a ato discricionário, não se submete a controle judicial.",
+   "back": "Submete-se. Se a lei não der efeito ao silêncio, o juiz: no ato vinculado, manda conceder o que o particular tem direito; no discricionário, fixa prazo para a Administração decidir (não decide no lugar dela). (Sefaz CE 2021)",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-005",
+   "conceptId": "dadm-rev06-005",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 1 Atos × fatos",
+   "front": "Ato × fato administrativo",
+   "back": "O ato é a decisão; o fato é o acontecimento.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "par",
+   "table": {
+    "a": "Ato",
+    "b": "Fato",
+    "rows": [
+     [
+      "O que é",
+      "Manifestação de vontade",
+      "Acontecimento material ou natural"
+     ],
+     [
+      "Exemplo",
+      "Ordem de demolição; decreto de desapropriação",
+      "A demolição; a transferência do imóvel; um raio"
+     ],
+     [
+      "Efeito",
+      "Jurídico imediato",
+      "Jurídico indireto ou prático"
+     ],
+     [
+      "Silêncio",
+      "—",
+      "É fato: efeito só se a lei previr"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-06-20261212-006",
+   "conceptId": "dadm-rev06-006",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 2 Atributos",
+   "front": "Quais atributos (PATI) estão em todos os atos e quais só em alguns?",
+   "back": "Em TODOS: presunção de legitimidade e veracidade, e tipicidade (nos atos unilaterais).\nSó em ALGUNS: autoexecutoriedade (quando a lei prevê ou há urgência) e imperatividade (só nos atos que impõem obrigações).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-007",
+   "conceptId": "dadm-rev06-007",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 2 Atributos",
+   "front": "Pela presunção de legitimidade, os atos são válidos e eficazes até que alguém ajuíze ação contra eles.",
+   "back": "Valem até que a invalidade seja DECLARADA, pela Administração ou pelo Judiciário. Ajuizar ação não tira a eficácia. A presunção é relativa e inverte o ônus da prova.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-008",
+   "conceptId": "dadm-rev06-008",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 2 Atributos",
+   "front": "A imperatividade está presente em todos os atos administrativos.",
+   "back": "Só nos atos que impõem obrigações. Não aparece nos atos que concedem direitos (licença, autorização), nos negociais nem nos enunciativos (certidão, atestado, parecer).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-009",
+   "conceptId": "dadm-rev06-009",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 2 Atributos",
+   "front": "A cobrança forçada de multa administrativa não paga é exemplo de autoexecutoriedade.",
+   "back": "A multa pode ser APLICADA pela Administração, mas a cobrança forçada exige execução fiscal no Judiciário. A autoexecutoriedade só existe com previsão legal ou urgência.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-010",
+   "conceptId": "dadm-rev06-010",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 2 Atributos",
+   "front": "Exigibilidade × executoriedade",
+   "back": "As duas faces da autoexecutoriedade.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "par",
+   "table": {
+    "a": "Exigibilidade",
+    "b": "Executoriedade",
+    "rows": [
+     [
+      "Meio",
+      "Indireto (pressiona)",
+      "Direto (executa)"
+     ],
+     [
+      "Exemplo",
+      "Multa; não licenciar carro com multa pendente",
+      "Guinchar o carro; demolir a obra irregular"
+     ],
+     [
+      "Ordem judicial",
+      "Não precisa",
+      "Não precisa (se houver lei ou urgência)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-06-20261212-011",
+   "conceptId": "dadm-rev06-011",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 3 Elementos",
+   "front": "Quais são os elementos do ato (COM FI FOR MOB) e quais são sempre vinculados?",
+   "back": "Competência (quem), Finalidade (para quê), Forma (como), Motivo (por quê) e Objeto (o quê, o efeito imediato).\nSempre vinculados: competência, finalidade e forma. Motivo e objeto podem ser discricionários: é onde mora o mérito.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-012",
+   "conceptId": "dadm-rev06-012",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 3 Elementos",
+   "front": "Multa por estacionar em local proibido: identifique os cinco elementos.",
+   "back": "- Competência: o agente de trânsito\n- Finalidade: segurança e fluidez do trânsito\n- Forma: auto de infração escrito\n- Motivo: o carro estava em local proibido (fato) + o artigo do CTB (direito)\n- Objeto: a multa aplicada",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-013",
+   "conceptId": "dadm-rev06-013",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 3 Elementos",
+   "front": "Pela Lei 9.784/1999, a decisão de recursos administrativos pode ser delegada.",
+   "back": "Não podem ser delegados (art. 13): atos de caráter normativo, decisão de recursos administrativos e matérias de competência exclusiva.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-014",
+   "conceptId": "dadm-rev06-014",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 3 Elementos",
+   "front": "O objeto é o efeito jurídico imediato do ato; a finalidade é o efeito mediato.",
+   "back": "Objeto = conteúdo, o que o ato faz de imediato (ex.: aplicar a multa). Finalidade = o resultado de interesse público que se busca (ex.: segurança no trânsito).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-06-20261212-015",
+   "conceptId": "dadm-rev06-015",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 4 Motivo × motivação",
+   "front": "Motivo × motivação",
+   "back": "Um é a causa; o outro é a explicação escrita.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "par",
+   "table": {
+    "a": "Motivo",
+    "b": "Motivação",
+    "rows": [
+     [
+      "O que é",
+      "Fato + norma que levam ao ato",
+      "Exposição escrita dos motivos"
+     ],
+     [
+      "Natureza",
+      "Elemento do ato",
+      "Parte da forma"
+     ],
+     [
+      "Existe em todo ato?",
+      "Sim",
+      "Não (ex.: exoneração ad nutum)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-06-20261212-016",
+   "conceptId": "dadm-rev06-016",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 4 Motivo × motivação",
+   "front": "Quando a motivação é obrigatória pela Lei 9.784 (art. 50)?",
+   "back": "Quando o ato:\n- nega, limita ou afeta direitos ou interesses;\n- impõe ou agrava deveres, encargos ou sanções;\n- decide concurso ou seleção pública;\n- dispensa ou declara inexigível a licitação;\n- decide recursos;\n- decorre de reexame de ofício;\n- deixa de aplicar jurisprudência firmada ou discrepa de pareceres e laudos;\n- importa anulação, revogação, suspensão ou convalidação de ato.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-017",
+   "conceptId": "dadm-rev06-017",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 4 Motivo × motivação",
+   "front": "A teoria dos motivos determinantes não se aplica quando a motivação do ato era dispensável.",
+   "back": "Aplica-se também nesse caso. Se a autoridade declarar um motivo, a validade fica presa a ele; motivo falso ou inexistente torna o ato nulo. Ex.: exonera o comissionado \"por excesso de gastos\" e nomeia outro no dia seguinte.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-018",
+   "conceptId": "dadm-rev06-018",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 4 Motivo × motivação",
+   "front": "A motivação pode consistir em declaração de concordância com pareceres anteriores, que passam a integrar o ato.",
+   "back": "É a motivação aliunde ou per relationem (Lei 9.784, art. 50, §1º). O STJ admite também em processo disciplinar (Súmula 674).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-06-20261212-019",
+   "conceptId": "dadm-rev06-019",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 5 Vícios e mérito",
+   "front": "Quais vícios podem ser convalidados e quais não?",
+   "back": "Podem: competência NÃO exclusiva e forma NÃO essencial.\nNão podem: finalidade (desvio de poder), motivo (falso, inexistente ou inadequado) e objeto (proibido, impossível, imoral, incerto).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-020",
+   "conceptId": "dadm-rev06-020",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 5 Vícios e mérito",
+   "front": "Excesso de poder × desvio de poder",
+   "back": "As duas espécies de abuso de poder.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "par",
+   "table": {
+    "a": "Excesso de poder",
+    "b": "Desvio de poder",
+    "rows": [
+     [
+      "Elemento viciado",
+      "Competência",
+      "Finalidade"
+     ],
+     [
+      "O que acontece",
+      "O agente vai além do que pode",
+      "Usa o poder para outro fim"
+     ],
+     [
+      "Exemplo",
+      "Chefe aplica pena reservada ao diretor",
+      "Remover servidor para puni-lo"
+     ],
+     [
+      "Convalida?",
+      "Sim, se a competência não for exclusiva",
+      "Não"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-06-20261212-021",
+   "conceptId": "dadm-rev06-021",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 5 Vícios e mérito",
+   "front": "Conceder licença a servidor que já faleceu é vício de motivo.",
+   "back": "É vício de OBJETO: o efeito do ato é impossível. (TRT 24, 2017)",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-022",
+   "conceptId": "dadm-rev06-022",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 5 Vícios e mérito",
+   "front": "O Judiciário não exerce controle sobre atos administrativos discricionários.",
+   "back": "Controla a legalidade de qualquer ato, inclusive razoabilidade e proporcionalidade (controle de legalidade em sentido amplo). Só não substitui o juízo legítimo de conveniência e oportunidade da Administração.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-023",
+   "conceptId": "dadm-rev06-023",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 5 Vícios e mérito",
+   "front": "O Poder Judiciário pode revogar atos administrativos que ele próprio editou.",
+   "back": "No exercício de função administrativa atípica (ex.: uma portaria interna do tribunal), sim. O que ele não pode é revogar ato de outro Poder, como o Executivo.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-06-20261212-024",
+   "conceptId": "dadm-rev06-024",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 6 Classificações",
+   "front": "Ato simples × complexo × composto",
+   "back": "Conte órgãos e atos.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "par",
+   "table": {
+    "a": "Complexo",
+    "b": "Composto",
+    "rows": [
+     [
+      "Quantos atos",
+      "Um só",
+      "Dois (principal + acessório)"
+     ],
+     [
+      "Quantas vontades",
+      "Dois ou mais órgãos se fundem",
+      "Uma decide; outra aprova ou dá visto"
+     ],
+     [
+      "Exemplo",
+      "Regulamento assinado por dois ministérios",
+      "Ato que depende de aprovação de autoridade superior"
+     ],
+     [
+      "Simples",
+      "Um órgão só (singular ou colegiado)",
+      "—"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-06-20261212-025",
+   "conceptId": "dadm-rev06-025",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 6 Classificações",
+   "front": "Atos de império, de gestão e de expediente: diferencie.",
+   "back": "- Império: a Administração impõe unilateralmente, com prerrogativas (ex.: interdição de estabelecimento).\n- Gestão: atua em igualdade com o particular, para administrar o patrimônio (ex.: venda de um bem).\n- Expediente: dá andamento interno a processos (ex.: despacho \"junte-se\").",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-026",
+   "conceptId": "dadm-rev06-026",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 6 Classificações",
+   "front": "Ato perfeito é o que completou seu ciclo de formação; ato pendente está pronto, mas depende de termo ou condição para produzir efeitos.",
+   "back": "Perfeito = ciclo de formação concluído. Pendente = perfeito, mas com eficácia suspensa por termo ou condição. Exaurido (consumado) = já produziu todos os efeitos.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-06-20261212-027",
+   "conceptId": "dadm-rev06-027",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 6 Classificações",
+   "front": "Ato anulável é o que sofre de vício insanável.",
+   "back": "Vício insanável = ato NULO. Anulável = vício sanável (pode ser convalidado). Inexistente = praticado por usurpador de função ou com objeto impossível.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-028",
+   "conceptId": "dadm-rev06-028",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 7 Extinção",
+   "front": "Anulação × revogação",
+   "back": "Ilegal ou só inconveniente?",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "par",
+   "table": {
+    "a": "Anulação",
+    "b": "Revogação",
+    "rows": [
+     [
+      "Motivo",
+      "Ilegalidade",
+      "Conveniência e oportunidade"
+     ],
+     [
+      "Quem",
+      "Administração ou Judiciário",
+      "Só a Administração que editou"
+     ],
+     [
+      "Efeitos",
+      "Ex tunc (retroage)",
+      "Ex nunc (para a frente)"
+     ],
+     [
+      "Limite",
+      "5 anos para ato favorável, salvo má-fé",
+      "Não atinge vinculado, consumado, direito adquirido, enunciativo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dadm-06-20261212-029",
+   "conceptId": "dadm-rev06-029",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 7 Extinção",
+   "front": "A caducidade ocorre quando o beneficiário descumpre as condições impostas pelo ato.",
+   "back": "Isso é CASSAÇÃO (ex.: alvará cassado porque o bar virou casa noturna). Caducidade = lei nova torna o ato incompatível. Contraposição = ato posterior com efeito oposto (exoneração × nomeação).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-030",
+   "conceptId": "dadm-rev06-030",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 7 Extinção",
+   "front": "Quais atos não podem ser revogados?",
+   "back": "- Vinculados\n- Consumados (exauridos)\n- Que geraram direito adquirido\n- Meros atos administrativos (enunciativos: certidão, atestado, parecer)\n- Atos de procedimento já superados (preclusão)\n- Quando a autoridade já esgotou a competência sobre o assunto",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-031",
+   "conceptId": "dadm-rev06-031",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 7 Extinção",
+   "front": "O ato anulável por vício de competência deve ser convalidado em até cinco anos, sob pena de prescrição.",
+   "back": "O ato PODE ser convalidado. Os 5 anos do art. 54 da Lei 9.784 são prazo DECADENCIAL para ANULAR ato favorável ao destinatário (salvo má-fé), e não um dever de convalidar.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-032",
+   "conceptId": "dadm-rev06-032",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 7 Extinção",
+   "front": "A convalidação produz efeitos apenas para o futuro (ex nunc) e alcança qualquer vício de competência.",
+   "back": "Retroage à data do ato (ex tunc) e só alcança competência NÃO exclusiva (e forma não essencial), desde que não haja lesão ao interesse público nem a terceiros (art. 55).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-033",
+   "conceptId": "dadm-rev06-033",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 7 Extinção",
+   "front": "A ab-rogação de um ato desfaz também os seus efeitos impróprios.",
+   "back": "Ab-rogação (revogação total) e derrogação (parcial) só desfazem os efeitos PRÓPRIOS, os desejados. Os impróprios, como o dever de indenizar um dano causado na execução, permanecem.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-034",
+   "conceptId": "dadm-rev06-034",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 8 Jurisprudência",
+   "front": "O que diz a Súmula 473 do STF?",
+   "back": "A Administração pode ANULAR seus atos ilegais, porque deles não nascem direitos, e REVOGAR os inconvenientes ou inoportunos, respeitados os direitos adquiridos e ressalvada, em todos os casos, a apreciação judicial.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos"
+  },
+  {
+   "id": "rev-dadm-06-20261212-035",
+   "conceptId": "dadm-rev06-035",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 8 Jurisprudência",
+   "front": "A revogação, pelo Executivo, de aposentadoria já aprovada pelo Tribunal de Contas produz efeitos imediatos.",
+   "back": "Pela Súmula 6 do STF, a revogação ou anulação de ato aprovado pelo Tribunal de Contas só produz efeitos depois de aprovada pelo próprio Tribunal (ressalvada a revisão judicial).",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-036",
+   "conceptId": "dadm-rev06-036",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 8 Jurisprudência",
+   "front": "Situações flagrantemente inconstitucionais não se consolidam pelo prazo decadencial de 5 anos do art. 54 da Lei 9.784.",
+   "back": "Entendimento do STF no RE 817.338: o prazo de 5 anos para anular não protege afronta direta à Constituição.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-06-20261212-037",
+   "conceptId": "dadm-rev06-037",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 8 Jurisprudência",
+   "front": "No controle judicial do processo disciplinar, o juiz pode reexaminar livremente o mérito da sanção.",
+   "back": "Súmula 665 do STJ: o controle se restringe à regularidade do procedimento e à legalidade do ato. Mérito só em flagrante ilegalidade, teratologia ou sanção manifestamente desproporcional.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dadm-06-20261212-038",
+   "conceptId": "dadm-rev06-038",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 8 Jurisprudência",
+   "front": "Ato complexo só pode ser revogado com a participação dos órgãos competentes para produzi-lo.",
+   "back": "STJ, MS 14.731: por simetria, só quem tem competência para constituir o ato pode revogá-lo. Ato complexo (vontade de dois órgãos) não é revogado por um deles sozinho.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dadm-06-20261212-039",
+   "conceptId": "dadm-rev06-039",
+   "subject": "Direito Administrativo",
+   "topic": "Atos · 8 Jurisprudência",
+   "front": "No processo administrativo, a Administração decide com base na verdade formal, prestigiando a celeridade.",
+   "back": "Vale a verdade MATERIAL: a Administração busca o que realmente aconteceu e pode produzir provas por conta própria.",
+   "sources": [
+    "PDF de revisão teórica DADM Aula 06 (Estratégia) · comando da atividade Revisão Aula 06 do Guruja (meta 34)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DADM-AULA-06"
+   ],
+   "infographic": "revisao-dadm-aula-06-atos-administrativos",
+   "type": "ce",
+   "answer": "Errado"
+  }
+ ]
+}

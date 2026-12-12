@@ -41,6 +41,7 @@ const items=[
 ['revisao-dcon-aula-12-processo-legislativo','Direito Constitucional','Processo legislativo, medida provisória e emenda'],
 ['revisao-dcon-aula-13-executivo','Direito Constitucional','Poder Executivo: substituição, sucessão e responsabilidade'],
 ['revisao-dadm-aula-06-atos-administrativos','Direito Administrativo','Atos administrativos: elementos, atributos e convalidação'],
+['revisao-dadm-aula-08-fases-alienacao','Direito Administrativo','Licitações II: alienação, fases, modo de disputa e margem de preferência'],
 ['revisao-dadm-aula-15-improbidade-anticorrupcao','Direito Administrativo','Improbidade e Lei Anticorrupção'],
 ['revisao-ctbga-aulas-05-06-bp-dre','Contabilidade Geral e Avançada','Balanço patrimonial e DRE'],
 ['revisao-ctbga-aulas-07-14-18-estoques','Contabilidade Geral e Avançada','Estoques e CMV'],
