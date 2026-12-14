@@ -1,0 +1,874 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dcon-14-20261214",
+ "source": "Revisão de DCON Aula 14 (Poder Judiciário) para o reforço da meta 30: as 11 subseções do PDF reescrito em 14/12/2026 (os 7 erros do Tec que já tinham cartão ficaram de fora)",
+ "cards": [
+  {
+   "id": "rev-dcon-14-20261214-001",
+   "conceptId": "dcon-rev14-001",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.1 Órgãos e CNJ",
+   "front": "Quais são os órgãos do Poder Judiciário (art. 92)?",
+   "back": "• STF\n• CNJ\n• STJ\n• TST\n• TRFs e juízes federais\n• Tribunais e juízes do Trabalho\n• Tribunais e juízes Eleitorais\n• Tribunais e juízes Militares\n• TJs e juízes dos Estados e do DF\nO CNJ é o que costuma ser esquecido.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 92"
+  },
+  {
+   "id": "rev-dcon-14-20261214-002",
+   "conceptId": "dcon-rev14-002",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.1 Órgãos e CNJ",
+   "front": "O que o CNJ faz, se ele não julga processos?",
+   "back": "• Controla a atuação administrativa e financeira do Judiciário (gastos, gestão dos tribunais).\n• Fiscaliza o cumprimento dos deveres funcionais dos juízes (pode abrir processo disciplinar).\nNão tem jurisdição, não alcança o STF, e ações contra ele são julgadas pelo próprio STF (art. 102, I, r).",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 103-B, §4º, e 102, I, r"
+  },
+  {
+   "id": "rev-dcon-14-20261214-003",
+   "conceptId": "dcon-rev14-003",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.1 Órgãos e CNJ",
+   "front": "O CNJ exerce função jurisdicional e pode rever decisões do STF.",
+   "back": "Errado. O CNJ é órgão do Judiciário, mas só administrativo e disciplinar. O STF está acima dele, e ações contra o CNJ vão ao próprio STF.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-004",
+   "conceptId": "dcon-rev14-004",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.1 Órgãos e CNJ",
+   "front": "Como é composto o CNJ?",
+   "back": "• 15 membros\n• Presidido pelo Presidente do STF\n• Mandato de 2 anos, admitida 1 recondução",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 103-B"
+  },
+  {
+   "id": "rev-dcon-14-20261214-005",
+   "conceptId": "dcon-rev14-005",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.2 Carreira e quinto",
+   "front": "Quais os requisitos para ingressar na magistratura (art. 93, I)?",
+   "back": "• Cargo inicial de juiz substituto\n• Concurso de provas e títulos\n• OAB participando de todas as fases\n• 3 anos de atividade jurídica depois de formado",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 93, I"
+  },
+  {
+   "id": "rev-dcon-14-20261214-006",
+   "conceptId": "dcon-rev14-006",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.2 Carreira e quinto",
+   "front": "Quando a promoção por merecimento do juiz deixa de ser livre e passa a ser obrigatória?",
+   "back": "Quando ele figurar na lista de merecimento 3 vezes consecutivas ou 5 vezes alternadas. A ideia é impedir que um juiz bem avaliado fique preso por perseguição.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 93, II, a"
+  },
+  {
+   "id": "rev-dcon-14-20261214-007",
+   "conceptId": "dcon-rev14-007",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.2 Carreira e quinto",
+   "front": "Juiz que figura pela 3ª vez consecutiva na lista de merecimento pode ser preterido, pois o Presidente escolhe livremente entre os três nomes.",
+   "back": "Errado. 3 vezes consecutivas ou 5 alternadas tornam a promoção obrigatória.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-008",
+   "conceptId": "dcon-rev14-008",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.2 Carreira e quinto",
+   "front": "O que é o quinto constitucional e em quais tribunais ele existe?",
+   "back": "É 1/5 das vagas dos TRFs e dos TJs (e do TJDFT) reservado a quem não é juiz de carreira:\n• membros do MP com mais de 10 anos de carreira;\n• advogados com mais de 10 anos de atividade.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 94"
+  },
+  {
+   "id": "rev-dcon-14-20261214-009",
+   "conceptId": "dcon-rev14-009",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.2 Carreira e quinto",
+   "front": "Quais são os passos da escolha pelo quinto constitucional?",
+   "back": "• O órgão de classe (OAB ou MP) faz lista sêxtupla (6 nomes).\n• O tribunal reduz a lista tríplice (3 nomes).\n• O chefe do Executivo escolhe 1 nos 20 dias seguintes.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 94"
+  },
+  {
+   "id": "rev-dcon-14-20261214-010",
+   "conceptId": "dcon-rev14-010",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.3 Garantias e vedações",
+   "front": "Quais são as garantias do juiz (art. 95)?",
+   "back": "• Vitaliciedade: só perde o cargo por sentença transitada em julgado; no 1º grau, depois de 2 anos de exercício.\n• Inamovibilidade: não é removido contra a vontade, salvo interesse público (maioria absoluta do tribunal ou do CNJ).\n• Irredutibilidade de subsídio.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 95, I a III"
+  },
+  {
+   "id": "rev-dcon-14-20261214-011",
+   "conceptId": "dcon-rev14-011",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.3 Garantias e vedações",
+   "front": "Desembargador que entra no TJ pelo quinto constitucional só adquire a vitaliciedade depois de 2 anos de exercício.",
+   "back": "Errado. O prazo de 2 anos vale para o juiz de 1º grau. Quem entra direto em tribunal é vitalício na posse.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-012",
+   "conceptId": "dcon-rev14-012",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.3 Garantias e vedações",
+   "front": "Quais são as vedações do juiz (art. 95, parágrafo único)?",
+   "back": "• Outro cargo ou função, salvo um de magistério\n• Receber custas ou participação em processo\n• Atividade político-partidária\n• Receber auxílios de pessoas físicas ou entidades, salvo exceções da lei\n• Advogar no juízo ou tribunal de onde saiu antes de 3 anos da aposentadoria ou exoneração",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 95, parágrafo único"
+  },
+  {
+   "id": "rev-dcon-14-20261214-013",
+   "conceptId": "dcon-rev14-013",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.3 Garantias e vedações",
+   "front": "O juiz aposentado só pode advogar, em qualquer juízo, depois de 3 anos do afastamento.",
+   "back": "Errado. A quarentena vale só no juízo ou tribunal de onde ele se afastou. Nos demais, pode advogar logo.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-014",
+   "conceptId": "dcon-rev14-014",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.3 Garantias e vedações",
+   "front": "Juíza pode concorrer a Prefeita sem deixar a magistratura, bastando se licenciar.",
+   "back": "Errado. Atividade político-partidária é vedada ao juiz. Para concorrer, precisa deixar a magistratura.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-015",
+   "conceptId": "dcon-rev14-015",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.4 Reserva de plenário",
+   "front": "Qual o quórum para um tribunal declarar a inconstitucionalidade de lei (art. 97)?",
+   "back": "Maioria absoluta dos seus membros ou dos membros do órgão especial. Uma turma ou câmara sozinha não pode declarar.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 97"
+  },
+  {
+   "id": "rev-dcon-14-20261214-016",
+   "conceptId": "dcon-rev14-016",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.5 STF e STJ",
+   "front": "Quais os requisitos para ser ministro do STF?",
+   "back": "• 11 ministros\n• Brasileiro nato\n• Mais de 35 e menos de 70 anos\n• Notável saber jurídico e reputação ilibada\n• Nomeado pelo Presidente após aprovação por maioria absoluta do Senado",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 101 e 12, §3º, IV"
+  },
+  {
+   "id": "rev-dcon-14-20261214-017",
+   "conceptId": "dcon-rev14-017",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.5 STF e STJ",
+   "front": "Como são divididas as vagas do STJ?",
+   "back": "No mínimo 33 ministros, em três terços:\n• 1/3 de juízes dos TRFs;\n• 1/3 de desembargadores dos TJs;\n• 1/3, em partes iguais, de advogados e membros do MP, alternadamente.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 104"
+  },
+  {
+   "id": "rev-dcon-14-20261214-018",
+   "conceptId": "dcon-rev14-018",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.6 Foro por prerrogativa",
+   "front": "Qual a diferença entre crime comum e crime de responsabilidade?",
+   "back": "• Crime comum: qualquer infração penal (corrupção, peculato etc.).\n• Crime de responsabilidade: infração político-administrativa do cargo, que leva ao impeachment; em regra julgada por órgão político.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15"
+  },
+  {
+   "id": "rev-dcon-14-20261214-019",
+   "conceptId": "dcon-rev14-019",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.6 Foro por prerrogativa",
+   "front": "Presidente da República: quem julga no crime comum e no de responsabilidade?",
+   "back": "• Crime comum: STF.\n• Crime de responsabilidade: Senado Federal.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 102, I, b, e 52, I"
+  },
+  {
+   "id": "rev-dcon-14-20261214-020",
+   "conceptId": "dcon-rev14-020",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.6 Foro por prerrogativa",
+   "front": "Compete ao STF julgar originariamente o Presidente da República nos crimes de responsabilidade.",
+   "back": "Errado. Crime de responsabilidade do Presidente é julgado pelo Senado. O STF julga o Presidente nos crimes comuns.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-021",
+   "conceptId": "dcon-rev14-021",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.6 Foro por prerrogativa",
+   "front": "Ministros de Estado: quem os julga nos crimes de responsabilidade?",
+   "back": "O STF. Só quando o crime for conexo com o do Presidente é que o julgamento vai ao Senado.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 102, I, c, e 52, I"
+  },
+  {
+   "id": "rev-dcon-14-20261214-022",
+   "conceptId": "dcon-rev14-022",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.6 Foro por prerrogativa",
+   "front": "Governador em crime comum: qual o foro? Precisa de autorização da Assembleia? É afastado ao ser recebida a denúncia?",
+   "back": "• Foro: STJ.\n• Não precisa de autorização da Assembleia (a Constituição Estadual não pode exigi-la).\n• O afastamento não é automático: o STJ decide se é necessário.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 105, I, a; STF, ADI 5540"
+  },
+  {
+   "id": "rev-dcon-14-20261214-023",
+   "conceptId": "dcon-rev14-023",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.6 Foro por prerrogativa",
+   "front": "Quem julga desembargadores e conselheiros dos Tribunais de Contas dos Estados, nos crimes comuns e de responsabilidade?",
+   "back": "O STJ. (Membro do TCU, ao contrário, vai ao STF.)",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 105, I, a"
+  },
+  {
+   "id": "rev-dcon-14-20261214-024",
+   "conceptId": "dcon-rev14-024",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.6 Foro por prerrogativa",
+   "front": "Quem julga juízes federais e membros do MPU de 1º grau? E juízes estaduais e promotores?",
+   "back": "• Juízes federais e MPU de 1º grau: TRF.\n• Juízes estaduais e membros do MP estadual: TJ.\nEm ambos os casos, salvo crime eleitoral (TRE).",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 108, I, a, e 96, III"
+  },
+  {
+   "id": "rev-dcon-14-20261214-025",
+   "conceptId": "dcon-rev14-025",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.7 Recursos",
+   "front": "O que é fundamentação livre e fundamentação vinculada?",
+   "back": "• Livre: o recurso discute tudo (fatos, provas e direito) e devolve toda a matéria. É o recurso ordinário.\n• Vinculada: só discute o tipo de questão definido na CF. RE (ao STF): violação à Constituição. REsp (ao STJ): violação à lei federal.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15"
+  },
+  {
+   "id": "rev-dcon-14-20261214-026",
+   "conceptId": "dcon-rev14-026",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.7 Recursos",
+   "front": "Recurso ordinário ao STF: em quais casos cabe?",
+   "back": "• HC, MS, HD e MI decididos em única instância pelos Tribunais Superiores, se a decisão for denegatória.\n• Crime político (da sentença do juiz federal direto ao STF).",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 102, II"
+  },
+  {
+   "id": "rev-dcon-14-20261214-027",
+   "conceptId": "dcon-rev14-027",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.7 Recursos",
+   "front": "Recurso ordinário ao STJ: em quais casos cabe?",
+   "back": "• HC decidido em única ou última instância por TRF ou TJ, se denegatória.\n• MS decidido em única instância por TRF ou TJ, se denegatória.\n• Causas entre Estado estrangeiro ou organismo internacional e Município ou pessoa residente no País.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 105, II"
+  },
+  {
+   "id": "rev-dcon-14-20261214-028",
+   "conceptId": "dcon-rev14-028",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.7 Recursos",
+   "front": "MS denegado em única instância por TRF é impugnado por recurso ordinário ao STF.",
+   "back": "Errado. MS (ou HC) denegado por TRF ou TJ vai em recurso ordinário ao STJ. Ao STF só vai o denegado por Tribunal Superior.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-029",
+   "conceptId": "dcon-rev14-029",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.7 Recursos",
+   "front": "O STF só aprecia recursos de fundamentação vinculada.",
+   "back": "Errado. O STF também julga recurso ordinário, que é de fundamentação livre (ex.: HC denegado por Tribunal Superior e crime político).",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-030",
+   "conceptId": "dcon-rev14-030",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.8 Competências originárias",
+   "front": "Mandado de segurança contra quais autoridades é julgado originariamente pelo STF?",
+   "back": "• Presidente da República\n• Mesas da Câmara e do Senado\n• TCU\n• PGR\n• o próprio STF",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 102, I, d"
+  },
+  {
+   "id": "rev-dcon-14-20261214-031",
+   "conceptId": "dcon-rev14-031",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.8 Competências originárias",
+   "front": "Conflito entre entes × conflito de atribuições: quem julga cada um?",
+   "back": "• Entre entes (União × Estado/DF, inclusive entidades da indireta): STF, porque ameaça a Federação.\n• De atribuições entre autoridades administrativas e judiciárias da União: STJ, porque é dúvida sobre qual autoridade deve agir.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 102, I, f, e 105, I, g"
+  },
+  {
+   "id": "rev-dcon-14-20261214-032",
+   "conceptId": "dcon-rev14-032",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.8 Competências originárias",
+   "front": "Conflito entre a União e uma autarquia estadual é julgado originariamente pelo STF.",
+   "back": "Certo. A competência do STF para conflitos entre a União e os Estados inclui as entidades da administração indireta.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-14-20261214-033",
+   "conceptId": "dcon-rev14-033",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.8 Competências originárias",
+   "front": "Conflito de competência: quando vai ao STF e quando vai ao STJ?",
+   "back": "• STF: entre Tribunais Superiores, ou entre um deles e qualquer outro tribunal (inclui o STJ).\n• STJ: entre quaisquer outros tribunais, entre tribunal e juízes não vinculados a ele, e entre juízes vinculados a tribunais diferentes.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 102, I, o, e 105, I, d"
+  },
+  {
+   "id": "rev-dcon-14-20261214-034",
+   "conceptId": "dcon-rev14-034",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.8 Competências originárias",
+   "front": "Organismo internacional × União/Estado/DF e organismo internacional × Município: quem julga cada caso?",
+   "back": "• Contra União, Estado ou DF: STF, originariamente.\n• Contra Município ou pessoa residente no País: juiz federal, com recurso ordinário ao STJ.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 102, I, e, 109, II, e 105, II, c"
+  },
+  {
+   "id": "rev-dcon-14-20261214-035",
+   "conceptId": "dcon-rev14-035",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.8 Competências originárias",
+   "front": "Extradição pedida por Estado estrangeiro: quem julga?",
+   "back": "O STF, originariamente.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 102, I, g"
+  },
+  {
+   "id": "rev-dcon-14-20261214-036",
+   "conceptId": "dcon-rev14-036",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.9 Competência taxativa?",
+   "front": "A competência pode ser ampliada por lei? Responda para STF, TRF, TST/TSE, Justiça do Trabalho e TJ.",
+   "back": "• STF e TRFs: não, a lista é taxativa na CF.\n• TST e TSE: a competência é definida também por lei.\n• Justiça do Trabalho: a lei pode atribuir outras controvérsias da relação de trabalho (art. 114, IX).\n• TJ: definida na Constituição do Estado (art. 125, §1º).",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, arts. 102, 108, 111-A, §1º, 114, IX, 121 e 125, §1º"
+  },
+  {
+   "id": "rev-dcon-14-20261214-037",
+   "conceptId": "dcon-rev14-037",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.9 Competência taxativa?",
+   "front": "Quais ações de servidores são da Justiça comum, e não da Justiça do Trabalho?",
+   "back": "• Greve de servidor público, mesmo celetista, da administração direta, autarquia ou fundação (STF, Tema 544).\n• Ação de servidor temporário (art. 37, IX) cobrando 13º, férias etc., porque o vínculo é administrativo.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15"
+  },
+  {
+   "id": "rev-dcon-14-20261214-038",
+   "conceptId": "dcon-rev14-038",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.10 Súmula vinculante",
+   "front": "Súmula vinculante: quórum de aprovação e momento em que começa a valer.",
+   "back": "• Aprovação: 2/3 dos ministros do STF (8 de 11).\n• Efeito vinculante: a partir da publicação na imprensa oficial, e não da sessão.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 103-A"
+  },
+  {
+   "id": "rev-dcon-14-20261214-039",
+   "conceptId": "dcon-rev14-039",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.10 Súmula vinculante",
+   "front": "Quem fica e quem não fica vinculado pela súmula vinculante?",
+   "back": "Vinculados:\n• demais órgãos do Judiciário;\n• administração direta e indireta da União, Estados, DF e Municípios.\nNão vinculados:\n• o Legislativo ao legislar (pode aprovar lei contrária, depois questionada);\n• o próprio STF.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 103-A"
+  },
+  {
+   "id": "rev-dcon-14-20261214-040",
+   "conceptId": "dcon-rev14-040",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.10 Súmula vinculante",
+   "front": "Quem pode propor a edição, revisão ou cancelamento de súmula vinculante?",
+   "back": "• Os legitimados da ADI (art. 103)\n• Defensor Público-Geral da União\n• Tribunais Superiores, TJs, TRFs, TRTs, TREs e Tribunais Militares\n• Município: só incidentalmente, em processo em que seja parte, sem suspender o processo\nTribunal de Contas não é legitimado.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "Lei 11.417/2006, art. 3º"
+  },
+  {
+   "id": "rev-dcon-14-20261214-041",
+   "conceptId": "dcon-rev14-041",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.10 Súmula vinculante",
+   "front": "Ato administrativo contraria súmula vinculante. O que cabe e há algum requisito?",
+   "back": "Reclamação ao STF. Contra ato ou omissão da administração, só depois de esgotadas as vias administrativas.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 103-A, §3º; Lei 11.417/2006, art. 7º, §1º"
+  },
+  {
+   "id": "rev-dcon-14-20261214-042",
+   "conceptId": "dcon-rev14-042",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.10 Súmula vinculante",
+   "front": "A súmula vinculante produz efeitos a partir da sessão em que é aprovada.",
+   "back": "Errado. O efeito vinculante começa com a publicação na imprensa oficial.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-14-20261214-043",
+   "conceptId": "dcon-rev14-043",
+   "subject": "Direito Constitucional",
+   "topic": "Judiciário · 1.11 Precatórios",
+   "front": "Precatórios: como funciona o pagamento?",
+   "back": "• Ordem cronológica de apresentação.\n• Dotações orçamentárias consignadas diretamente ao Poder Judiciário.\n• Quem determina o pagamento é o Presidente do Tribunal que proferiu a decisão.\n• Regime especial só nos termos da CF/ADCT, nunca por decreto local.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 14 (Estratégia), reescrito em 14/12/2026 · CF/88 arts. 92 a 109 e 125 · Lei 11.417/2006"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-14"
+   ],
+   "infographic": "meta-32-dcon-revisao-aulas-14-15",
+   "law": "CF, art. 100, §6º"
+  }
+ ]
+}
