@@ -235,3 +235,5 @@ table.pair{table-layout:fixed}table.pair th,table.pair td{overflow-wrap:anywhere
 @media (max-width:640px){.hunter-top{grid-template-columns:1fr}.hunter-avatar{max-width:300px;margin:0 auto}.h-attr,.dg{grid-template-columns:96px 1fr 46px}}
 .h-gear li small{font-family:inherit;letter-spacing:0;font-size:12px}.h-attr,.dg{grid-template-columns:132px 1fr 52px}.dg-count{margin:0 0 4px;color:var(--muted);font-size:14px}.h-dungeons details summary{cursor:pointer;color:var(--cyan);font-size:14px;margin:6px 0}.h-dungeons details .dg{margin:6px 0}
 .tt small{font-family:inherit;letter-spacing:0;display:block;line-height:1.35}
+/* Revisão de aula no celular: a lista de assuntos não pode alargar a tela */
+.pt-pick>*,.pt-pick label{min-width:0}.pt-pick select{width:100%;min-width:0;text-overflow:ellipsis}.setup{min-width:0;overflow-wrap:anywhere}
