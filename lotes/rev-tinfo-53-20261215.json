@@ -1,0 +1,767 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-tinfo-53-20261215",
+ "source": "Revisão de TINFO Aula 53 (Qualidade de Dados): os 6 tópicos do Bizu do Guruja, meta 35",
+ "cards": [
+  {
+   "id": "rev-tinfo-53-20261215-001",
+   "conceptId": "tinfo-rev53-001",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 1 Conceito e ISO 8000",
+   "front": "O que torna um dado \"de alta qualidade\"?",
+   "back": "Ser adequado à finalidade em que será usado. Não é, por si só, o dado mais completo nem o mais preciso: o mesmo dado pode servir para um uso e não servir para outro.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-002",
+   "conceptId": "tinfo-rev53-002",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 1 Conceito e ISO 8000",
+   "front": "A qualidade dos dados é absoluta e independe do contexto em que eles são usados.",
+   "back": "A qualidade depende do contexto e da necessidade de quem consome o dado. Um endereço sem número pode bastar para um mapa por bairro e ser inútil para uma entrega.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-003",
+   "conceptId": "tinfo-rev53-003",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 1 Conceito e ISO 8000",
+   "front": "Qualidade de dados × qualidade da informação",
+   "back": "Não são sinônimos: uma olha o dado em si, a outra olha o uso.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "par",
+   "table": {
+    "a": "Dados",
+    "b": "Informação",
+    "rows": [
+     [
+      "O que avalia",
+      "O dado em si (intrínseca)",
+      "O dado já processado e interpretado"
+     ],
+     [
+      "Foco",
+      "Precisão, integridade, consistência, atualização",
+      "Relevância e utilidade para um propósito"
+     ],
+     [
+      "Nível",
+      "Granular: cada valor",
+      "Contexto da decisão"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-53-20261215-004",
+   "conceptId": "tinfo-rev53-004",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 1 Conceito e ISO 8000",
+   "front": "A ISO 9000 é o padrão internacional voltado especificamente à qualidade de dados.",
+   "back": "O padrão de qualidade de dados é a ISO 8000. A família ISO 9000 trata da gestão da qualidade de processos e produtos.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-005",
+   "conceptId": "tinfo-rev53-005",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 1 Conceito e ISO 8000",
+   "front": "O que a ISO 8000 ajuda a organização a fazer?",
+   "back": "• Definir o que é dado de qualidade\n• Solicitar dados usando convenções padronizadas\n• Verificar se os dados recebidos têm essa qualidade\nEla também permite trocar dados complexos de forma neutra, sem depender de uma aplicação.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-006",
+   "conceptId": "tinfo-rev53-006",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 1 Conceito e ISO 8000",
+   "front": "Que fatia da receita as organizações gastam lidando com dados ruins?",
+   "back": "Entre 10% e 30% da receita. Entram aí retrabalho, ineficiência, conflitos internos, insatisfação de usuários, multas e oportunidades perdidas.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-007",
+   "conceptId": "tinfo-rev53-007",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 2 Princípios ISO 8000",
+   "front": "Quais são os 9 princípios da ISO 8000 listados no Bizu? (A-P-I-C-C-A-S-R-D)",
+   "back": "• Adequação\n• Precisão\n• Integridade\n• Consistência\n• Confiabilidade\n• Atualização\n• Segurança\n• Rastreabilidade\n• Documentação",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-008",
+   "conceptId": "tinfo-rev53-008",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 2 Princípios ISO 8000",
+   "front": "Qual princípio permite saber a origem e o histórico do dado, e para que ele serve?",
+   "back": "Rastreabilidade. Serve principalmente à auditoria e à conformidade, porque mostra de onde o dado veio e por quais mudanças passou.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-009",
+   "conceptId": "tinfo-rev53-009",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 2 Princípios ISO 8000",
+   "front": "Nos princípios da ISO 8000, a integridade exige dados completos, sem omissão nem corrupção, enquanto a consistência exige que fontes diferentes não se contradigam.",
+   "back": "Integridade olha a totalidade do dado (nada faltando ou corrompido). Consistência compara fontes ou sistemas (nada divergente).",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-010",
+   "conceptId": "tinfo-rev53-010",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 3 Gestão (DMBOK)",
+   "front": "Qual é o objetivo da gestão da qualidade de dados no DMBOK?",
+   "back": "Planejar, implementar e controlar atividades que aplicam técnicas de gestão da qualidade aos dados, para medir, avaliar, melhorar e garantir que eles sirvam ao uso pretendido.\nPalavras-chave de prova: planejar, implementar e controlar.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-011",
+   "conceptId": "tinfo-rev53-011",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 3 Gestão (DMBOK)",
+   "front": "ISO 8000 × DMBOK",
+   "back": "ISO 8000 diz o que é qualidade; DMBOK diz como geri-la.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "par",
+   "table": {
+    "a": "ISO 8000",
+    "b": "DMBOK",
+    "rows": [
+     [
+      "O que é",
+      "Padrão internacional",
+      "Guia de boas práticas"
+     ],
+     [
+      "Foco",
+      "Princípios e características",
+      "Gestão (processo)"
+     ],
+     [
+      "Pergunta que responde",
+      "O que é dado de qualidade?",
+      "Como gerir a qualidade?"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-53-20261215-012",
+   "conceptId": "tinfo-rev53-012",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 3 Gestão (DMBOK)",
+   "front": "No DMBOK, qualidade de dados refere-se tanto às características dos dados de alta qualidade quanto aos processos de armazenamento e recuperação que atendem a requisitos de normalização.",
+   "back": "A primeira parte está certa; a troca está na segunda. O outro sentido do termo são os processos usados para medir ou melhorar a qualidade, não os de armazenamento, recuperação ou normalização.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-013",
+   "conceptId": "tinfo-rev53-013",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 3 Gestão (DMBOK)",
+   "front": "Quais atividades o DMBOK prevê para a gestão da qualidade de dados?",
+   "back": "Preparar:\n• Promover a conscientização\n• Definir requisitos, métricas e regras de negócio\n• Estabelecer profiling, análise e avaliação\nAcompanhar:\n• Testar e validar requisitos\n• Definir e avaliar níveis de serviço\n• Medir e monitorar continuamente\nAgir:\n• Gerenciar pendências\n• Corrigir defeitos\n• Projetar, implementar e monitorar procedimentos operacionais",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-014",
+   "conceptId": "tinfo-rev53-014",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 3 Gestão (DMBOK)",
+   "front": "O que são níveis de serviço de qualidade de dados?",
+   "back": "O compromisso sobre a qualidade firmado entre a área que gere os dados e os usuários.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-015",
+   "conceptId": "tinfo-rev53-015",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "O que faz cada técnica: profiling, limpeza, deduplicação e enriquecimento?",
+   "back": "• Profiling: inspeciona\n• Limpeza: corrige\n• Deduplicação: elimina duplicatas\n• Enriquecimento: adiciona atributos",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-016",
+   "conceptId": "tinfo-rev53-016",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "Uma finalidade principal do data profiling é a remoção automática de outliers.",
+   "back": "Profiling só examina os dados com estatísticas e gera metadados sobre eles. Ele aponta o valor estranho, mas não remove nem corrige; corrigir é papel da limpeza.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-017",
+   "conceptId": "tinfo-rev53-017",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "O data profiling ajuda a identificar problemas nos dados, mas não identifica a origem deles.",
+   "back": "É só o primeiro passo, uma \"fotografia inicial\". Para achar a causa e resolver, é preciso analisar a linhagem dos dados e os processos de negócio.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-018",
+   "conceptId": "tinfo-rev53-018",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "Que problema cada estatística de profiling revela?",
+   "back": "• Contagem de nulos: valor ausente onde não podia\n• Máximo e mínimo: valor discrepante (ex.: negativo inesperado)\n• Comprimento máximo e mínimo: tamanho inválido para o campo\n• Distribuição de frequência: valores comuns ou raros demais (razoabilidade)\n• Tipo e formato: dado fora do formato exigido",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-019",
+   "conceptId": "tinfo-rev53-019",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "No profiling, o que se descobre analisando entre colunas e entre tabelas?",
+   "back": "• Entre colunas: valores sobrepostos ou duplicados\n• Entre tabelas: relações de chave estrangeira",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-020",
+   "conceptId": "tinfo-rev53-020",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "Matching: falso positivo × falso negativo",
+   "back": "Matching verifica se registros diferentes são da mesma entidade; os dois erros são opostos.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "par",
+   "table": {
+    "a": "Falso positivo",
+    "b": "Falso negativo",
+    "rows": [
+     [
+      "O que o sistema fez",
+      "Vinculou registros",
+      "Deixou de vincular registros"
+     ],
+     [
+      "A verdade",
+      "Eram entidades diferentes",
+      "Eram a mesma entidade"
+     ],
+     [
+      "Efeito",
+      "Mistura duas entidades em uma",
+      "Uma entidade com vários identificadores"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-53-20261215-021",
+   "conceptId": "tinfo-rev53-021",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "Matching: algoritmo determinístico × probabilístico",
+   "back": "Regra fixa de um lado, estatística do outro.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "par",
+   "table": {
+    "a": "Determinístico",
+    "b": "Probabilístico",
+    "rows": [
+     [
+      "Base",
+      "Padrões e regras definidas",
+      "Técnicas estatísticas"
+     ],
+     [
+      "Resultado",
+      "Previsível, sempre o mesmo",
+      "Pode variar"
+     ],
+     [
+      "Com mais dados",
+      "Não muda a regra",
+      "Melhora"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-53-20261215-022",
+   "conceptId": "tinfo-rev53-022",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "Em um programa de qualidade bem conduzido, a necessidade de limpeza de dados deve aumentar com o tempo.",
+   "back": "Deve diminuir, porque a meta é resolver a causa raiz: evitar erro na entrada, corrigir na origem e melhorar o processo de negócio.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-023",
+   "conceptId": "tinfo-rev53-023",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 4 Ferramentas e técnicas",
+   "front": "Enriquecimento: que tipo de atributo é cada um? (data/hora, auditoria, vocabulário, contextual, geográfico, psicográfico, avaliação)",
+   "back": "• Data/hora: quando o dado foi criado, alterado ou aposentado\n• Auditoria: linhagem do dado\n• Vocabulário de referência: terminologia, ontologias, glossários\n• Contextual: local, ambiente, método de acesso\n• Geográfico: endereço padronizado, latitude e longitude\n• Psicográfico: hábitos, comportamentos, preferências\n• Avaliação: valor de ativos, estoque e venda",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-024",
+   "conceptId": "tinfo-rev53-024",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 5 Métricas",
+   "front": "Quais são as 4 métricas principais de qualidade de dados? (C-P-C-D)",
+   "back": "• Completude: dados completos ÷ total esperado\n• Precisão: dados corretos ÷ total analisado\n• Conformidade: % dentro das normas e padrões\n• Duplicação: quantidade de dados repetidos",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-025",
+   "conceptId": "tinfo-rev53-025",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 5 Métricas",
+   "front": "O que uma boa métrica de qualidade precisa ter definido?",
+   "back": "• Objetivo de negócio a que se liga\n• Como medir e como analisar\n• Faixas aceitáveis e não aceitáveis\n• Plano de ação se houver discrepância\n• Frequência de medição",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-026",
+   "conceptId": "tinfo-rev53-026",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "Quais são as 8 dimensões principais de qualidade de dados? (A-C-C-I-R-A-U-V)",
+   "back": "• Acurácia (precisão)\n• Completude\n• Consistência\n• Integridade\n• Razoabilidade\n• Atualidade\n• Unicidade (singularidade)\n• Validade",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-027",
+   "conceptId": "tinfo-rev53-027",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "A consistência é o grau em que os dados representam corretamente as entidades do mundo real.",
+   "back": "Isso é acurácia (precisão). Consistência é o valor aparecer representado da mesma forma dentro de um conjunto e entre conjuntos de dados.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-028",
+   "conceptId": "tinfo-rev53-028",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "Acurácia × consistência",
+   "back": "Dois sistemas podem concordar entre si (consistentes) e ambos estarem errados (sem acurácia).",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "par",
+   "table": {
+    "a": "Acurácia",
+    "b": "Consistência",
+    "rows": [
+     [
+      "Compara com",
+      "O mundo real",
+      "Outros registros ou conjuntos"
+     ],
+     [
+      "Como medir",
+      "Confronto com fonte verificada (sistema de registro)",
+      "Entre valores, registros ou no tempo"
+     ],
+     [
+      "Exemplo de falha",
+      "Nascimento 1985, mas a pessoa nasceu em 1958",
+      "Nascimento 1985 em um sistema e 1958 em outro"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-53-20261215-029",
+   "conceptId": "tinfo-rev53-029",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "Um dado pode ser válido e, ainda assim, impreciso.",
+   "back": "Validade só exige estar no domínio definido (lista, intervalo ou regra). Ex.: UF \"PE\" é válida, mas é imprecisa se a pessoa mora em SP.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-030",
+   "conceptId": "tinfo-rev53-030",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "Razoabilidade é o grau em que os dados representam a realidade em um ponto específico no tempo.",
+   "back": "Essa é a atualidade. Razoabilidade pergunta se o padrão dos dados atende ao que se espera, por exemplo, se a distribuição de vendas por região faz sentido.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-031",
+   "conceptId": "tinfo-rev53-031",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "O que cada uma mede: unicidade, integridade e latência?",
+   "back": "• Unicidade: a entidade não aparece mais de uma vez no conjunto\n• Integridade: referências coerentes; sem ela surgem \"órfãos\" (chave inválida) ou duplicatas\n• Latência: tempo entre a criação do dado e sua disponibilidade para uso (ligada à atualidade)",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-032",
+   "conceptId": "tinfo-rev53-032",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "O framework Strong-Wang define 4 dimensões de qualidade: usabilidade, problemas de tempo, flexibilidade e unicidade.",
+   "back": "São 15 dimensões agrupadas em 4 categorias: intrínseca, contextual, representacional e de acessibilidade.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-53-20261215-033",
+   "conceptId": "tinfo-rev53-033",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · 6 Dimensões",
+   "front": "Strong-Wang: quais dimensões ficam em cada uma das 4 categorias?",
+   "back": "• Intrínseca (4): acurácia, objetividade, credibilidade, reputação\n• Contextual (5): valor agregado, relevância, atualidade, completude, quantidade adequada\n• Representacional (4): interpretabilidade, facilidade de entendimento, representação consistente, representação concisa\n• Acessibilidade (2): acessibilidade, segurança de acesso\nConta: 4 + 5 + 4 + 2 = 15.",
+   "sources": [
+    "Bizu da atividade [TI II] Qualidade de Dados do Guruja (TINFO.3706.105729, meta 35)",
+    "Wang e Strong, Beyond Accuracy (1996): distribuição das 15 dimensões, complemento ao Bizu"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "infographic": "revisao-tinfo-aula-53-qualidade-dados"
+  }
+ ]
+}

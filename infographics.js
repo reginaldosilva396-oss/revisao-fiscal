@@ -67,7 +67,8 @@ const items=[
 ['revisao-dtrib-aula-15-municipais','Direito Tributário','Impostos municipais: IPTU, ITBI e ISS'],
 ['revisao-dtrib-aula-16-ibs','Direito Tributário','IBS em uma página'],
 ['revisao-dtrib-aula-17-cbs','Direito Tributário','CBS em uma página'],
-['revisao-dtrib-aula-18-reparticao','Direito Tributário','Repartição das receitas tributárias']
+['revisao-dtrib-aula-18-reparticao','Direito Tributário','Repartição das receitas tributárias'],
+['revisao-tinfo-aula-53-qualidade-dados','Tecnologia da Informação','Qualidade de dados: técnicas, dimensões e pegadinhas']
 ];
 const cacheName='revisao-fiscal-infographics-v2';
 const grid=document.getElementById('infographic-grid');
