@@ -1,0 +1,94 @@
+{
+ "schemaVersion": 1,
+ "batchId": "correcoes-avp-20261216",
+ "source": "Reescrita em tópicos dos 3 cartões de CPC 12 do Tec",
+ "cards": [
+  {
+   "id": "tec-meta34-20261209-016",
+   "conceptId": "ctbga-tec-856338-16",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 12: venda a prazo",
+   "front": "Venda de 100.000 para receber em 10 meses. Valor presente: 86.000 na venda e 87.000 um mês depois. Qual é a receita financeira total e a do 1º mês, e como se lança?",
+   "back": "Receita financeira total: 100.000 − 86.000 = 14.000.\nReceita do 1º mês: 87.000 − 86.000 = 1.000.\nLançamento do 1º mês:\nD Juros a apropriar (redutora de Clientes) 1.000\nC Receita financeira 1.000\nPor que debitar: a redutora do ativo nasce com saldo credor e precisa ser zerada até o vencimento.\nVocê marcou que ela seria creditada.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/856338",
+    "Tec · Aula 33 - C29. CTBGA (Questões) — CPC 12 · Meta 34 do Guruja"
+   ],
+   "revision": 2,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-meta34-20261209-017",
+   "conceptId": "ctbga-tec-856339-17",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 12: compra a prazo",
+   "front": "Imobilizado comprado por 80.000, em 10 parcelas de 8.000, com valor presente de 75.500. Como registrar a compra e apropriar os juros?",
+   "back": "Na compra:\nD Imobilizado 75.500\nD Encargos financeiros a transcorrer (redutora do passivo) 4.500\nC Financiamentos 80.000\nA cada mês, pelos juros:\nD Despesa financeira\nC Encargos financeiros a transcorrer\nValor mensal: não é 4.500 ÷ 10. Os juros seguem a taxa efetiva sobre o saldo devedor, então diminuem conforme as parcelas são pagas.\nPor que creditar: a redutora do passivo nasce com saldo devedor e precisa ser zerada.\nVocê marcou 450 por mês, a débito.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/856339",
+    "Tec · Aula 33 - C29. CTBGA (Questões) — CPC 12 · Meta 34 do Guruja"
+   ],
+   "revision": 2,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "changeType": "wording"
+  },
+  {
+   "id": "tec-meta34-20261209-018",
+   "conceptId": "ctbga-tec-856339-18",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 12: AVP",
+   "front": "AVP do ativo (venda a prazo) × AVP do passivo (compra a prazo)",
+   "back": "A regra é a mesma nos dois casos: apropriar os juros vai zerando a conta redutora.\nNo ativo: ela tem saldo credor, então é debitada.\nNo passivo: ela tem saldo devedor, então é creditada.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/856339",
+    "Tec · Aula 33 - C29. CTBGA (Questões) — CPC 12 · Meta 34 do Guruja"
+   ],
+   "revision": 2,
+   "priority": 70,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Ativo: venda a prazo",
+    "b": "Passivo: compra a prazo",
+    "rows": [
+     [
+      "Retificadora",
+      "Juros a apropriar (saldo credor)",
+      "Encargos a transcorrer (saldo devedor)"
+     ],
+     [
+      "Ao apropriar",
+      "DEBITA a retificadora",
+      "CREDITA a retificadora"
+     ],
+     [
+      "Contrapartida",
+      "C Receita financeira",
+      "D Despesa financeira"
+     ],
+     [
+      "Cálculo",
+      "Taxa efetiva (não linear)",
+      "Taxa efetiva (não linear)"
+     ]
+    ]
+   },
+   "changeType": "wording"
+  }
+ ]
+}

@@ -237,3 +237,6 @@ table.pair{table-layout:fixed}table.pair th,table.pair td{overflow-wrap:anywhere
 .tt small{font-family:inherit;letter-spacing:0;display:block;line-height:1.35}
 /* Revisão de aula no celular: a lista de assuntos não pode alargar a tela */
 .pt-pick>*,.pt-pick label{min-width:0}.pt-pick select{width:100%;min-width:0;text-overflow:ellipsis}.setup{min-width:0;overflow-wrap:anywhere}
+
+/* Verso organizado: tópicos, lançamentos D/C e fecho */
+.back-list li b{color:#fff;font-weight:700}.back-entry{margin:4px 0 12px;padding:10px 14px;border:1px solid var(--line2);border-left:3px solid var(--cyan);border-radius:4px;background:rgba(10,26,56,.45);font-size:18px;font-weight:500;line-height:1.45}.back-entry div{display:flex;gap:10px;margin:3px 0}.back-entry .c{padding-left:22px}.back-entry b{color:var(--cyan)}.wrong-list .wl-a{white-space:pre-line}

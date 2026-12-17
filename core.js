@@ -138,6 +138,39 @@ function cleanBack(c){
  b=b.trim();return b?b.charAt(0).toUpperCase()+b.slice(1):String(c.back);
 }
 
+// Frases de um texto corrido, sem quebrar em abreviações ("art. 5º", "p. ex.") nem dentro de parênteses
+const ABREV=/(?:^|[\s(])(?:arts?|ex|p|ú|n|nº|inc|al|min|rel|dr|sr|sra|obs|cf|séc|vs|[A-Z])\.$/i;
+function sentences(t){
+ const out=[];let depth=0,cur='';
+ for(let i=0;i<t.length;i++){
+  const ch=t[i];cur+=ch;if(ch==='(')depth++;else if(ch===')')depth=Math.max(0,depth-1);
+  if(depth===0&&/[.!?]/.test(ch)&&/^\s+["“]?[A-ZÁÉÍÓÚÂÊÔÃÕÀÇ0-9]/.test(t.slice(i+1))&&!ABREV.test(cur)){out.push(cur.trim());cur='';}
+ }
+ if(cur.trim())out.push(cur.trim());return out;
+}
+// Verso organizado em blocos: p (parágrafo), head (subtítulo), ul/ol (tópicos), entry (lançamento D/C), outro (fecho)
+function backBlocks(text){
+ const t=String(text).trim(),out=[];
+ const item=x=>{const last=out[out.length-1];if(last&&last.t==='ul')last.items.push(x);else out.push({t:'ul',items:[x]});};
+ const line=x=>{
+  const m=x.match(/^([DC])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕ])(.+)$/);
+  if(m){const last=out[out.length-1];if(last&&last.t==='entry')last.rows.push([m[1],m[2]]);else out.push({t:'entry',rows:[[m[1],m[2]]]});}
+  else if(/^Você marcou/.test(x))out.push({t:'outro',text:x});
+  else if(/:$/.test(x))out.push({t:'head',text:x});
+  else item(x);
+ };
+ const lines=t.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+ if(lines.length>1)lines.forEach(line);
+ else{
+  const p=backParts(t);
+  if(p){if(p.intro)out.push({t:'head',text:p.intro});out.push({t:p.ordered?'ol':'ul',items:p.items});if(p.outro)out.push({t:'outro',text:p.outro});return out;}
+  const f=sentences(t);if(f.length<2||t.length<110)return [{t:'p',text:t}];
+  if(f[0].length<=24&&!/:/.test(f[0]))out.push({t:'head',text:f.shift()}); // resposta direta ("Não.") no topo
+  f.forEach(line);
+ }
+ // tópico sozinho não precisa de marcador
+ return out.map(b=>b.t==='ul'&&b.items.length===1?{t:'p',text:b.items[0]}:b);
+}
 // ---------- validação ----------
 function validateCard(c,ids){
  if(!c||typeof c!=='object')throw Error('Cartão inválido.');
@@ -256,6 +289,6 @@ function stats(s,now=new Date()){
 const retrievability=(p,now=new Date())=>Number.isFinite(p?.s)?retr(Math.max(0,(+new Date(now)-Date.parse(p.lastReview||now))/DAY),p.s):0;
 
 const api={empty,validateBatch,importBatch,queue,review,undo,validateBackup,migrate,preview,intervalLabel,day,dueLimit,streak,stats,live,
- guessPattern,patternOf,cleanBack,backParts,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
+ guessPattern,patternOf,cleanBack,backParts,backBlocks,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
 if(typeof module!=='undefined')module.exports=api;else root.Revisao=api;
 })(globalThis);

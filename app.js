@@ -16,11 +16,19 @@ function correctionNode(text){
  while((m=re.exec(rest))){if(m.index>last)p.append(rest.slice(last,m.index));p.append(m[1]!==undefined?el('del',{text:m[1]}):el('ins',{text:m[2]}));last=re.lastIndex;}
  if(last<rest.length)p.append(rest.slice(last));return p;
 }
+// rótulo curto antes dos dois-pontos em destaque ("Ano 1: …")
+function labeled(tag,attrs,x){
+ const m=String(x).match(/^([^:()]{2,48}):\s+(.+)$/s);
+ return m?el(tag,attrs,el('b',{text:m[1]+': '}),el('span',{text:m[2]})):el(tag,{...attrs,text:x});
+}
 function backNodes(text){
- const p=R.backParts(text);if(!p)return [el('p',{text})];
- const out=[];if(p.intro)out.push(el('p',{class:'back-intro',text:p.intro}));
- out.push(el(p.ordered?'ol':'ul',{class:'back-list'},...p.items.map(x=>el('li',{text:x}))));
- if(p.outro)out.push(el('p',{class:'back-outro',text:p.outro}));return out;
+ return R.backBlocks(text).map(b=>{
+  if(b.t==='ul'||b.t==='ol')return el(b.t,{class:'back-list'},...b.items.map(x=>labeled('li',{},x)));
+  if(b.t==='entry')return el('div',{class:'back-entry'},...b.rows.map(([k,x])=>el('div',{class:k==='C'?'c':'d'},el('b',{text:k}),el('span',{text:x}))));
+  if(b.t==='head')return el('p',{class:'back-intro',text:b.text});
+  if(b.t==='outro')return el('p',{class:'back-outro',text:b.text});
+  return labeled('p',{},b.text);
+ });
 }
 function tableNode(t){
  // no celular a tabela vira blocos empilhados (critério → A e B), sem estourar a margem
