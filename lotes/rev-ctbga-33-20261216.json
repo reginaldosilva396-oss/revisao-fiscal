@@ -1,0 +1,584 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-ctbga-33-20261216",
+ "source": "Revisão de CTBGA Aula 33 (CPC 12, ajuste a valor presente): itens do comando da Revisão Aula 33, meta 35",
+ "cards": [
+  {
+   "id": "rev-ctbga-33-20261216-001",
+   "conceptId": "ctbga-rev33-001",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 1 Objetivo",
+   "front": "Qual é o objetivo do ajuste a valor presente (AVP)?",
+   "back": "Mostrar hoje quanto vale um fluxo de caixa que só acontecerá no futuro, separando o preço da mercadoria ou do bem dos juros embutidos no prazo.\nSem o AVP, uma venda a prazo pareceria maior que a mesma venda à vista, só por causa dos juros.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-002",
+   "conceptId": "ctbga-rev33-002",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 1 Objetivo",
+   "front": "O AVP serve para que uma venda a prazo com juros embutidos e a mesma venda à vista gerem a mesma receita de vendas.",
+   "back": "A receita de vendas é o preço à vista nos dois casos. O que a empresa recebe a mais pelo prazo é receita financeira, reconhecida com o passar do tempo.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-003",
+   "conceptId": "ctbga-rev33-003",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 1 Objetivo",
+   "front": "O CPC 12 trata essencialmente de reconhecimento, isto é, de quando registrar ativos e passivos.",
+   "back": "O CPC 12 trata essencialmente de mensuração.\nReconhecimento: quando registrar.\nMensuração: por quanto registrar.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-004",
+   "conceptId": "ctbga-rev33-004",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 2 Quando se aplica",
+   "front": "Quais ativos e passivos devem ser ajustados a valor presente?",
+   "back": "Longo prazo: sempre.\nCurto prazo: só quando o efeito for relevante.\nA regra vale igual para ativo e passivo (Lei 6.404/76, arts. 183, VIII, e 184, III; CPC 12, item 21).",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-005",
+   "conceptId": "ctbga-rev33-005",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 2 Quando se aplica",
+   "front": "Contas a receber de longo prazo só são ajustadas a valor presente quando o efeito do ajuste é relevante.",
+   "back": "No longo prazo o ajuste é obrigatório, sem perguntar se o efeito é relevante. A condição \"efeito relevante\" vale só para o curto prazo.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-006",
+   "conceptId": "ctbga-rev33-006",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 2 Quando se aplica",
+   "front": "Quais itens ficam fora do AVP?",
+   "back": "Imposto de renda e contribuição social diferidos.\nRecebíveis e pagáveis sem prazo determinado (não há data para descontar).\nEmpréstimos e mútuos entre partes relacionadas sem juros ou com juros fora do mercado.\nFinanciamentos de longo prazo do tipo BNDES, que seguem a taxa do próprio contrato.\nAdiantamento em dinheiro para receber ou entregar bens e serviços.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-007",
+   "conceptId": "ctbga-rev33-007",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 2 Quando se aplica",
+   "front": "O imposto de renda diferido ativo, por ser realizado no longo prazo, deve ser ajustado a valor presente.",
+   "back": "Tributos diferidos sobre o lucro são exceção expressa: não se ajustam a valor presente, mesmo no longo prazo.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-008",
+   "conceptId": "ctbga-rev33-008",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 2 Quando se aplica",
+   "front": "O desconto a valor presente alcança tanto os passivos contratuais quanto os não contratuais, como as provisões.",
+   "back": "Os dois são descontados, e a taxa deve considerar o risco de crédito da entidade. A banca costuma dizer que os não contratuais ficam de fora.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-009",
+   "conceptId": "ctbga-rev33-009",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 2 Quando se aplica",
+   "front": "Em que momento se faz o ajuste a valor presente?",
+   "back": "No reconhecimento inicial, isto é, na data da compra ou da venda.\nExceção: nova medição em casos como a renegociação de dívida com novos termos.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-010",
+   "conceptId": "ctbga-rev33-010",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 3 Valor presente × valor justo",
+   "front": "Valor presente × valor justo",
+   "back": "Não são sinônimos. Costumam coincidir na data da operação e depois podem se afastar, porque a taxa do valor presente fica travada.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Valor presente",
+    "b": "Valor justo",
+    "rows": [
+     [
+      "O que mostra",
+      "O fluxo de caixa futuro trazido para hoje",
+      "O preço de mercado do ativo ou passivo"
+     ],
+     [
+      "Taxa usada",
+      "A da data original da operação",
+      "A de mercado na data da medição"
+     ],
+     [
+      "Se o juro de mercado muda",
+      "Não muda nada",
+      "O valor muda"
+     ],
+     [
+      "Na data da operação",
+      "Costumam ser iguais",
+      "Costumam ser iguais"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ctbga-33-20261216-011",
+   "conceptId": "ctbga-rev33-011",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 3 Valor presente × valor justo",
+   "front": "Se a taxa de mercado subir depois da venda, a empresa deve recalcular o AVP das contas a receber com a nova taxa.",
+   "back": "A taxa do AVP é a da data original e fica a mesma até o vencimento. Quem acompanha a taxa atual do mercado é o valor justo.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-012",
+   "conceptId": "ctbga-rev33-012",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 3 Valor presente × valor justo",
+   "front": "Venda de 10.000 para receber em 3 anos, taxa de 10% ao ano. Um ano depois, o mercado cobra 12%. Qual é o valor presente contábil e qual é o valor justo nessa data?",
+   "back": "Faltam 2 anos para receber.\nValor presente (taxa original): 10.000 ÷ 1,10² = 8.264.\nValor justo (taxa atual): 10.000 ÷ 1,12² = 7.972.\nOlhe qual dos dois o enunciado pede: isso decide a taxa.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-013",
+   "conceptId": "ctbga-rev33-013",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 4 Cálculo",
+   "front": "Quais são os três dados necessários para calcular o valor presente, e qual é a fórmula?",
+   "back": "Valor futuro: o valor a prazo.\nPrazo: quando o dinheiro entra ou sai.\nTaxa de desconto.\nValor presente = valor futuro ÷ (1 + taxa)^prazo.\nAVP = valor futuro − valor presente.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-014",
+   "conceptId": "ctbga-rev33-014",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 4 Cálculo",
+   "front": "Venda de 12.100 para receber em 2 anos, taxa de 10% ao ano. Qual é o valor presente e qual é o AVP?",
+   "back": "Valor presente: 12.100 ÷ 1,10² = 12.100 ÷ 1,21 = 10.000.\nAVP: 12.100 − 10.000 = 2.100 (juros que serão reconhecidos ao longo dos 2 anos).",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-015",
+   "conceptId": "ctbga-rev33-015",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 4 Cálculo",
+   "front": "Na venda de 400.000 para receber em 1 ano, com taxa de 6,5% ao ano, o AVP é 400.000 × 6,5% = 26.000.",
+   "back": "A taxa incide sobre o valor presente, não sobre o valor futuro.\nValor presente: 400.000 ÷ 1,065 = 375.586,85.\nAVP: 400.000 − 375.586,85 = 24.413,15.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-016",
+   "conceptId": "ctbga-rev33-016",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 4 Cálculo",
+   "front": "O AVP é calculado em base linear, dividindo o total de juros igualmente pelos meses.",
+   "back": "A base é exponencial (juros compostos), pro rata die. Por isso os juros crescem a cada período: incidem sobre um saldo que já inclui os juros anteriores.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-017",
+   "conceptId": "ctbga-rev33-017",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 4 Cálculo",
+   "front": "A taxa de desconto usada no AVP deve ser líquida de efeitos fiscais.",
+   "back": "A taxa é antes dos impostos (CPC 12, item 29).",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-018",
+   "conceptId": "ctbga-rev33-018",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 5 Venda a prazo",
+   "front": "Venda a prazo de 12.100 com valor presente de 10.000. Quais são os lançamentos na data da venda?",
+   "back": "D Clientes 12.100\nC Receita de vendas 10.000\nC AVP (receita financeira a apropriar) 2.100\nO AVP é conta redutora do ativo: Clientes aparece no balanço por 10.000 líquidos.\nSe a questão separar em dois passos, a receita entra por 12.100 e depois é debitada em 2.100 contra o AVP. O resultado é o mesmo.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-019",
+   "conceptId": "ctbga-rev33-019",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 5 Venda a prazo",
+   "front": "Clientes 12.100, AVP 2.100, taxa de 10% ao ano, prazo de 2 anos. Como se apropriam os juros em cada ano?",
+   "back": "Ano 1: 10% × 10.000 = 1.000. Clientes líquido passa a 11.000.\nAno 2: 10% × 11.000 = 1.100. Clientes líquido chega a 12.100.\nLançamento de cada ano:\nD AVP (receita financeira a apropriar)\nC Receita financeira",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-020",
+   "conceptId": "ctbga-rev33-020",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 5 Venda a prazo",
+   "front": "Ao apropriar os juros de uma venda a prazo, a conta redutora de Clientes é creditada.",
+   "back": "Ela nasce com saldo credor e precisa ser zerada até o vencimento, então é debitada. O crédito vai para receita financeira.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-021",
+   "conceptId": "ctbga-rev33-021",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 6 Compra a prazo",
+   "front": "Compra de máquina por 24.200, a pagar em parcela única daqui a 2 anos, taxa de 10% ao ano. Qual é o lançamento na compra?",
+   "back": "Valor presente: 24.200 ÷ 1,21 = 20.000.\nD Máquinas 20.000\nD AVP (despesa financeira a transcorrer) 4.200\nC Financiamentos 24.200\nO AVP é conta redutora do passivo: a dívida aparece por 20.000 líquidos.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-022",
+   "conceptId": "ctbga-rev33-022",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 6 Compra a prazo",
+   "front": "Dívida de 24.200 com AVP de 4.200, taxa de 10% ao ano e pagamento único em 2 anos. Quais são os juros de cada ano e o lançamento?",
+   "back": "Ano 1: 10% × 20.000 = 2.000.\nAno 2: 10% × 22.000 = 2.200.\nTotal: 4.200.\nLançamento de cada ano:\nD Despesa financeira\nC AVP (despesa financeira a transcorrer)",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-023",
+   "conceptId": "ctbga-rev33-023",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 6 Compra a prazo",
+   "front": "Os juros embutidos na compra a prazo de uma máquina fazem parte do custo dela e são depreciados.",
+   "back": "A máquina entra pelo valor presente (preço à vista), e a depreciação parte desse valor. Os juros viram despesa financeira durante o prazo de pagamento.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-024",
+   "conceptId": "ctbga-rev33-024",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 6 Compra a prazo",
+   "front": "Ao final do primeiro ano, o reconhecimento dos juros de uma compra a prazo aumenta o valor contábil do estoque ou da máquina comprada.",
+   "back": "Depois do registro inicial, os juros só mexem no passivo líquido e na despesa financeira. O item não monetário não volta a ser ajustado pelos juros embutidos.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-33-20261216-025",
+   "conceptId": "ctbga-rev33-025",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 7 Juros e resultado",
+   "front": "Em 01/12, uma empresa vende 1.000.000 à vista e 1.210.000 a prazo, para receber em 2 anos. Taxa: 0,797% ao mês, igual a 21% em 2 anos. O que vai para a DRE de dezembro e quanto fica em Clientes líquido?",
+   "back": "Valor presente da parte a prazo: 1.210.000 ÷ 1,21 = 1.000.000.\nReceita de vendas: 1.000.000 + 1.000.000 = 2.000.000.\nReceita financeira de 1 mês: 0,797% × 1.000.000 = 7.970.\nClientes líquido em 31/12: 1.007.970.\nUse a taxa do prazo todo para achar o valor presente e a taxa mensal para os juros do mês.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-026",
+   "conceptId": "ctbga-rev33-026",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 7 Juros e resultado",
+   "front": "Mercadoria comprada a prazo por 50.000 (40.000 à vista). 70% dela foi vendida a prazo por 60.000 (40.000 à vista). Qual é o lucro bruto?",
+   "back": "Use só os valores à vista.\nReceita de vendas: 40.000.\nCusto: 70% × 40.000 = 28.000.\nLucro bruto: 12.000.\nOs juros da compra (10.000) e da venda (20.000) ficam fora do lucro bruto e entram aos poucos no resultado financeiro.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-027",
+   "conceptId": "ctbga-rev33-027",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 7 Juros e resultado",
+   "front": "Uma dívida com fornecedor valia 40.000 líquidos na compra e, em 31/12, seria quitada por 41.500. Quanto se reconhece de despesa financeira?",
+   "back": "A diferença entre os dois valores líquidos: 41.500 − 40.000 = 1.500.\nD Despesa financeira 1.500\nC AVP (redutora do passivo) 1.500\nO mesmo atalho serve para clientes: o aumento do valor líquido é a receita financeira.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ]
+  },
+  {
+   "id": "rev-ctbga-33-20261216-028",
+   "conceptId": "ctbga-rev33-028",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "AVP · 7 Juros e resultado",
+   "front": "Reversão do AVP de clientes: receita financeira × receita operacional",
+   "back": "A regra é receita financeira. Vira operacional só quando a entidade demonstra que financiar clientes faz parte da sua atividade.",
+   "sources": [
+    "CTBGA Aula 33 (CPC 12) · Revisão Aula 33 do Guruja, meta 35"
+   ],
+   "revision": 1,
+   "priority": 65,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "CTBGA-AULA-33"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Receita financeira",
+    "b": "Receita operacional",
+    "rows": [
+     [
+      "Quando",
+      "Regra geral",
+      "Financiar clientes é atividade da empresa"
+     ],
+     [
+      "Pista no enunciado",
+      "Prazo dado \"em caráter especial\"",
+      "Vendas a prazo \"dentro da estratégia operacional\""
+     ],
+     [
+      "Já cobrado pela FGV",
+      "Paulínia 2016",
+      "MPE-AL 2018"
+     ]
+    ]
+   }
+  }
+ ]
+}
