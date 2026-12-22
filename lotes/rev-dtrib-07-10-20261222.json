@@ -1,0 +1,1522 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dtrib-07-10-20261222",
+ "source": "Revisão de DTRIB aulas 07 a 10 (crédito tributário) antes do Teste Aulas 07-10 da meta 35; CTN atualizado até a LC 236/2026",
+ "cards": [
+  {
+   "id": "rev-dtrib-07-10-20261222-001",
+   "conceptId": "dtrib-rev0710-001",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "O que a autoridade faz no lançamento (art. 142)? São 5 passos.",
+   "back": "Verifica a ocorrência do fato gerador\nDetermina a matéria tributável\nCalcula o montante do tributo\nIdentifica o sujeito passivo\nPropõe a penalidade, se for o caso\nMacete: VDCIP.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 142"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-002",
+   "conceptId": "dtrib-rev0710-002",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "O lançamento constitui a obrigação tributária e declara o crédito.",
+   "back": "É o inverso. A obrigação nasce com o fato gerador, e o lançamento só a declara. O que ele constitui é o crédito tributário. Por isso se diz que tem natureza mista.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 142",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-003",
+   "conceptId": "dtrib-rev0710-003",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "Que lei se aplica ao lançamento? Aspectos materiais × formais",
+   "back": "O tributo segue a lei do fato gerador; o modo de fiscalizar segue a lei do dia do lançamento.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 144",
+   "type": "par",
+   "table": {
+    "a": "Materiais",
+    "b": "Formais",
+    "rows": [
+     [
+      "Lei aplicável",
+      "A vigente na data do fato gerador, mesmo se já revogada",
+      "A vigente na data do lançamento"
+     ],
+     [
+      "Exemplos",
+      "Alíquota, base de cálculo, contribuinte",
+      "Poderes de investigação, critérios de apuração, garantias do crédito"
+     ],
+     [
+      "Cuidado",
+      "Multa: retroage a lei mais branda, se o ato não estiver definitivamente julgado (art. 106)",
+      "Lei nova não pode atribuir responsabilidade tributária a terceiro"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-004",
+   "conceptId": "dtrib-rev0710-004",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "Lei posterior ao fato gerador que amplia os poderes de investigação do fisco pode ser aplicada ao lançamento.",
+   "back": "É regra de procedimento, e vale a lei em vigor na data do lançamento (art. 144, §1º). A exceção é a lei que cria garantia ou privilégio atribuindo responsabilidade a terceiro: essa não alcança fato gerador anterior.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 144, §1º",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-005",
+   "conceptId": "dtrib-rev0710-005",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "Se o valor tributário estiver em moeda estrangeira, a conversão usa o câmbio do dia do lançamento, salvo disposição de lei em contrário.",
+   "back": "Usa o câmbio do dia do FATO GERADOR, salvo disposição de lei em contrário. O câmbio mexe no valor do tributo, então segue a mesma lógica dos aspectos materiais.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 143",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-006",
+   "conceptId": "dtrib-rev0710-006",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "As circunstâncias que modificam o crédito tributário, sua extensão ou seus efeitos não afetam a obrigação que lhe deu origem.",
+   "back": "É o texto do art. 140. Exemplo: se o lançamento é anulado, cai o crédito, mas a obrigação continua existindo, e o fisco pode lançar de novo dentro do prazo de decadência.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 140",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-007",
+   "conceptId": "dtrib-rev0710-007",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "O juiz que reconhece a existência do fato gerador pode efetuar o lançamento, substituindo a autoridade administrativa.",
+   "back": "Lançar é competência privativa da autoridade administrativa, e a atividade é vinculada e obrigatória. O juiz pode anular o lançamento, mas não fazê-lo.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 142",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-008",
+   "conceptId": "dtrib-rev0710-008",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 1 Lançamento",
+   "front": "Lançamento feito com base em lei depois declarada inconstitucional pelo STF é nulo, mas o fisco pode lançar de novo com base em norma válida, se não houver decadência.",
+   "back": "A invalidade atinge o lançamento, e não a obrigação que exista com base em norma válida. O novo lançamento só cabe se houver lei válida que sustente a cobrança e se o prazo de decadência ainda não tiver acabado.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 89,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, arts. 140, 142 e 173",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-009",
+   "conceptId": "dtrib-rev0710-009",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "Quais são as 3 modalidades de lançamento e quem faz o quê?",
+   "back": "Ofício: o fisco faz tudo. Ex.: IPTU, IPVA\nDeclaração: o contribuinte informa os fatos, espera o fisco calcular e só então paga. Ex.: ITBI, em regra\nHomologação: o contribuinte calcula e paga antes; o fisco confere depois. Ex.: ICMS, IPI, IR",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, arts. 147, 149 e 150"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-010",
+   "conceptId": "dtrib-rev0710-010",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "O arbitramento é a quarta modalidade de lançamento prevista no CTN.",
+   "back": "É só uma técnica para achar a base de cálculo quando as declarações ou os documentos são omissos ou não merecem fé. Exige processo regular e admite avaliação contraditória. As modalidades são três.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 148",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-011",
+   "conceptId": "dtrib-rev0710-011",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "O imposto de renda da pessoa física é lançado por declaração, porque o contribuinte entrega declaração anual.",
+   "back": "É lançamento por homologação: o contribuinte apura e paga antes de qualquer exame do fisco. No lançamento por declaração, ele só informa e espera a notificação para pagar.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, arts. 147 e 150",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-012",
+   "conceptId": "dtrib-rev0710-012",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "Notificado o lançamento, o declarante ainda pode retificar a declaração para reduzir o tributo, desde que comprove o erro.",
+   "back": "Para reduzir ou excluir tributo, a retificação pelo declarante exige DUAS coisas: prova do erro e pedido ANTES da notificação. Depois disso, o caminho é impugnar o lançamento.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 147, §1º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-013",
+   "conceptId": "dtrib-rev0710-013",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "Depois de notificado, em que 3 casos o lançamento pode ser alterado (art. 145)?",
+   "back": "Impugnação do sujeito passivo\nRecurso de ofício\nIniciativa de ofício da autoridade, nos casos do art. 149\nA revisão de ofício só pode começar enquanto não houver decadência.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, arts. 145 e 149"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-014",
+   "conceptId": "dtrib-rev0710-014",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "Revisão do lançamento: erro de fato × erro de direito",
+   "back": "O fisco pode corrigir o fato que desconhecia, mas não pode mudar de interpretação para trás.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, arts. 146 e 149",
+   "type": "par",
+   "table": {
+    "a": "Erro de fato",
+    "b": "Erro de direito",
+    "rows": [
+     [
+      "O que é",
+      "O dado estava errado ou era desconhecido",
+      "O fisco mudou a interpretação ou aplicou mal a norma"
+     ],
+     [
+      "Pode rever o lançamento já feito?",
+      "Sim, dentro da decadência",
+      "Não"
+     ],
+     [
+      "Critério novo vale para",
+      "Não se aplica",
+      "Só fatos geradores posteriores à mudança, para o mesmo sujeito passivo"
+     ],
+     [
+      "Exemplo",
+      "IPVA calculado com o valor de outro carro",
+      "Reclassificar mercadoria já desembaraçada"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-015",
+   "conceptId": "dtrib-rev0710-015",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "A entrega de declaração pelo contribuinte, reconhecendo o débito, constitui o crédito tributário e dispensa outra providência do fisco.",
+   "back": "Súmula 436 do STJ. Declarou e não pagou: o crédito já está constituído, pode ir para a dívida ativa sem lançamento, e o prazo que passa a importar é o da prescrição.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "Súmula 436 do STJ",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-016",
+   "conceptId": "dtrib-rev0710-016",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "O envio do carnê de IPTU ao endereço do contribuinte não basta como notificação do lançamento.",
+   "back": "Basta. Pela Súmula 397 do STJ, o contribuinte do IPTU é notificado do lançamento pelo envio do carnê ao seu endereço.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 88,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "Súmula 397 do STJ",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-017",
+   "conceptId": "dtrib-rev0710-017",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Quais são as 6 hipóteses clássicas de suspensão da exigibilidade (art. 151, I a VI)?",
+   "back": "Moratória\nDepósito do montante integral\nReclamações (impugnações) e recursos administrativos\nLiminar em mandado de segurança\nLiminar ou tutela em outras ações\nParcelamento\nMacete: MORDER e LIMPAR. A LC 236/2026 acrescentou outras quatro (ver o assunto 9).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-018",
+   "conceptId": "dtrib-rev0710-018",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "A suspensão da exigibilidade do crédito dispensa o cumprimento das obrigações acessórias dele dependentes.",
+   "back": "Não dispensa. O contribuinte para de ser cobrado, mas segue emitindo nota, escriturando e declarando. O mesmo vale para a exclusão do crédito (art. 175, parágrafo único).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, §1º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-019",
+   "conceptId": "dtrib-rev0710-019",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Concedida liminar antes do lançamento, o fisco fica impedido de lançar enquanto ela durar.",
+   "back": "A liminar suspende a cobrança, e não o dever de lançar. O fisco lança para prevenir a decadência, que continua correndo, e só não pode cobrar.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, arts. 142 e 151",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-020",
+   "conceptId": "dtrib-rev0710-020",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "A impugnação tempestiva do lançamento suspende a exigibilidade do crédito e impede o curso da prescrição enquanto durar o processo administrativo.",
+   "back": "Enquanto se discute o lançamento, não há constituição definitiva nem cobrança possível, e por isso a prescrição não corre. Ela começa depois da decisão final e do prazo dado para pagar (Súmula 622 do STJ).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, III; Súmula 622 do STJ",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-021",
+   "conceptId": "dtrib-rev0710-021",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "O simples ajuizamento de ação anulatória suspende a exigibilidade do crédito tributário.",
+   "back": "Ação sozinha não suspende. É preciso também liminar, tutela ou depósito integral. Na via administrativa é diferente: a própria impugnação já suspende.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, II a V",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-022",
+   "conceptId": "dtrib-rev0710-022",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "O depósito só suspende a exigibilidade do crédito tributário se for integral e em dinheiro.",
+   "back": "Súmula 112 do STJ. \"Integral\" é o valor exigido pelo fisco, e não o que o contribuinte acha devido.\nFiança bancária não equivale a esse depósito. Desde a LC 236/2026, porém, ela é hipótese própria de suspensão quando aceita pelo credor em execução fiscal (art. 151, X).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, II; Súmula 112 do STJ",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-023",
+   "conceptId": "dtrib-rev0710-023",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "É constitucional exigir depósito prévio para admitir ação judicial que discuta o crédito tributário; a vedação só alcança o recurso administrativo.",
+   "back": "A exigência é inconstitucional nos dois casos:\nRecurso administrativo: Súmula Vinculante 21\nAção judicial: Súmula Vinculante 28",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "Súmulas Vinculantes 21 e 28",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-024",
+   "conceptId": "dtrib-rev0710-024",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Terminada a ação, o que acontece com o depósito do montante integral?",
+   "back": "Fisco vence: é convertido em renda e extingue o crédito\nContribuinte vence: ele levanta (saca) o valor\nExtinção sem julgamento do mérito: em regra, conversão em renda. O STJ ressalva o tributo claramente indevido e o caso em que o ente do processo não é o titular do crédito",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 156, VI; REsp 901.052"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-025",
+   "conceptId": "dtrib-rev0710-025",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Moratória × parcelamento",
+   "back": "A moratória adia o prazo por motivo excepcional; o parcelamento divide dívida de quem está em atraso.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, arts. 152 a 155-A",
+   "type": "par",
+   "table": {
+    "a": "Moratória",
+    "b": "Parcelamento",
+    "rows": [
+     [
+      "Situação típica",
+      "Excepcional (ex.: calamidade)",
+      "Comum, para o inadimplente"
+     ],
+     [
+      "Lei",
+      "Geral ou individual, sempre com base em lei",
+      "Lei específica"
+     ],
+     [
+      "Juros e multas",
+      "O CTN não prevê a cobrança",
+      "Incidem, salvo disposição de lei em contrário"
+     ],
+     [
+      "Regras aplicáveis",
+      "Arts. 152 a 155",
+      "As próprias e, no que faltar, as da moratória"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-026",
+   "conceptId": "dtrib-rev0710-026",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Em que condição a União pode conceder moratória geral de tributos dos Estados e Municípios?",
+   "back": "Só se conceder, ao mesmo tempo, moratória:\ndos tributos federais\ndas obrigações de direito privado\nEssa é a moratória heterônoma. Não confundir com a isenção heterônoma, que a CF proíbe (art. 151, III).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 152, I, b"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-027",
+   "conceptId": "dtrib-rev0710-027",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Salvo disposição de lei em contrário, a moratória abrange só os créditos já constituídos ou cujo lançamento já tenha sido iniciado por ato regularmente notificado.",
+   "back": "É o texto do art. 154. A moratória também não aproveita a quem agiu com dolo, fraude ou simulação, nem ao terceiro que agiu em benefício dele.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 154",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-028",
+   "conceptId": "dtrib-rev0710-028",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Moratória individual revogada: com dolo × sem dolo",
+   "back": "Nos dois casos cobra-se o tributo com juros. A mesma regra do art. 155 vale para parcelamento, remissão, isenção e anistia individuais.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 155",
+   "type": "par",
+   "table": {
+    "a": "Com dolo ou simulação",
+    "b": "Sem dolo",
+    "rows": [
+     [
+      "Tributo e juros de mora",
+      "Sim",
+      "Sim"
+     ],
+     [
+      "Penalidade",
+      "Sim",
+      "Não"
+     ],
+     [
+      "Tempo do benefício conta para a prescrição?",
+      "Não conta",
+      "Conta: só se pode revogar antes de prescrito o direito"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-029",
+   "conceptId": "dtrib-rev0710-029",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "A moratória individual, uma vez concedida por despacho, gera direito adquirido.",
+   "back": "Não gera. Se o beneficiário não cumpria ou deixou de cumprir os requisitos, ela é revogada de ofício.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 155",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-030",
+   "conceptId": "dtrib-rev0710-030",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "A confissão de dívida feita para parcelar impede o contribuinte de discutir em juízo a constitucionalidade do tributo.",
+   "back": "A confissão não fecha a discussão jurídica. Já os fatos confessados, em regra, não se rediscutem, salvo defeito que anule o ato, como erro, dolo, simulação ou fraude (STJ, Tema 375).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 87,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "STJ, Tema 375",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-031",
+   "conceptId": "dtrib-rev0710-031",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 4 Extinção: pagamento e restituição",
+   "front": "Imputação do pagamento: em que ordem o valor é usado para quitar vários débitos com o mesmo ente?",
+   "back": "1º: débitos por obrigação própria, depois os de responsabilidade\n2º: contribuição de melhoria, depois taxa, depois imposto\n3º: ordem crescente dos prazos de prescrição (o que prescreve antes)\n4º: ordem decrescente dos valores (o maior primeiro)",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 86,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 163",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-032",
+   "conceptId": "dtrib-rev0710-032",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 4 Extinção: pagamento e restituição",
+   "front": "Se a legislação não fixar o tempo do pagamento, o vencimento ocorre 30 dias depois da notificação do lançamento.",
+   "back": "É o art. 160. Outras regras que valem quando a lei não dispõe de outro modo:\nLocal: repartição do domicílio do sujeito passivo (art. 159)\nJuros de mora: 1% ao mês (art. 161, §1º)",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 86,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, arts. 159 a 161",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-033",
+   "conceptId": "dtrib-rev0710-033",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 4 Extinção: pagamento e restituição",
+   "front": "O pagamento da última parcela faz presumir o pagamento das anteriores.",
+   "back": "No Direito Tributário não há essa presunção. Pagar uma parcela não prova o pagamento das outras, nem pagar um crédito prova o pagamento de outros do mesmo tributo.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 86,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 158",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-034",
+   "conceptId": "dtrib-rev0710-034",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 4 Extinção: pagamento e restituição",
+   "front": "Quem pode pedir a restituição de tributo indireto, como o ICMS (art. 166)?",
+   "back": "Só quem:\nprovar que assumiu o encargo, sem repassar no preço; ou\nestiver expressamente autorizado por quem suportou o encargo\nPara o STJ, o consumidor final (contribuinte de fato), em regra, não pode pedir. A exceção mais cobrada é a do consumidor de energia elétrica, quanto ao ICMS sobre demanda contratada e não utilizada.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 86,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 166",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-035",
+   "conceptId": "dtrib-rev0710-035",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 4 Extinção: pagamento e restituição",
+   "front": "Prazos do contribuinte: pedir a restituição × anular a negativa",
+   "back": "O prazo curto (2 anos) só aparece quando o fisco já negou o pedido.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 86,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, arts. 168 e 169",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "par",
+   "table": {
+    "a": "Pedir a restituição",
+    "b": "Anular a decisão que negou",
+    "rows": [
+     [
+      "Prazo",
+      "5 anos",
+      "2 anos"
+     ],
+     [
+      "Conta de",
+      "Pagamento indevido (na homologação, o pagamento antecipado)",
+      "Decisão administrativa que negou"
+     ],
+     [
+      "Interrupção",
+      "O pedido administrativo não interrompe o prazo da ação (Súmula 625 do STJ)",
+      "Pelo início da ação; volta a correr por metade"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-036",
+   "conceptId": "dtrib-rev0710-036",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 4 Extinção: pagamento e restituição",
+   "front": "Na repetição de indébito, a correção monetária conta do pagamento indevido e os juros de mora, pelo CTN, do trânsito em julgado.",
+   "back": "Correção: desde o pagamento indevido (Súmula 162 do STJ)\nJuros: desde o trânsito em julgado (art. 167, parágrafo único, e Súmula 188 do STJ)\nQuando se aplica a Selic, ela incide sozinha desde o pagamento, porque já reúne juros e correção.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 86,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 167; Súmulas 162 e 188 do STJ",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-037",
+   "conceptId": "dtrib-rev0710-037",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 5 Extinção: compensação, transação e remissão",
+   "front": "A compensação tributária independe de lei do ente, pois o art. 170 do CTN já a autoriza.",
+   "back": "O CTN só dá a regra geral. Cada ente precisa de lei própria que autorize. O crédito do contribuinte tem de ser líquido e certo, e pode ser vencido ou vincendo.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 85,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 170",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-038",
+   "conceptId": "dtrib-rev0710-038",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 5 Extinção: compensação, transação e remissão",
+   "front": "É vedado compensar tributo contestado judicialmente pelo sujeito passivo antes do trânsito em julgado da decisão.",
+   "back": "É o art. 170-A: antes do trânsito em julgado, o crédito do contribuinte ainda não é certo.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 85,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 170-A",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-039",
+   "conceptId": "dtrib-rev0710-039",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 5 Extinção: compensação, transação e remissão",
+   "front": "Mandado de segurança e compensação: o que cabe e o que não cabe?",
+   "back": "Cabe para declarar o direito à compensação (Súmula 213 do STJ)\nNão cabe para convalidar a compensação que o contribuinte já fez por conta própria (Súmula 460 do STJ)\nA Súmula 212, que proibia liminar para compensar, foi cancelada depois da ADI 4.296 do STF",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 85,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "Súmulas 213 e 460 do STJ",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-040",
+   "conceptId": "dtrib-rev0710-040",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 5 Extinção: compensação, transação e remissão",
+   "front": "A transação tributária pode ser usada para prevenir litígio, antes que ele exista.",
+   "back": "Pelo art. 171, a transação serve para TERMINAR litígio, por concessões mútuas e nas condições da lei. A transação preventiva é do Direito Civil.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 85,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 171",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-041",
+   "conceptId": "dtrib-rev0710-041",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 5 Extinção: compensação, transação e remissão",
+   "front": "Remissão × anistia × isenção",
+   "back": "A remissão perdoa crédito já constituído. Isenção e anistia impedem que ele seja constituído.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 85,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-07",
+    "DTRIB-AULA-08",
+    "DTRIB-AULA-09",
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, arts. 172 e 175 a 182",
+   "type": "par",
+   "table": {
+    "a": "Remissão (extinção)",
+    "b": "Isenção e anistia (exclusão)",
+    "rows": [
+     [
+      "Momento",
+      "Depois do lançamento",
+      "Antes do lançamento"
+     ],
+     [
+      "Alcança",
+      "Tributo e multa",
+      "Isenção: tributo. Anistia: multa"
+     ],
+     [
+      "Exige",
+      "Lei específica",
+      "Lei específica"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-042",
+   "conceptId": "dtrib-rev0710-042",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 5 Extinção: compensação, transação e remissão",
+   "front": "Que fundamentos a lei pode usar para autorizar a remissão (art. 172)?",
+   "back": "Situação econômica do sujeito passivo\nErro ou ignorância escusáveis, quanto a matéria de fato\nDiminuta importância do crédito\nEquidade, pelas características do caso\nCondições peculiares de uma região do ente\nO despacho não gera direito adquirido.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 85,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 172",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-043",
+   "conceptId": "dtrib-rev0710-043",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 5 Extinção: compensação, transação e remissão",
+   "front": "Classifique: suspensão × extinção",
+   "back": "Decore a suspensão e as duas de exclusão (isenção e anistia). O que sobrar é extinção.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 85,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-07",
+    "DTRIB-AULA-08",
+    "DTRIB-AULA-09",
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, arts. 151, 156 e 175",
+   "type": "par",
+   "table": {
+    "a": "Suspende",
+    "b": "Extingue",
+    "rows": [
+     [
+      "Depósito",
+      "Depósito do montante integral",
+      "Conversão do depósito em renda"
+     ],
+     [
+      "Processo administrativo",
+      "Impugnação e recurso",
+      "Decisão irreformável favorável ao contribuinte"
+     ],
+     [
+      "Processo judicial",
+      "Liminar ou tutela",
+      "Decisão transitada em julgado favorável ao contribuinte"
+     ],
+     [
+      "Prazo ou perdão",
+      "Moratória e parcelamento",
+      "Remissão, decadência e prescrição"
+     ],
+     [
+      "Outros",
+      "Nenhum dos seis clássicos",
+      "Pagamento, compensação, transação, consignação julgada procedente, dação de imóveis"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-044",
+   "conceptId": "dtrib-rev0710-044",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 6 Decadência",
+   "front": "Lançamento por homologação: de quando conta a decadência?",
+   "back": "São sempre 5 anos; muda o início.\nSe declarou e não pagou, não se fala mais em decadência: o crédito já está constituído (Súmula 436 do STJ) e conta a prescrição.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 84,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, arts. 150, §§4º a 6º, e 173, I; Súmula 555 do STJ",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "par",
+   "table": {
+    "a": "Pagou ao menos parte, sem dolo",
+    "b": "Não declarou nem pagou, ou houve dolo",
+    "rows": [
+     [
+      "Início",
+      "Fato gerador",
+      "1º dia do exercício seguinte àquele em que podia ser lançado"
+     ],
+     [
+      "Artigo",
+      "150, §4º (e §6º)",
+      "173, I (e 150, §5º)"
+     ],
+     [
+      "FG em 10/03/2020: fim do prazo",
+      "10/03/2025",
+      "31/12/2025"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-045",
+   "conceptId": "dtrib-rev0710-045",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 6 Decadência",
+   "front": "Fato gerador em maio de 2020, tributo lançado de ofício. O fisco pode lançar até 31/12/2025.",
+   "back": "Regra geral do art. 173, I:\nInício: 01/01/2021, 1º dia do exercício seguinte\nFim: 31/12/2025, cinco anos depois",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 84,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 173, I",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-046",
+   "conceptId": "dtrib-rev0710-046",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 6 Decadência",
+   "front": "Anulado o lançamento por vício material, o fisco ganha novo prazo de 5 anos contado da decisão definitiva.",
+   "back": "O prazo novo só existe para vício FORMAL (art. 173, II), como falta de competência da autoridade. No vício material, ligado à própria obrigação, segue o prazo original.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 84,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 173, II",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-047",
+   "conceptId": "dtrib-rev0710-047",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 6 Decadência",
+   "front": "Notificação de medida preparatória, feita antes do 1º dia do exercício seguinte, antecipa o início da decadência para a data da notificação.",
+   "back": "Art. 173, parágrafo único. Se a notificação vier depois que o prazo já começou, nada muda: ela não interrompe nem reinicia a contagem.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 84,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 173, parágrafo único",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-048",
+   "conceptId": "dtrib-rev0710-048",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 7 Prescrição",
+   "front": "Decadência × prescrição",
+   "back": "As duas duram 5 anos e extinguem o crédito. Por isso, quem paga crédito decaído ou prescrito tem direito à restituição.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 83,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, arts. 156, V, 173 e 174",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "par",
+   "table": {
+    "a": "Decadência",
+    "b": "Prescrição",
+    "rows": [
+     [
+      "Perde-se",
+      "O direito de lançar",
+      "O direito de cobrar em juízo"
+     ],
+     [
+      "Fase",
+      "Antes do lançamento",
+      "Depois da constituição definitiva"
+     ],
+     [
+      "Suspensão da exigibilidade",
+      "Não impede o curso",
+      "Impede o curso"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-049",
+   "conceptId": "dtrib-rev0710-049",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 7 Prescrição",
+   "front": "Quais são as 4 causas clássicas de interrupção da prescrição (art. 174)?",
+   "back": "Despacho do juiz que ordena a citação em execução fiscal\nProtesto judicial ou extrajudicial (o extrajudicial entrou em 2024)\nAto judicial que constitua o devedor em mora\nAto inequívoco do devedor que reconheça o débito, ainda que extrajudicial\nInterromper é zerar: os 5 anos recomeçam. A LC 236/2026 acrescentou outras causas (ver o assunto 9).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 83,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 174; LC 208/2024",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-050",
+   "conceptId": "dtrib-rev0710-050",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 7 Prescrição",
+   "front": "O pedido de parcelamento só interrompe a prescrição se for deferido.",
+   "back": "Interrompe mesmo se for indeferido, porque pedir já é confessar a dívida (Súmula 653 do STJ).\nParcelamento de ofício, sem anuência do contribuinte, não interrompe (STJ, Tema 980).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 83,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "Súmula 653 do STJ; Tema 980",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-051",
+   "conceptId": "dtrib-rev0710-051",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 7 Prescrição",
+   "front": "Tributo declarado e não pago: quando começa a prescrição?",
+   "back": "No vencimento ou na entrega da declaração, o que ocorrer por ÚLTIMO.\nNo IPTU e no IPVA, lançados de ofício, começa no dia seguinte ao vencimento (STJ, Temas 980 e 903).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 83,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 174; REsp 1.120.295",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-052",
+   "conceptId": "dtrib-rev0710-052",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 7 Prescrição",
+   "front": "Lei ordinária pode ampliar para 10 anos o prazo de prescrição das contribuições à seguridade social.",
+   "back": "Prescrição e decadência tributárias exigem lei complementar (CF, art. 146, III, b). Foi o que derrubou os prazos de 10 anos na Súmula Vinculante 8.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 83,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CF, art. 146, III, b; Súmula Vinculante 8",
+   "infographic": "revisao-dtrib-aula-09-extincao",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-053",
+   "conceptId": "dtrib-rev0710-053",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "A isenção, salvo disposição de lei em contrário, não alcança taxas, contribuições de melhoria nem tributos criados depois da sua concessão.",
+   "back": "É o art. 177. Atenção ao \"salvo disposição de lei em contrário\": se a questão disser que a isenção NUNCA alcança taxas ou tributos futuros, está errada.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 82,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 177",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-054",
+   "conceptId": "dtrib-rev0710-054",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "Para a isenção não poder ser livremente revogada, basta que ela tenha prazo certo.",
+   "back": "São DOIS requisitos juntos: prazo certo E condições (isenção onerosa). Só com os dois há direito adquirido até o fim do prazo (Súmula 544 do STF). As demais podem ser revogadas por lei a qualquer tempo, respeitada a anterioridade.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 82,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 178; Súmula 544 do STF",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-055",
+   "conceptId": "dtrib-rev0710-055",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "A isenção prevista em contrato entre o Estado e a empresa dispensa lei.",
+   "back": "Mesmo prevista em contrato, a isenção sempre decorre de lei, que fixa condições, requisitos, tributos e, se for o caso, prazo. A lei tem de ser específica (CF, art. 150, §6º).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 82,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 176",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-056",
+   "conceptId": "dtrib-rev0710-056",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "Isenção individual em tributo lançado por período certo: o que o beneficiário precisa fazer?",
+   "back": "Pedir a renovação do despacho ANTES de acabar cada período.\nSe não pedir, a isenção cessa a partir do 1º dia do período em que ele deixou de promover a continuidade.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 82,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 179, §1º"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-057",
+   "conceptId": "dtrib-rev0710-057",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "A anistia pode alcançar infrações cometidas depois da vigência da lei que a concede.",
+   "back": "Só alcança infrações ANTERIORES à vigência da lei. Perdoar infração futura seria autorizar o descumprimento.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 82,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 180",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-058",
+   "conceptId": "dtrib-rev0710-058",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "Que infrações a anistia não alcança (art. 180)?",
+   "back": "Atos qualificados como crime ou contravenção\nAtos com dolo, fraude ou simulação\nInfrações de conluio entre duas ou mais pessoas, SALVO disposição em contrário\nSó o conluio admite que a lei disponha de outro modo.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 82,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 180"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-059",
+   "conceptId": "dtrib-rev0710-059",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "De que formas a anistia pode ser limitada (art. 181, II)?",
+   "back": "A determinado tributo\nA penalidades até certo valor\nA determinada região do ente\nÀ condição de pagar o tributo no prazo fixado\nSe não houver limite, ela é geral (art. 181, I).",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 82,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 181"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-060",
+   "conceptId": "dtrib-rev0710-060",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 9 Novidades da LC 236/2026",
+   "front": "LC 236/2026: que 4 novas hipóteses de suspensão entraram no art. 151?",
+   "back": "VII: instituição da arbitragem especial tributária e aduaneira\nVIII: proposta de transação aceita pela administração\nIX: acordo decorrente de mediação\nX: seguro garantia ou carta de fiança aceitos pelo credor em execução fiscal\nAtenção: questão anterior a setembro de 2026 considera só as 6 hipóteses antigas.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 81,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, VII a X"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-061",
+   "conceptId": "dtrib-rev0710-061",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 9 Novidades da LC 236/2026",
+   "front": "LC 236/2026: que 2 novas formas de extinção entraram no art. 156?",
+   "back": "XII: sentença arbitral favorável ao sujeito passivo, transitada em julgado\nXIII: CUMPRIMENTO do acordo de mediação\nPegadinha: o acordo de mediação suspende; só o cumprimento dele extingue.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 81,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 156, XII e XIII",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-062",
+   "conceptId": "dtrib-rev0710-062",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 9 Novidades da LC 236/2026",
+   "front": "LC 236/2026: que causas de interrupção da prescrição foram acrescentadas ao art. 174?",
+   "back": "V: instauração da mediação\nVI: instituição da arbitragem, retroagindo ao requerimento\nVII: sentença que extingue a execução fiscal por não achar devedor ou bens, se a intercorrente ainda não começou\nVIII: informação do crédito na falência ou liquidação extrajudicial\nIX: ato inicial da execução fiscal extrajudicial",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 81,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 174, §1º, V a IX",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "rev-dtrib-07-10-20261222-063",
+   "conceptId": "dtrib-rev0710-063",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 9 Novidades da LC 236/2026",
+   "front": "No lançamento feito para prevenir a decadência, com o crédito já suspenso por liminar antes de qualquer procedimento de ofício, não cabe multa de ofício nem de mora.",
+   "back": "Art. 142, §§2º e 3º, incluídos pela LC 236/2026. Vale para a suspensão por depósito integral, liminar ou tutela, desde que ela seja anterior ao início do procedimento de ofício.",
+   "sources": [
+    "Estratégia, DTRIB aulas 07 a 10 · CTN com a LC 208/2024 e a LC 236/2026 (Planalto, conferido em 22/12/2026)"
+   ],
+   "revision": 1,
+   "priority": 81,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 142, §§2º e 3º",
+   "type": "ce",
+   "answer": "Certo"
+  }
+ ]
+}
