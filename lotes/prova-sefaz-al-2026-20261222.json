@@ -1,0 +1,217 @@
+{
+ "schemaVersion": 1,
+ "batchId": "prova-sefaz-al-2026-20261222",
+ "source": "Prova real da SEFAZ-AL 2026: os 11 itens errados sem dúvida",
+ "cards": [
+  {
+   "id": "prova-sefaz-al-2026-20261222-010",
+   "conceptId": "sefazal2026-item-010",
+   "subject": "Direito Constitucional",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "A declaração de inconstitucionalidade sem pronúncia de nulidade é técnica de interpretação na qual o julgador reconhece inconstitucionalidade da norma e restringe seu alcance, mas mantém íntegra a sua redação.",
+   "back": "O item deu o nome de uma técnica e a definição de outra:\nSem redução de texto: a redação fica igual, mas o tribunal exclui um sentido ou uma hipótese de aplicação. É a definição do item.\nSem pronúncia de nulidade: o tribunal reconhece a inconstitucionalidade, mas não anula a norma de imediato. Ela segue produzindo efeitos por um tempo, em geral para o legislador corrigir o problema.\nComo reconhecer: falou em alcance ou sentido com texto intacto, é redução de texto. Falou em manter os efeitos no tempo, é pronúncia de nulidade.\nVocê marcou Certo na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 10 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Errado",
+   "law": "Lei 9.868/1999, arts. 27 e 28, parágrafo único",
+   "correction": "A declaração de inconstitucionalidade sem [-pronúncia de nulidade-] {+redução de texto+} restringe o alcance da norma e mantém íntegra a sua redação."
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-011",
+   "conceptId": "sefazal2026-item-011",
+   "subject": "Direito Administrativo",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "O servidor concursado e estável no cargo de auditor fiscal da administração tributária estadual somente perderá o cargo em virtude de sentença judicial transitada em julgado ou mediante processo administrativo disciplinar em que lhe seja assegurada ampla defesa.",
+   "back": "A palavra \"somente\" derruba o item, porque a Constituição prevê quatro hipóteses para o servidor estável:\nSentença judicial transitada em julgado\nProcesso administrativo com ampla defesa\nAvaliação periódica de desempenho, na forma de lei complementar, com ampla defesa\nExcesso de despesa com pessoal, se não bastarem o corte de 20% dos gastos com comissionados e a exoneração dos não estáveis\nVocê marcou Certo na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 11 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 3,
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CF, art. 41, §1º, e art. 169, §§3º e 4º",
+   "correction": "O servidor estável [-somente-] perderá o cargo por sentença transitada em julgado, processo administrativo com ampla defesa{+, avaliação periódica de desempenho ou excesso de despesa com pessoal+}."
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-013",
+   "conceptId": "sefazal2026-item-013",
+   "subject": "Direito Administrativo",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "Desde que prestem exclusivamente serviço público próprio do Estado em regime não concorrencial e tenham capital social integralmente público, as entidades de direito privado da administração pública indireta podem receber, por meio de lei, a delegação do poder de polícia, vedada essa delegação às sociedades de economia mista.",
+   "back": "O STF exige capital majoritariamente público, não integralmente. Por isso a sociedade de economia mista pode receber a delegação. O caso julgado era de uma delas, a BHTrans.\nRequisitos do Tema 532:\nDelegação por meio de lei\nEntidade da administração indireta\nCapital social majoritariamente público\nServiço público próprio do Estado, com exclusividade\nRegime não concorrencial\nCuidado: a ordem de polícia (criar a regra) não se delega. Consentimento, fiscalização e sanção, sim.\nVocê marcou Certo na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 13 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 2,
+   "type": "ce",
+   "answer": "Errado",
+   "law": "STF, Tema 532 (RE 633.782)",
+   "lessons": [
+    "DADM-AULA-05"
+   ],
+   "correction": "Capital social [-integralmente-] {+majoritariamente+} público, [-vedada-] {+permitida+} a delegação às sociedades de economia mista."
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-016",
+   "conceptId": "sefazal2026-item-016",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "Uma empresa cujo ciclo operacional seja inferior a 12 meses pode apresentar no ativo circulante bens e direitos realizáveis após o término desse ciclo.",
+   "back": "O ciclo operacional só substitui os 12 meses quando é maior que eles. Se for menor, vale o prazo de 12 meses.\nExemplo: ciclo de 4 meses e duplicata a receber em 9 meses. Ela vence depois do ciclo, mas dentro dos 12 meses, então é ativo circulante.\nRegra prática: compare o ciclo com 12 meses e use o maior prazo.\nVocê marcou Errado na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 16 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 3,
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Lei 6.404/1976, art. 179, I e parágrafo único; CPC 26, item 66",
+   "lessons": [
+    "CTBGA-AULA-05"
+   ]
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-034",
+   "conceptId": "sefazal2026-item-034",
+   "subject": "Estatística",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "Estabelecimentos são classificados por porte e município, formando 150 grupos. De cada grupo, seleciona-se uma amostra aleatória simples de 10 estabelecimentos, sem reposição. Essa descrição caracteriza uma amostragem aleatória estratificada com alocação uniforme entre os estratos.",
+   "back": "Os 150 grupos são os estratos, e há sorteio dentro de todos eles: isso é amostragem estratificada. Como cada um contribui com os mesmos 10 elementos, a alocação é uniforme.\nAlocação uniforme: mesma quantidade em cada estrato.\nAlocação proporcional: quantidade conforme o tamanho do estrato.\nConglomerados: sorteiam-se alguns grupos inteiros, e não elementos de todos os grupos.\nVocê marcou Errado na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 34 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-075",
+   "conceptId": "sefazal2026-item-075",
+   "subject": "Legislação Tributária Estadual",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "Em Alagoas, o automóvel utilizado por motorista de aplicativo nessa atividade será isento de IPVA desde que, além de cumpridos outros requisitos da legislação, seu proprietário seja microempreendedor individual (MEI) e o motorista esteja cadastrado, há pelo menos seis meses, em empresa prestadora de serviço eletrônico na área de transporte privado urbano.",
+   "back": "A isenção existe e exige, entre outros pontos:\nProprietário MEI, que seja o próprio motorista por aplicativo\nCadastro há pelo menos 6 meses em empresa de transporte por aplicativo\nLimite de 1 veículo por proprietário\nExigências da Secretaria da Fazenda, como número mínimo de viagens\nVocê marcou Errado na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 75 · gabarito oficial preliminar",
+    "Texto da lei conferido no LegisWeb em 22/12/2026"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 2,
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Lei AL 6.555/2004, art. 6º, XVII (redação da Lei 9.780/2025)"
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-079",
+   "conceptId": "sefazal2026-item-079",
+   "subject": "Legislação Tributária Estadual",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "Em Alagoas, caso constem do inventário valores decorrentes de pensões e proventos atribuídos aos herdeiros, esses valores deverão ser isentos de ITCD.",
+   "back": "A lei alagoana isenta expressamente os proventos e pensões atribuídos aos herdeiros. É a primeira hipótese da lista de isenções.\nOutras isenções do mesmo artigo:\nDoação ou legado de obras de arte a museus e instituições culturais situados no Estado\nDoação a entidades beneficentes\nDoação ou legado a fundações instituídas e mantidas pelo Poder Público\nVocê marcou Errado na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 79 · gabarito oficial preliminar",
+    "Texto da lei conferido no LegisWeb em 22/12/2026"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 3,
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Lei AL 5.077/1989, art. 166, I"
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-083",
+   "conceptId": "sefazal2026-item-083",
+   "subject": "Tecnologia da Informação",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "O aprendizado de máquina constitui uma subárea da inteligência artificial (IA), enquanto o deep learning corresponde a uma abordagem do aprendizado de máquina baseada em redes neurais artificiais com múltiplas camadas de processamento.",
+   "back": "Pense em três círculos, um dentro do outro:\nInteligência artificial: o campo todo.\nAprendizado de máquina (machine learning): a parte da IA que aprende padrões com dados.\nDeep learning: a parte do aprendizado de máquina que usa redes neurais com várias camadas.\nLogo, todo deep learning é aprendizado de máquina, mas nem todo aprendizado de máquina é deep learning. Uma árvore de decisão, por exemplo, não é.\nVocê marcou Errado na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 83 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-115",
+   "conceptId": "sefazal2026-item-115",
+   "subject": "Direito Tributário",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "O IBS cobrado será o resultado do somatório das alíquotas dos estados e municípios de origem da operação.",
+   "back": "A soma está certa, mas as alíquotas são as do destino, não as da origem. O IBS é cobrado pela soma das alíquotas do Estado e do Município de destino da operação.\nPor que destino: a reforma leva a arrecadação para onde está o consumo, o que reduz a guerra fiscal.\nVocê marcou Certo na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 115 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 2,
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CF, art. 156-A, §1º, VII",
+   "lessons": [
+    "DTRIB-AULA-16"
+   ],
+   "correction": "Somatório das alíquotas do Estado e do Município de [-origem-] {+destino+} da operação."
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-149",
+   "conceptId": "sefazal2026-item-149",
+   "subject": "Tecnologia da Informação",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "Em planilhas eletrônicas, as tabelas dinâmicas têm como objetivo a identificação de conteúdos variáveis em determinado período de tempo.",
+   "back": "A tabela dinâmica serve para resumir, agrupar e cruzar grandes volumes de dados (soma, contagem, média), sem alterar os dados de origem.\nPegadinha: \"dinâmica\" não tem a ver com tempo. Quer dizer que você reorganiza linhas, colunas, valores e filtros e muda a visão do resumo.\nExemplo: total de ICMS por município nas linhas e por ano nas colunas.\nVocê marcou Certo na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 149 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 2,
+   "type": "ce",
+   "answer": "Errado",
+   "correction": "As tabelas dinâmicas têm como objetivo [-a identificação de conteúdos variáveis em determinado período de tempo-] {+resumir, agrupar e cruzar dados+}."
+  },
+  {
+   "id": "prova-sefaz-al-2026-20261222-152",
+   "conceptId": "sefazal2026-item-152",
+   "subject": "Tecnologia da Informação",
+   "topic": "Prova SEFAZ-AL 2026",
+   "front": "No modelo CRISP-DM, a identificação de inconsistências e valores ausentes nos dados ocorre na fase de entendimento dos dados (data understanding), ao passo que as atividades de limpeza e construção de dados derivados pertencem à fase de preparação dos dados (data preparation).",
+   "back": "Uma fase encontra o problema e a outra resolve:\nEntendimento dos dados: coletar, descrever, explorar e verificar a qualidade. Aqui se descobrem os valores ausentes e as inconsistências.\nPreparação dos dados: selecionar, limpar, construir (dados derivados), integrar e formatar.\nOrdem das 6 fases: negócio, entendimento dos dados, preparação, modelagem, avaliação e implantação.\nVocê marcou Errado na prova.",
+   "sources": [
+    "SEFAZ-AL 2026, Auditor Fiscal (AFTE), Cebraspe, prova de 20/12/2026, item 152 · gabarito oficial preliminar"
+   ],
+   "revision": 1,
+   "priority": 90,
+   "kind": "erro",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Certo"
+  }
+ ]
+}
