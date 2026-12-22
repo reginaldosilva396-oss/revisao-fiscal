@@ -1,0 +1,362 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-dtrib-07-10-20261222",
+ "source": "Erros do Tec nos cadernos DTRIB das aulas 07 a 10 (metas 15 a 20), lidos em 22/12/2026",
+ "cards": [
+  {
+   "id": "tec-dtrib-07-10-20261222-001",
+   "conceptId": "dtrib-tec-2888295",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "Declarado o débito em DCTF e não pago no prazo, o fisco pode inscrevê-lo em dívida ativa, a prescrição começa a correr e não cabe mais denúncia espontânea.",
+   "back": "As três consequências vêm da mesma ideia: a declaração já constitui o crédito.\nDívida ativa: não precisa de lançamento (Súmula 436 do STJ)\nPrescrição: conta do vencimento ou da entrega da declaração, o que for posterior\nDenúncia espontânea: não cabe para débito declarado e pago fora do prazo (Súmula 360 do STJ)\nVocê marcou que só a última era verdadeira.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2888295",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "Súmulas 360 e 436 do STJ"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-002",
+   "conceptId": "dtrib-tec-2848653",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "Se a contribuinte não entregou a declaração do IRPF, o fisco lança de ofício, no prazo de 5 anos contado do fato gerador.",
+   "back": "O lançamento é mesmo de ofício (ou \"direto\"). O erro está no prazo: sem declaração nem pagamento, a decadência conta do 1º dia do exercício seguinte àquele em que o lançamento podia ser feito.\nVocê marcou a contagem pelo fato gerador, que só vale quando houve pagamento.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2848653",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, arts. 149, II, e 173, I"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-003",
+   "conceptId": "dtrib-tec-2787625",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "É constitucional condicionar o desembaraço de mercadoria importada ao pagamento da diferença de tributo e multa apurada por arbitramento.",
+   "back": "É o Tema 1042 do STF. Pagar o tributo é requisito da importação, e por isso não se trata de sanção política.\nVocê marcou que a legislação aduaneira não prevê arbitramento de preços.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2787625",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "STF, Tema 1042"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-004",
+   "conceptId": "dtrib-tec-389160",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "A declaração de ICMS constitui o crédito e dispensa o lançamento; não havendo pagamento, a prescrição corre a partir do vencimento.",
+   "back": "Com a declaração, o crédito já existe (Súmula 436 do STJ). Vencido o prazo sem pagamento, o fisco já pode cobrar, e começa a prescrição.\nVocê marcou Errado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/389160",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "Súmula 436 do STJ; CTN, art. 174"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-005",
+   "conceptId": "dtrib-tec-2917891",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 2 Modalidades e alteração",
+   "front": "Classificar os contribuintes conforme seu histórico fiscal é exemplo de arbitramento tributário.",
+   "back": "Arbitrar é determinar o valor de um bem, direito ou serviço para servir de base de cálculo, quando a declaração é omissa ou não merece fé.\nVocê marcou a classificação de contribuintes.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2917891",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "law": "CTN, art. 148"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-006",
+   "conceptId": "dtrib-tec-2849084",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Vencido o crédito sem impugnação, ele está definitivamente constituído, mas moratória ou parcelamento ainda podem suspender a exigibilidade.",
+   "back": "Antes do vencimento, cabem impugnação ou liminar. Depois, o crédito definitivo ainda pode ser suspenso por moratória ou parcelamento.\nVocê marcou que só a afirmação sobre impugnação e liminar estava correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2849084",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, I e VI"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-007",
+   "conceptId": "dtrib-tec-2740890",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "A suspensão da exigibilidade pode ocorrer a qualquer momento, até antes do fato gerador.",
+   "back": "Exemplo: liminar em mandado de segurança preventivo, obtida antes de o fato acontecer. O fisco ainda poderá lançar, mas não cobrar.\nVocê marcou a alternativa que falava em prazo restante com acréscimo de mora.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2740890",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, IV"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-008",
+   "conceptId": "dtrib-tec-572984",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "A liminar que suspende a exigibilidade impede a execução fiscal, o lançamento e o curso da prescrição.",
+   "back": "Ela não impede o LANÇAMENTO: o fisco lança para evitar a decadência. Os efeitos da liminar são:\nimpedir a execução fiscal\nparar a prescrição\ndar direito à certidão positiva com efeito de negativa\nsuspender o registro no CADIN\nVocê marcou a certidão como a exceção.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/572984",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, arts. 142, 151, IV, e 206"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-009",
+   "conceptId": "dtrib-tec-311940",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Deixar de emitir nota na venda de livros não basta para gerar multa, pois o livro é imune.",
+   "back": "A imunidade afasta o imposto, e não a obrigação acessória. O simples descumprimento a converte em obrigação principal quanto à multa (art. 113, §3º).\nVocê aceitou a afirmação como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/311940",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 113, §3º"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-010",
+   "conceptId": "dtrib-tec-271415",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Suspendem a exigibilidade todas as reclamações protocoladas na repartição que manifestem contrariedade ao lançamento.",
+   "back": "A reclamação só suspende nos termos das leis que regulam o processo administrativo. O erro está no \"todas\".\nVocê aceitou a afirmação como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/271415",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, III"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-011",
+   "conceptId": "dtrib-tec-251846",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "O recurso administrativo fora do prazo não suspende a exigibilidade nem a prescrição.",
+   "back": "Para o STJ, a reclamação ou o recurso, mesmo intempestivo, suspende a exigibilidade e, por isso, a prescrição, enquanto durar o processo administrativo.\nCuidado: a LC 236/2026 fala em impugnação tempestiva (art. 208-C, I). Se a questão citar o texto novo do CTN, siga o texto.\nVocê marcou Certo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/251846",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "law": "CTN, art. 151, III; STJ, REsp 1.401.122"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-012",
+   "conceptId": "dtrib-tec-1509805",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 4 Extinção: pagamento e restituição",
+   "front": "O pedido administrativo de restituição não interrompe o prazo para a ação judicial com a mesma finalidade.",
+   "back": "Súmula 625 do STJ: nem a restituição nem a compensação pedidas ao fisco interrompem o prazo da ação de repetição.\nVocê marcou Errado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1509805",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "Súmula 625 do STJ",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-013",
+   "conceptId": "dtrib-tec-1813450",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 6 Decadência",
+   "front": "Autuados em novembro de 2019 por IPVA de 2013 em diante, os devedores só se livram, pela decadência, do IPVA de 2013.",
+   "back": "O IPVA é lançado de ofício, e o prazo conta do 1º dia do ano seguinte:\n2013: de 01/01/2014 a 31/12/2018, já decaído\n2014: de 01/01/2015 a 31/12/2019, ainda no prazo\nVocê marcou que todas as dívidas tinham decaído.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1813450",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "law": "CTN, art. 173, I",
+   "infographic": "revisao-dtrib-aula-09-extincao"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-014",
+   "conceptId": "dtrib-tec-1037345",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "Isenção de impostos estaduais alcança, mesmo sem previsão em lei, os impostos estaduais criados depois dela.",
+   "back": "Sem previsão em lei, a isenção não alcança tributos criados depois, taxas nem contribuições de melhoria (art. 177).\nNo caso da questão, a isenção tinha prazo certo e condições, e por isso não podia ser revogada. Essa era a resposta.\nVocê marcou que ela alcançava os impostos futuros.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1037345",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, arts. 177 e 178"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-015",
+   "conceptId": "dtrib-tec-1888195",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 3 Suspensão",
+   "front": "Empresa com recurso administrativo pendente pode participar de licitação que exija prova de quitação do tributo.",
+   "back": "O recurso suspende a exigibilidade e dá direito à certidão positiva com efeito de negativa.\nVocê marcou a moratória sem prazo de duração: a lei que a concede tem de fixar o prazo (art. 153, I).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1888195",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Certo",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-08",
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, arts. 151, III, 153, I, e 206"
+  },
+  {
+   "id": "tec-dtrib-07-10-20261222-016",
+   "conceptId": "dtrib-tec-776435",
+   "subject": "Direito Tributário",
+   "topic": "Aulas 07-10 · 8 Isenção e anistia",
+   "front": "A isenção federal não pode ser restrita a uma região do território nacional.",
+   "back": "Pode, em função de condições peculiares da região (art. 176, parágrafo único). No caso da União, para promover o equilíbrio do desenvolvimento regional.\nVocê marcou que não podia.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/776435",
+    "Tec · pasta ÁREA FISCAL - GURUJA (DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "type": "ce",
+   "answer": "Errado",
+   "pattern": 3,
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "law": "CTN, art. 176; CF, art. 151, I"
+  }
+ ]
+}
