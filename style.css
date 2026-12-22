@@ -134,7 +134,8 @@ table.pair tr:first-child th{background:rgba(79,184,255,.12);color:#fff;font-fam
 .grades .when{font:500 11px system-ui;letter-spacing:.04em;text-transform:none;color:var(--muted)}.grades .when:empty{display:none}
 .grades button.suggest{box-shadow:0 0 0 2px var(--cyan),0 0 18px rgba(79,184,255,.6)}
 #grades>p{font:700 12px var(--hud);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
-.hint{color:var(--gold);background:rgba(255,211,107,.07);border:1px solid rgba(255,211,107,.3);border-radius:3px;padding:8px 12px}
+.hint-btn{display:block;width:100%;margin:10px 0;background:rgba(255,211,107,.06);border:1px dashed rgba(255,211,107,.45);color:var(--gold)}
+.hint{line-height:1.5;color:var(--gold);background:rgba(255,211,107,.07);border:1px solid rgba(255,211,107,.3);border-radius:3px;padding:8px 12px}
 .link-btn{border:none;background:none;box-shadow:none;padding:6px 0;text-decoration:underline;color:var(--cyan);font-weight:600;letter-spacing:.04em}
 .link-btn:hover{background:none;box-shadow:none;color:#fff}
 .card-tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:10px}#info-link{margin:6px 0 10px}

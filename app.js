@@ -42,16 +42,18 @@ function tableNode0(t){
 }
 function sources(c){$('sources').replaceChildren(...c.sources.map(src=>{const li=el('li');if(/^https?:\/\//.test(src))li.append(el('a',{href:src,target:'_blank',rel:'noopener',text:src.replace(/^https?:\/\/(www\.)?/,'')}));else li.textContent=src;return li;}));}
 function patternLabel(c){const p=c.pattern||R.guessPattern(c);return p?(PAT[p]+(c.pattern?'':' (sugerido)')):'';}
+const hintOf=c=>c?(c.hint||(window.DICAS&&Object.hasOwn(window.DICAS,c.id)?window.DICAS[c.id]:'')):'';
+function toggleHint(){if(!hintOf(current)||revealed)return;const h=$('hint');h.hidden=!h.hidden;$('hint-btn').textContent=h.hidden?'💡 Ver dica':'Esconder dica';$('hint-btn').setAttribute('aria-expanded',String(!h.hidden));}
 function showCard(c){
  current=c;revealed=false;ceAnswer=null;
  $('answer').hidden=true;$('grades').hidden=true;$('hint').hidden=true;
  const isCe=c&&c.type==='ce';
- $('reveal').hidden=!c||isCe;$('ce-choice').hidden=!isCe;$('hint-btn').hidden=!(c&&c.hint);$('edit-current').hidden=!c;
+ $('reveal').hidden=!c||isCe;$('ce-choice').hidden=!isCe;$('hint-btn').hidden=!hintOf(c);$('hint-btn').textContent='💡 Ver dica';$('hint-btn').setAttribute('aria-expanded','false');$('edit-current').hidden=!c;
  const pl=c?patternLabel(c):'';$('pattern-chip').hidden=!pl;$('pattern-chip').textContent=pl;
  if(!c)return;
  $('front').textContent=c.front;
  $('cardmeta').textContent=c.subject+' / '+c.topic+(isCe?' · Certo ou Errado?':'')+(c.kind==='complementar'?' · revisão complementar':c.kind==='erro'?' · erro no Tec':'');
- $('hint').textContent=c.hint?'Dica: '+c.hint:'';
+ $('hint').replaceChildren(el('strong',{text:'Dica: '}),document.createTextNode(hintOf(c)));
  $('back').replaceChildren(...backNodes(R.cleanBack(c)));
  $('explanation').textContent=c.explanation||'';
  $('correction').replaceChildren();if(c.correction)$('correction').append(el('span',{class:'eyebrow',text:'CORREÇÃO '}),correctionNode(c.correction));
@@ -62,7 +64,7 @@ function showCard(c){
 }
 function reveal(){
  if(!current||revealed)return;revealed=true;
- $('answer').hidden=false;$('grades').hidden=false;$('reveal').hidden=true;$('ce-choice').hidden=true;
+ $('answer').hidden=false;$('grades').hidden=false;$('hint-btn').hidden=true;$('reveal').hidden=true;$('ce-choice').hidden=true;
  const pv=R.preview(s,current.id);
  document.querySelectorAll('[data-grade]').forEach(b=>{b.querySelector('.when').textContent=R.intervalLabel(pv[b.dataset.grade]);b.classList.remove('suggest');});
  // errou hoje (reaprendendo): todas as notas positivas dão 'amanhã'; avisa o porquê
@@ -135,7 +137,7 @@ function openEditor(c){editing=c.id;$('editFront').value=c.front;$('editBack').v
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==b.dataset.tab);document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));if(b.dataset.tab==='dash')window.Dash?.refresh();});
 $('reveal').onclick=reveal;
 document.querySelectorAll('[data-ce]').forEach(b=>b.onclick=()=>{ceAnswer=b.dataset.ce;reveal();});
-$('hint-btn').onclick=()=>{$('hint').hidden=false;};
+$('hint-btn').onclick=toggleHint;
 document.querySelectorAll('[data-grade]').forEach(b=>b.onclick=()=>grade(Number(b.dataset.grade)));
 $('undo').onclick=undo;
 $('edit-current').onclick=()=>current&&openEditor(current);
@@ -148,7 +150,7 @@ document.addEventListener('keydown',e=>{
  else if((k==='c'||k==='e')&&current&&!revealed&&current.type==='ce'){ceAnswer=k==='c'?'Certo':'Errado';reveal();}
  else if(['1','2','3','4'].includes(k)&&revealed){e.preventDefault();grade([0,3,4,5][Number(k)-1]);}
  else if(k==='u'||(e.ctrlKey&&k==='z')){e.preventDefault();undo();}
- else if(k==='h'&&current?.hint)$('hint').hidden=false;
+ else if(k==='h')toggleHint();
 });
 $('saveSettings').onclick=()=>{const n=Number($('limit').value);if(!Number.isInteger(n)||n<0||n>100)return notify('Escolha um número inteiro de 0 a 100.');if(s){const next=structuredClone(s);next.settings.newPerDay=n;next.settings.changedAt=new Date().toISOString();if(persist(next))notify('Limite diário salvo.');}};
 $('saveEdit').onclick=e=>{if(!$('editFront').value.trim()||!$('editBack').value.trim()){e.preventDefault();return;}const n=structuredClone(s),c=n.cards.find(c=>c.id===editing);c.front=$('editFront').value.trim();c.back=$('editBack').value.trim();c.explanation=$('editExplanation').value.trim();const pt=Number($('editPattern').value);if(pt)c.pattern=pt;else delete c.pattern;c.localEdited=true;c.editedAt=new Date().toISOString();if(current?.id===c.id)current=null;if(!persist(n))e.preventDefault();};
