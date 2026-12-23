@@ -43,12 +43,12 @@ function tableNode0(t){
 function sources(c){$('sources').replaceChildren(...c.sources.map(src=>{const li=el('li');if(/^https?:\/\//.test(src))li.append(el('a',{href:src,target:'_blank',rel:'noopener',text:src.replace(/^https?:\/\/(www\.)?/,'')}));else li.textContent=src;return li;}));}
 function patternLabel(c){const p=c.pattern||R.guessPattern(c);return p?(PAT[p]+(c.pattern?'':' (sugerido)')):'';}
 const hintOf=c=>c?(c.hint||(window.DICAS&&Object.hasOwn(window.DICAS,c.id)?window.DICAS[c.id]:'')):'';
-function toggleHint(){if(!hintOf(current)||revealed)return;const h=$('hint');h.hidden=!h.hidden;$('hint-btn').textContent=h.hidden?'💡 Ver dica':'Esconder dica';$('hint-btn').setAttribute('aria-expanded',String(!h.hidden));}
+function toggleHint(){if(!hintOf(current)||revealed)return;const h=$('hint');h.hidden=!h.hidden;$('hint-btn').setAttribute('aria-expanded',String(!h.hidden));}
 function showCard(c){
  current=c;revealed=false;ceAnswer=null;
  $('answer').hidden=true;$('grades').hidden=true;$('hint').hidden=true;
  const isCe=c&&c.type==='ce';
- $('reveal').hidden=!c||isCe;$('ce-choice').hidden=!isCe;$('hint-btn').hidden=!hintOf(c);$('hint-btn').textContent='💡 Ver dica';$('hint-btn').setAttribute('aria-expanded','false');$('edit-current').hidden=!c;
+ $('reveal').hidden=!c||isCe;$('ce-choice').hidden=!isCe;$('hint-btn').hidden=!hintOf(c);$('hint-btn').setAttribute('aria-expanded','false');$('edit-current').hidden=!c;
  const pl=c?patternLabel(c):'';$('pattern-chip').hidden=!pl;$('pattern-chip').textContent=pl;
  if(!c)return;
  $('front').textContent=c.front;
