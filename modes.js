@@ -3,7 +3,7 @@
 // As notas dadas aqui contam como revisões normais (o FSRS lida com revisões antecipadas).
 (function(){
  const R=Revisao,A=App,$=id=>document.getElementById(id),el=A.el,PAT=R.PATTERNS;
- const MAX={pattern:30,contrast:30,pretest:80};
+ const MAX={pattern:30,contrast:30};
  let mode='day';
  const active=()=>A.state.cards.filter(c=>!A.state.progress[c.id]?.suspended);
  // Ordem de treino: vencidos primeiro, depois os de memória mais fraca, depois os novos
@@ -45,7 +45,7 @@
   return {les:[...les.entries()].sort((a,b)=>lessonNum(a[0])-lessonNum(b[0])||a[0].localeCompare(b[0])),top:[...top.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt'))};
  }
  function ptInit(){
-  const subs=new Map();for(const x of active())subs.set(x.subject,(subs.get(x.subject)||0)+1);
+  ptN=active().length;const subs=new Map();for(const x of active())subs.set(x.subject,(subs.get(x.subject)||0)+1);
   const ss=$('pt-subject');ss.replaceChildren();
   for(const [k,n]of [...subs.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt')))ss.append(new Option(k+' ('+n+')',k));
   const last=ptMem('subject');if(last&&subs.has(last))ss.value=last;
@@ -79,13 +79,42 @@
  }
  function ptCount(){
   const p=ptPicked(),n=p.cards.length;window.Material?.showPick($('pt-subject').value,[...ptSel],!!$('pt-topic').value);
-  $('pt-count').textContent=n?n+' cartões'+(n>MAX.pretest?' (o pré-teste usa os primeiros '+MAX.pretest+')':''):'Marque uma ou mais aulas, ou escolha um assunto.';
-  $('setup-start').disabled=!n;
+  ptRanked=ptRank(p.cards);$('pt-choose').hidden=!n;ptPickN();
  }
+ // ---------- escolha dos cartões: quantidade e, se quiser, um por um ----------
+ // Ordem: vencidos, os que estão sumindo da memória, os nunca vistos, o resto. Os já vistos hoje vão para o fim.
+ let ptRanked=[],ptChosen=new Set(),ptLevel=()=>3;
+ const PT_TAG=['vencido','esquecendo','novo','em dia','visto hoje'];
+ function ptRank(list){
+  const s=A.state,now=Date.now(),today=R.day(new Date()),P=c=>s.progress[c.id]||{},lv=new Map();
+  for(const c of list){const p=P(c);lv.set(c.id,p.lastReview&&R.day(p.lastReview)===today?4:!p.due?2:Date.parse(p.due)<=now?0:R.retrievability(p)<.85?1:3);}
+  ptLevel=c=>lv.get(c.id);
+  return [...list].sort((a,b)=>lv.get(a.id)-lv.get(b.id)||R.retrievability(P(a))-R.retrievability(P(b))||b.priority-a.priority||a.id.localeCompare(b.id));
+ }
+ // Aplica a quantidade escolhida e refaz a lista de cartões
+ function ptPickN(){
+  const q=ptMem('qty')??20;
+  document.querySelectorAll('#pt-qty button').forEach(b=>{const on=Number(b.dataset.n)===q;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});
+  ptChosen=new Set((q?ptRanked.slice(0,q):ptRanked).map(c=>c.id));
+  $('pt-list').replaceChildren(...ptRanked.map(c=>{
+   const i=el('input',{type:'checkbox'});i.checked=ptChosen.has(c.id);i.onchange=()=>{i.checked?ptChosen.add(c.id):ptChosen.delete(c.id);ptTotal();};
+   return el('label',{class:'pt-card'},i,el('span',{},c.front,el('small',{text:PT_TAG[ptLevel(c)]})));}));
+  ptTotal();
+ }
+ function ptTotal(){
+  const n=ptChosen.size,t=ptRanked.length;
+  $('pt-count').textContent=!t?'Marque uma ou mais aulas, ou escolha um assunto.':n+' de '+t+(t>1?' cartões escolhidos':' cartão escolhido')+(n?', cerca de '+Math.max(1,Math.round(n*.75))+' min':'');
+  $('setup-start').disabled=!n;$('setup-start').textContent=n?'Começar com '+n+(n>1?' cartões':' cartão'):'Começar';
+ }
+ document.querySelectorAll('#pt-qty button').forEach(b=>b.onclick=()=>{ptMem('qty',Number(b.dataset.n));ptPickN();});
+ $('pt-none').onclick=()=>{ptChosen=new Set();$('pt-list').querySelectorAll('input').forEach(i=>i.checked=false);ptTotal();};
+ // cartões novos chegaram enquanto a tela de escolha está aberta
+ let ptN=0;
+ function refresh(){const n=active().length;if(mode==='pretest'&&!A.session&&!$('setup').hidden&&n!==ptN)ptInit();}
  const TEXT={
   pattern:['Tipo de erro','Até 30 cartões do tipo de erro escolhido: primeiro os vencidos, depois os de memória mais fraca. Cartões sem tipo marcado recebem uma sugestão do app; corrija na edição do cartão se estiver errado.'],
   contrast:['Matéria','Cartões de pares que você confunde (P1) e tabelas A × B, até 30 por vez.'],
-  pretest:['Aula ou assunto','Para as atividades de Revisão e os reforços do Guruja: os seus erros dos cadernos daquela aula ou assunto, com placar por tipo de erro e a lista do que errou no fim. Nos Testes do Guruja, não revise antes: eles valem como simulado.'],
+  pretest:['Aula ou assunto','Escolha a matéria, a aula ou o assunto e quantos cartões quer fazer.'],
  };
  function setMode(m){
   setTimeout(showResume,0);
@@ -95,7 +124,7 @@
   document.querySelector('.flashcard').hidden=m!=='day';window.Foco?.visible(m==='day');
   if(m==='day'){A.render();return;}
   const [label,text]=TEXT[m];$('setup-label').textContent=label;$('setup-text').textContent=text;
-  $('setup-generic').hidden=m==='pretest';$('pt-pick').hidden=m!=='pretest';
+  $('setup-start').textContent='Começar';$('setup-generic').hidden=m==='pretest';$('pt-pick').hidden=m!=='pretest';
   if(m==='pretest'){ptInit();return;}
   const sel=$('setup-select');sel.replaceChildren();let og=null,grp=null;
   for(const g of groups()){
@@ -137,7 +166,7 @@
   render();
  }
  $('setup-start').onclick=()=>{
-  if(mode==='pretest'){const p=ptPicked();if(!p.cards.length)return A.notify('Marque pelo menos uma aula ou escolha um assunto.');return start('Revisão · '+p.label,order(p.cards).slice(0,MAX.pretest).map(c=>c.id),'pretest');}
+  if(mode==='pretest'){const p=ptPicked();if(!ptChosen.size)return A.notify('Escolha pelo menos um cartão.');return start('Revisão · '+p.label,ptRanked.filter(c=>ptChosen.has(c.id)).map(c=>c.id),'pretest');}
   const g=groups().find(x=>x.value===$('setup-select').value);if(!g)return;
   const list=mode==='pretest'?g.cards:order(g.cards);
   start((mode==='pattern'?'Treino ':mode==='pretest'?'Revisão ':'Contraste ')+'· '+g.label,list.slice(0,MAX[mode]).map(c=>c.id),mode);
@@ -188,6 +217,6 @@
  function stop(show=true){A.setSession(null);clearSess();$('session-bar').hidden=true;if(show)setMode(mode);}
  $('session-stop').onclick=()=>{const se=A.session;if(se&&Object.keys(se.firstTry).length){se.ids=se.ids.slice(0,se.pos);summary();}else stop();};
  document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
- showResume();
- window.Modes={showResume,render,record,order,restore(sess){A.setSession(sess);$('summary').hidden=true;$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;},start:(title,ids,kind='pattern')=>{document.querySelector('[data-tab="review"]').click();mode=kind;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===kind));$('day-filters').hidden=true;start(title,ids,kind);},setMode};
+ window.Modes={refresh,showResume,render,record,order,restore(sess){A.setSession(sess);$('summary').hidden=true;$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;},start:(title,ids,kind='pattern')=>{document.querySelector('[data-tab="review"]').click();mode=kind;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===kind));$('day-filters').hidden=true;start(title,ids,kind);},setMode};
+ setMode('pretest'); // o app abre na escolha de matéria e assunto
 })();

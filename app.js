@@ -113,7 +113,7 @@ function render(){
  }
  $('limit').value=s.settings.newPerDay;
  $('imports').textContent=s.imports.slice(-5).map(x=>`${new Date(x.at).toLocaleString('pt-BR')} · ${x.batchId}: +${x.added}, ${x.updated} atualizados, ${x.ignored} ignorados${x.skipped?', '+x.skipped+' já cobertos':''}, ${x.conflicts?.length||0} conflitos`).join('\n')||'Nenhum lote importado.';
- library();window.Hoje?.update();
+ library();window.Modes?.refresh();
 }
 
 // ---------- biblioteca ----------
@@ -146,6 +146,7 @@ document.addEventListener('keydown',e=>{
  if(e.target.closest('input,textarea,select,dialog')||e.ctrlKey&&e.key!=='z'||e.metaKey||e.altKey)return;
  if($('review').hidden)return;
  const k=e.key.toLowerCase();
+ if(document.querySelector('.flashcard').hidden&&k!=='u'&&k!=='z')return; // sem cartão na tela, nada de nota por engano
  if((k===' '||k==='enter')&&current&&!revealed&&current.type!=='ce'&&e.target.tagName!=='BUTTON'){e.preventDefault();reveal();}
  else if((k==='c'||k==='e')&&current&&!revealed&&current.type==='ce'){ceAnswer=k==='c'?'Certo':'Errado';reveal();}
  else if(['1','2','3','4'].includes(k)&&revealed){e.preventDefault();grade([0,3,4,5][Number(k)-1]);}
