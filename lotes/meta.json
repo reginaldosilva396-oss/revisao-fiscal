@@ -1,0 +1,280 @@
+{
+ "schemaVersion": 1,
+ "meta": 35,
+ "updatedAt": "2026-12-23",
+ "activities": [
+  {
+   "id": "27105860",
+   "kind": "revisao",
+   "subject": "Direito Constitucional",
+   "title": "Revisão Aula 16",
+   "lessons": [
+    "DCON-AULA-16"
+   ]
+  },
+  {
+   "id": "27105843",
+   "kind": "revisao",
+   "subject": "Economia",
+   "title": "Macro: Revisão Aulas 08 e 09",
+   "lessons": [
+    "ECOFP-AULA-08",
+    "ECOFP-AULA-09"
+   ]
+  },
+  {
+   "id": "27105848",
+   "kind": "revisao",
+   "subject": "Direito Empresarial",
+   "title": "Revisão Aulas 00 e 01",
+   "lessons": [
+    "DEMP-AULA-00",
+    "DEMP-AULA-01"
+   ]
+  },
+  {
+   "id": "27105876",
+   "kind": "revisao",
+   "subject": "Auditoria Privada",
+   "title": "Revisão Aula 06",
+   "lessons": [
+    "AUD-AULA-06"
+   ]
+  },
+  {
+   "id": "r36147824",
+   "kind": "reforco",
+   "subject": "Direito Constitucional",
+   "title": "Poderes Legislativo e Executivo e Processo Legislativo (aulas 11 a 13)",
+   "lessons": [
+    "DCON-AULA-11",
+    "DCON-AULA-12",
+    "DCON-AULA-13"
+   ]
+  },
+  {
+   "id": "r36147821",
+   "kind": "reforco",
+   "subject": "Contabilidade Geral e Avançada",
+   "title": "Dividendos, reservas, DLPA e DMPL (aulas 08 a 10)",
+   "lessons": [
+    "CTBGA-AULA-08",
+    "CTBGA-AULA-09",
+    "CTBGA-AULA-10"
+   ]
+  },
+  {
+   "id": "r36845280",
+   "kind": "reforco",
+   "subject": "Direito Tributário",
+   "title": "IBS, CBS e repartição de receitas (aulas 16 a 18)",
+   "lessons": [
+    "DTRIB-AULA-16",
+    "DTRIB-AULA-17",
+    "DTRIB-AULA-18"
+   ]
+  },
+  {
+   "id": "r36413660",
+   "kind": "reforco",
+   "subject": "Direito Constitucional",
+   "title": "Judiciário e Funções Essenciais (aulas 14 e 15)",
+   "lessons": [
+    "DCON-AULA-14",
+    "DCON-AULA-15"
+   ],
+   "topics": [
+    "Poder Judiciário"
+   ]
+  },
+  {
+   "id": "r36147819",
+   "kind": "reforco",
+   "subject": "Contabilidade Geral e Avançada",
+   "title": "Balanço patrimonial e DRE (aulas 05 e 06)",
+   "lessons": [
+    "CTBGA-AULA-05",
+    "CTBGA-AULA-06"
+   ]
+  },
+  {
+   "id": "r36413657",
+   "kind": "reforco",
+   "subject": "Contabilidade Geral e Avançada",
+   "title": "Princípios, CPC 00 e Lei 6.404 (aulas 15 a 17)",
+   "lessons": [
+    "CTBGA-AULA-15",
+    "CTBGA-AULA-16",
+    "CTBGA-AULA-17"
+   ]
+  },
+  {
+   "id": "r36413654",
+   "kind": "reforco",
+   "subject": "Contabilidade Geral e Avançada",
+   "title": "Estoques (aulas 07, 14 e 18)",
+   "lessons": [
+    "CTBGA-AULA-07",
+    "CTBGA-AULA-14",
+    "CTBGA-AULA-18"
+   ]
+  },
+  {
+   "id": "r36413649",
+   "kind": "reforco",
+   "subject": "Contabilidade Geral e Avançada",
+   "title": "Apresentação das DC, DFC e DVA (aulas 11 a 13)",
+   "lessons": [
+    "CTBGA-AULA-11",
+    "CTBGA-AULA-12",
+    "CTBGA-AULA-13"
+   ]
+  },
+  {
+   "id": "r36413666",
+   "kind": "reforco",
+   "subject": "Tecnologia da Informação",
+   "title": "Análise de Informações (2º caderno)",
+   "lessons": [
+    "TINFO-AULA-00"
+   ]
+  },
+  {
+   "id": "r36147835",
+   "kind": "reforco",
+   "subject": "Tecnologia da Informação",
+   "title": "Análise de Informações (1º caderno)",
+   "lessons": [
+    "TINFO-AULA-00"
+   ]
+  },
+  {
+   "id": "r36413619",
+   "kind": "reforco",
+   "subject": "Economia",
+   "title": "Macro: Modelo Keynesiano (aula 13)",
+   "lessons": [
+    "ECOFP-AULA-13"
+   ]
+  },
+  {
+   "id": "r36413679",
+   "kind": "reforco",
+   "subject": "Auditoria Privada",
+   "title": "Aulas 03 a 05",
+   "lessons": [
+    "AUD-AULA-03",
+    "AUD-AULA-04",
+    "AUD-AULA-05"
+   ]
+  },
+  {
+   "id": "r36147814",
+   "kind": "reforco",
+   "subject": "Português",
+   "title": "Pontuação",
+   "lessons": []
+  },
+  {
+   "id": "r36147817",
+   "kind": "reforco",
+   "subject": "Direito Tributário",
+   "title": "CBS (aula 17)",
+   "lessons": [
+    "DTRIB-AULA-17"
+   ]
+  },
+  {
+   "id": "r37121656",
+   "kind": "reforco",
+   "subject": "Tecnologia da Informação",
+   "title": "Qualidade de Dados (aula 53)",
+   "lessons": [
+    "TINFO-AULA-53"
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "27105861",
+   "subject": "Direito Constitucional",
+   "title": "Aulas 06 a 08",
+   "lessons": [
+    "DCON-AULA-06",
+    "DCON-AULA-07",
+    "DCON-AULA-08"
+   ]
+  },
+  {
+   "id": "27105851",
+   "subject": "Direito Tributário",
+   "title": "Aulas 07 a 10",
+   "lessons": [
+    "DTRIB-AULA-07",
+    "DTRIB-AULA-08",
+    "DTRIB-AULA-09",
+    "DTRIB-AULA-10"
+   ]
+  }
+ ],
+ "maintenance": [
+  [
+   "CTBGA-AULA-19",
+   "CTBGA-AULA-20",
+   "CTBGA-AULA-21"
+  ],
+  [
+   "CTBGA-AULA-15",
+   "CTBGA-AULA-16",
+   "CTBGA-AULA-17"
+  ],
+  [
+   "CTBGA-AULA-08",
+   "CTBGA-AULA-09",
+   "CTBGA-AULA-10"
+  ],
+  [
+   "DCON-AULA-03",
+   "DCON-AULA-04",
+   "DCON-AULA-05"
+  ],
+  [
+   "CTBGA-AULA-05",
+   "CTBGA-AULA-06"
+  ],
+  [
+   "CTBGA-AULA-07",
+   "CTBGA-AULA-14",
+   "CTBGA-AULA-18"
+  ],
+  [
+   "CTBGA-AULA-11",
+   "CTBGA-AULA-12",
+   "CTBGA-AULA-13"
+  ],
+  [
+   "DCON-AULA-11",
+   "DCON-AULA-12",
+   "DCON-AULA-13"
+  ],
+  [
+   "CTBGA-AULA-00",
+   "CTBGA-AULA-01",
+   "CTBGA-AULA-02",
+   "CTBGA-AULA-03",
+   "CTBGA-AULA-04"
+  ],
+  [
+   "DCON-AULA-09",
+   "DCON-AULA-10"
+  ],
+  [
+   "DADM-AULA-04",
+   "DADM-AULA-05"
+  ],
+  [
+   "DTRIB-AULA-03",
+   "DTRIB-AULA-04"
+  ]
+ ]
+}
