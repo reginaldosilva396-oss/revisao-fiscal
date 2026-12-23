@@ -245,13 +245,11 @@ table.pair{table-layout:fixed}table.pair th,table.pair td{overflow-wrap:anywhere
 /* ---------- hoje ---------- */
 .hoje{padding:20px 22px;margin-bottom:18px}
 .hj-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.hj-head h2{margin:0}.hj-head span{color:var(--muted);font-size:13px}
-.hj-maint{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 6px;padding:14px 16px;border:1px solid var(--cyan);border-radius:4px;background:rgba(79,184,255,.08)}
-.hj-maint b,.hj-maint span{display:block}.hj-maint span{color:var(--muted);font-size:14px}.hj-maint.done{border-color:var(--ok);background:none}
 .hj-sec h3{display:flex;align-items:baseline;gap:10px;margin:18px 0 4px}.hj-sec h3 small{color:var(--muted);font-size:13px;font-weight:400;letter-spacing:0;text-transform:none}
 .hj-sec ul{list-style:none;margin:0;padding:0}
 .hj-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line2)}
 .hj-txt{min-width:0}.hj-txt small,.hj-txt b{display:block}.hj-txt small,.hj-none{color:var(--muted);font-size:13px}.hj-txt b{font-weight:600;line-height:1.35;color:#fff}
 .hj-pdfs{display:flex;flex-wrap:wrap;gap:2px 14px}.hj-pdf{font-size:14px;padding:3px 0}
-.hj-act{display:flex;gap:8px;flex-shrink:0}.hj-act button,.hj-maint button{white-space:nowrap}
+.hj-act{display:flex;gap:8px;flex-shrink:0}.hj-act button{white-space:nowrap}
 .hj-row.done b{color:var(--muted);text-decoration:line-through}.hj-all{margin-top:12px}
 @media (max-width:600px){.hoje{padding:16px}.hj-row{flex-direction:column;align-items:stretch;gap:8px}}

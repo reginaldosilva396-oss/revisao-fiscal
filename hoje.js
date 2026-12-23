@@ -1,9 +1,10 @@
 'use strict';
-// Hoje: revisões e reforços pendentes da meta do Guruja, com a sessão pronta, e manutenção diária das aulas antigas.
+// Revisões e reforços pendentes da meta do Guruja, com sessão curta e pronta. O app não cobra nada além do que o Guruja já pediu:
+// as aulas antigas da mesma matéria entram na própria sessão (até 5 cartões), sem tarefa diária à parte.
 // A lista vem de lotes/meta.json (sem notas nem percentuais: o repositório é público). O que você marca como feito fica em settings e sincroniza.
 (function(){
  const R=Revisao,A=App,el=A.el,box=document.getElementById('hoje');
- const CKEY='rf-meta',MKEY='rf-manutencao',MAX=40,MAINT=15,REST_DAYS=3,DAY=864e5,SHOW=3;
+ const CKEY='rf-meta',SIZE=20,OLD=5,REST_DAYS=3,DAY=864e5,SHOW=3;
  let meta=null,all=false;
  const read=k=>{try{return JSON.parse(localStorage.getItem(k)||'null');}catch{return null;}};
  const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch{}};
@@ -26,61 +27,50 @@
  const pdfLink=p=>el('a',{class:'hj-pdf',href:'https://drive.google.com/file/d/'+p.id+'/view',target:'_blank',rel:'noopener',text:'Resumo: '+p.aulas});
  function go(title,ids){Modes.start(title,ids,'pretest');document.getElementById('session-bar').scrollIntoView({block:'start'});}
 
- // ---------- manutenção ----------
- // Um cartão por bloco de aulas, em rodízio: primeiro o que a memória está perdendo. Fica fora: aula com teste pendente e cartão visto há menos de 3 dias.
- function pick(){
-  const s=A.state,now=Date.now(),blocked=new Set(meta.tests.filter(t=>!isDone(t.id)).flatMap(t=>t.lessons));
-  const used=new Set(),groups=meta.maintenance.map(ls=>{
-   const set=new Set(ls);
-   return active().filter(c=>{const l=c.lessons||[],p=s.progress[c.id];
-    return l.some(x=>set.has(x))&&!l.some(x=>blocked.has(x))&&!(p?.lastReview&&now-Date.parse(p.lastReview)<REST_DAYS*DAY);
-   }).sort((a,b)=>R.retrievability(s.progress[a.id])-R.retrievability(s.progress[b.id])||b.priority-a.priority||a.id.localeCompare(b.id));
-  });
-  const out=[];
-  while(out.length<MAINT&&groups.some(g=>g.length))for(const g of groups){
-   let c;while((c=g.shift())&&used.has(c.id));
-   if(c&&out.length<MAINT){used.add(c.id);out.push(c.id);}
-  }
-  return out;
+ // ---------- sessão ----------
+ // Vencidos, depois os que estão sumindo da memória, depois os nunca vistos, depois o resto. O que já foi visto hoje não repete.
+ function rank(list){
+  const s=A.state,now=Date.now(),today=R.day(new Date()),P=c=>s.progress[c.id]||{};
+  const lvl=c=>{const p=P(c);return !p.due?2:Date.parse(p.due)<=now?0:R.retrievability(p)<.85?1:3;};
+  return list.filter(c=>!(P(c).lastReview&&R.day(P(c).lastReview)===today)).sort((a,b)=>lvl(a)-lvl(b)||R.retrievability(P(a))-R.retrievability(P(b))||b.priority-a.priority||a.id.localeCompare(b.id));
  }
- // A lista do dia não muda depois de começada
- function maintenance(){
-  const today=R.day(new Date()),have=new Set(active().map(c=>c.id));let m=read(MKEY);
-  if(!m||m.day!==today||!Array.isArray(m.ids)||!m.started)m={day:today,ids:pick(),started:false};
-  const seen=new Set(R.live(A.state).filter(h=>R.day(h.at)===today).map(h=>h.cardId));
-  const ids=m.ids.filter(id=>have.has(id));
-  return {ids,left:m.started?ids.filter(id=>!seen.has(id)):ids,start(){write(MKEY,{day:today,ids,started:true});}};
+ // Aulas antigas da mesma matéria. Fica fora: aula da própria atividade, aula com teste pendente e cartão visto há menos de 3 dias.
+ function oldOnes(a,own){
+  const s=A.state,now=Date.now(),set=new Set(meta.maintenance.flat()),skip=new Set([...(a.lessons||[]),...meta.tests.filter(t=>!isDone(t.id)).flatMap(t=>t.lessons)]),mine=new Set(own.map(c=>c.id));
+  return rank(active().filter(c=>{const l=c.lessons||[],p=s.progress[c.id];
+   return c.subject===a.subject&&!mine.has(c.id)&&l.some(x=>set.has(x))&&!l.some(x=>skip.has(x))&&!(p?.lastReview&&now-Date.parse(p.lastReview)<REST_DAYS*DAY);}));
+ }
+ function sessionOf(a){
+  const all=cardsOf(a),own=rank(all);if(!own.length)return [];
+  const old=oldOnes(a,all).slice(0,OLD);
+  return [...own.slice(0,SIZE-old.length),...old].map(c=>c.id);
  }
 
  // ---------- tela ----------
  function row(a){
-  const cs=cardsOf(a),ps=pdfs(a),done=isDone(a.id);
+  const cs=cardsOf(a),ids=isDone(a.id)?[]:sessionOf(a),ps=pdfs(a),done=isDone(a.id);
   return el('li',{class:'hj-row'+(done?' done':'')},
    el('div',{class:'hj-txt'},el('small',{text:a.subject}),el('b',{text:a.title}),
     ps.length&&!done?el('div',{class:'hj-pdfs'},...ps.map(pdfLink)):null,
     !cs.length&&!done?el('span',{class:'hj-none',text:ps.length?'Ainda sem cartões. Use o resumo.':'Ainda sem cartões nem resumo no app.'}):null),
    el('div',{class:'hj-act'},
-    cs.length&&!done?el('button',{class:'primary',text:'Revisar '+Math.min(MAX,cs.length),'aria-label':'Revisar '+a.title,onclick:()=>go('Revisão · '+a.title,Modes.order(cs).slice(0,MAX).map(c=>c.id))}):null,
+    ids.length?el('button',{class:'primary',text:'Revisar ('+Math.max(1,Math.round(ids.length*.75))+' min)','aria-label':'Revisar '+a.title+', '+ids.length+' cartões',onclick:()=>go('Revisão · '+a.title,ids)}):null,
     el('button',{text:done?'Desfazer':'Já fiz','aria-label':(done?'Desfazer: ':'Já fiz: ')+a.title,onclick:()=>toggle(a.id)})));
  }
  function section(title,list){
-  const open=list.filter(a=>!isDone(a.id)),show=all?[...open,...list.filter(a=>isDone(a.id))]:open.slice(0,SHOW);
+  const has=a=>cardsOf(a).length?0:1,open=list.filter(a=>!isDone(a.id)).sort((a,b)=>has(a)-has(b)),show=all?[...open,...list.filter(a=>isDone(a.id))]:open.slice(0,SHOW);
   return el('div',{class:'hj-sec'},el('h3',{},title,el('small',{text:open.length?open.length+(open.length>1?' pendentes':' pendente'):'em dia'})),
    show.length?el('ul',{},...show.map(row)):null);
  }
  function update(){
   if(!box||!A.state)return;
   box.hidden=!!A.session;if(A.session)return;
-  if(!meta){box.replaceChildren(el('h2',{text:'Hoje'}),el('p',{class:'note',text:'A lista da meta aparece aqui depois da primeira abertura com internet.'}));return;}
-  const m=maintenance(),rev=meta.activities.filter(a=>a.kind==='revisao'),ref=meta.activities.filter(a=>a.kind==='reforco'),tests=meta.tests.filter(t=>all||!isDone(t.id));
-  const finished=m.ids.length>0&&!m.left.length;
+  if(!meta){box.replaceChildren(el('h2',{text:'Revisões do Guruja'}),el('p',{class:'note',text:'A lista da meta aparece aqui depois da primeira abertura com internet.'}));return;}
+  const rev=meta.activities.filter(a=>a.kind==='revisao'),ref=meta.activities.filter(a=>a.kind==='reforco'),tests=meta.tests.filter(t=>all||!isDone(t.id));
   box.replaceChildren(
-   el('div',{class:'hj-head'},el('h2',{text:'Hoje'}),el('span',{text:'Meta '+meta.meta+' · lista de '+new Date(meta.updatedAt+'T12:00').toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})})),
-   el('div',{class:'hj-maint'+(finished?' done':'')},
-    el('div',{},el('b',{text:'Manutenção das aulas antigas'}),el('span',{text:finished?'Feita hoje.':m.ids.length?m.left.length+' cartões, cerca de 10 minutos':'Nada para hoje.'})),
-    m.left.length?el('button',{class:'primary',text:m.left.length<m.ids.length?'Continuar':'Começar',onclick:()=>{m.start();go('Manutenção das aulas antigas',m.left);}}):null),
+   el('div',{class:'hj-head'},el('h2',{text:'Revisões do Guruja'}),el('span',{text:'Meta '+meta.meta+' · lista de '+new Date(meta.updatedAt+'T12:00').toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})})),
    section('Revisões da meta',rev),section('Reforços',ref),
-   tests.length?el('div',{class:'hj-sec'},el('h3',{text:'Testes pendentes'}),el('p',{class:'note',text:'Estas aulas ficam fora da manutenção até você fazer o teste.'}),
+   tests.length?el('div',{class:'hj-sec'},el('h3',{text:'Testes pendentes'}),el('p',{class:'note',text:'O app não mistura estas aulas nas outras revisões até você fazer o teste.'}),
     el('ul',{},...tests.map(t=>el('li',{class:'hj-row'+(isDone(t.id)?' done':'')},el('div',{class:'hj-txt'},el('small',{text:t.subject}),el('b',{text:t.title})),el('div',{class:'hj-act'},el('button',{text:isDone(t.id)?'Desfazer':'Já fiz','aria-label':(isDone(t.id)?'Desfazer teste: ':'Já fiz o teste: ')+t.title,onclick:()=>toggle(t.id)})))))):null,
    el('button',{class:'link-btn hj-all',text:all?'Mostrar menos':'Ver a lista completa','aria-expanded':String(all),onclick:()=>{all=!all;update();}}));
  }

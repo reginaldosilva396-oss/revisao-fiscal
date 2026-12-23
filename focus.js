@@ -10,21 +10,17 @@
  const $=id=>document.getElementById(id);
  let session=null,lastQueue=[];
  const reviewsToday=()=>s?Revisao.live(s).filter(h=>Revisao.day(h.at)===Revisao.day(new Date())).length:0;
- function totalDue(){if(!s)return 0;const now=Date.now();return s.cards.filter(c=>s.progress[c.id]?.due&&!s.progress[c.id]?.suspended&&Date.parse(s.progress[c.id].due)<=now).length;}
  function line(){
   if(!s)return '';
-  const st=Revisao.streak(s),hoje=reviewsToday(),parts=[];
-  parts.push(st?`${st} ${st===1?'dia seguido':'dias seguidos'} revisando`:'Comece sua sequência hoje');
+  const hoje=reviewsToday(),parts=['Só se sobrar tempo depois do Guruja'];
   if(hoje)parts.push(`${hoje} ${hoje===1?'revisão':'revisões'} hoje`);
-  const lim=Revisao.dueLimit(s),todayDue=Revisao.queue(s).filter(c=>s.progress[c.id]?.due).length,rest=totalDue()-todayDue;
-  if(lim&&rest>0)parts.push(`${rest} vencidos ficam para os próximos dias (limite de ${lim}/dia), sem acumular culpa`);
   return parts.join(' · ');
  }
  function finish(){
   const n=session.done;session=null;card.hidden=true;done.hidden=false;bar.hidden=true;
   $('focus-done-title').textContent=`${n} ${n===1?'cartão revisado':'cartões revisados'}. Feito.`;
-  const st=s?Revisao.streak(s):0,left=lastQueue.length;
-  $('focus-done-text').textContent=(st>1?`Sequência de ${st} dias mantida. `:'Sequência iniciada. ')+(left?`Ainda há ${left} na fila de hoje: continue só se quiser.`:'A fila de hoje terminou.');
+  const left=lastQueue.length;
+  $('focus-done-text').textContent=(left?`Ainda há ${left} na fila de hoje: continue só se quiser.`:'A fila de hoje terminou.');
   $('focus-more').hidden=!left;
  }
  function update(q){

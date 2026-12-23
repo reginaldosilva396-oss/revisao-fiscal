@@ -181,7 +181,7 @@
    el('div',{class:'focus-actions'},
     wrong.length?el('button',{class:'primary',text:'Treinar só os errados',onclick:()=>start('Errados · '+se.title,wrong,se.kind)}):null,
     el('button',{text:'Voltar',onclick:()=>setMode(mode)}),
-    el('button',{text:'Revisão do dia',onclick:()=>setMode('day')}))
+    el('button',{text:'Cartões avulsos',onclick:()=>setMode('day')}))
   );
   A.setSession(null);clearSess();
  }
