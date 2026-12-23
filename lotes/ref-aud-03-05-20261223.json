@@ -1,0 +1,985 @@
+{
+ "schemaVersion": 1,
+ "batchId": "ref-aud-03-05-20261223",
+ "source": "Reforço AUD Aulas 03 a 05",
+ "cards": [
+  {
+   "id": "ref-aud-03-05-20261223-001",
+   "conceptId": "ref-aud-03-05-20261223-001",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "O que torna uma amostragem estatística?",
+   "back": "Duas condições juntas:\n• seleção aleatória dos itens;\n• uso da teoria das probabilidades para avaliar os resultados.\nFaltando uma, ela é não estatística, e também é aceita pelas normas.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-002",
+   "conceptId": "ref-aud-03-05-20261223-002",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "O que é risco de amostragem?",
+   "back": "O risco de a conclusão tirada da amostra ser diferente da que o auditor teria se testasse a população inteira.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-003",
+   "conceptId": "ref-aud-03-05-20261223-003",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "Risco de amostragem: conclusão que afeta a eficácia × a eficiência",
+   "back": "Na eficácia, o auditor foi otimista demais.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Afeta a eficácia",
+    "b": "Afeta a eficiência",
+    "rows": [
+     [
+      "Teste de controles",
+      "achou o controle mais eficaz do que é",
+      "achou menos eficaz do que é"
+     ],
+     [
+      "Teste de detalhes",
+      "não viu distorção que existe",
+      "viu distorção que não existe"
+     ],
+     [
+      "Consequência",
+      "opinião inadequada",
+      "trabalho a mais"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-aud-03-05-20261223-004",
+   "conceptId": "ref-aud-03-05-20261223-004",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "Interpretar mal a evidência é um risco não resultante da amostragem.",
+   "back": "Também são o uso de procedimento inadequado e o não reconhecimento de uma distorção. Nenhum deles vem do tamanho ou da seleção da amostra.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-005",
+   "conceptId": "ref-aud-03-05-20261223-005",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "O documento sorteado foi extraviado e não há procedimento alternativo. O que o auditor faz?",
+   "back": "Trata o item como desvio (teste de controles) ou distorção (teste de detalhes). Não pode sortear outro no lugar.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-006",
+   "conceptId": "ref-aud-03-05-20261223-006",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "Um cheque cancelado regularmente é sorteado em um teste de pagamentos. O que o auditor faz?",
+   "back": "Substitui por outro item. O item está regular, só não serve para aquele teste. É diferente do documento perdido.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-007",
+   "conceptId": "ref-aud-03-05-20261223-007",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "Quais fatores aumentam e quais diminuem o tamanho da amostra?",
+   "back": "Aumentam: risco avaliado, segurança desejada e taxa ou distorção esperada.\nDiminuem: taxa ou distorção tolerável, uso de outros procedimentos substantivos e estratificação.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-008",
+   "conceptId": "ref-aud-03-05-20261223-008",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "Dobrar uma população já muito grande exige dobrar a amostra.",
+   "back": "A quantidade de itens tem efeito quase nulo em populações grandes.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-009",
+   "conceptId": "ref-aud-03-05-20261223-009",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "População de 5.000 notas e amostra de 100. Como funciona a seleção sistemática?",
+   "back": "O intervalo é 5.000 ÷ 100 = 50. Escolhe-se um ponto de partida entre os 50 primeiros e seleciona-se um item a cada 50. Exemplo: 17, 67, 117…",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-010",
+   "conceptId": "ref-aud-03-05-20261223-010",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "A seleção ao acaso é apropriada para amostragem estatística.",
+   "back": "Ela não segue técnica estruturada. Para a estatística, usa-se a aleatória ou a sistemática com início aleatório.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-011",
+   "conceptId": "ref-aud-03-05-20261223-011",
+   "subject": "Auditoria Privada",
+   "topic": "Amostragem",
+   "front": "Para que serve a estratificação?",
+   "back": "Para dividir a população em grupos homogêneos e reduzir a variabilidade. Isso permite uma amostra menor sem aumentar o risco. O resultado de um estrato só pode ser projetado para ele mesmo.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-012",
+   "conceptId": "ref-aud-03-05-20261223-012",
+   "subject": "Auditoria Privada",
+   "topic": "Qualidade e revisão pelos pares",
+   "front": "O revisor de qualidade do trabalho pode ser membro da equipe?",
+   "back": "Não. Pode ser sócio da firma ou pessoa externa qualificada, mas fora da equipe. A revisão termina até a data do relatório.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-013",
+   "conceptId": "ref-aud-03-05-20261223-013",
+   "subject": "Auditoria Privada",
+   "topic": "Qualidade e revisão pelos pares",
+   "front": "Em quais trabalhos a revisão de qualidade do trabalho é exigida?",
+   "back": "• Auditoria de entidades listadas.\n• Quando lei ou regulamento exigir.\n• Quando a firma determinar, para tratar riscos de qualidade.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-014",
+   "conceptId": "ref-aud-03-05-20261223-014",
+   "subject": "Auditoria Privada",
+   "topic": "Qualidade e revisão pelos pares",
+   "front": "Quais são os cinco princípios éticos do auditor?",
+   "back": "• Integridade\n• Objetividade\n• Competência e zelo profissional\n• Sigilo\n• Comportamento profissional",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-015",
+   "conceptId": "ref-aud-03-05-20261223-015",
+   "subject": "Auditoria Privada",
+   "topic": "Qualidade e revisão pelos pares",
+   "front": "Revisão externa pelos pares: qual é a frequência mínima e o que é vedado?",
+   "back": "Pelo menos uma vez a cada ciclo de 4 anos.\nSão vedadas revisões recíprocas e revisor que não tenha feito auditoria independente nos últimos 2 anos.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-016",
+   "conceptId": "ref-aud-03-05-20261223-016",
+   "subject": "Auditoria Privada",
+   "topic": "Perícia contábil",
+   "front": "Auditoria × perícia contábil",
+   "back": "Uma opina. A outra prova.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Auditoria",
+    "b": "Perícia",
+    "rows": [
+     [
+      "Objetivo",
+      "opinar sobre as demonstrações",
+      "dar prova para resolver um litígio"
+     ],
+     [
+      "Alcance",
+      "em geral, por amostra",
+      "objeto específico da controvérsia"
+     ],
+     [
+      "Produto",
+      "relatório de auditoria",
+      "laudo ou parecer pericial"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-aud-03-05-20261223-017",
+   "conceptId": "ref-aud-03-05-20261223-017",
+   "subject": "Auditoria Privada",
+   "topic": "Perícia contábil",
+   "front": "Quem assina o laudo e quem assina o parecer pericial?",
+   "back": "• Laudo: perito nomeado pelo juiz.\n• Parecer: perito assistente técnico, indicado pela parte.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-018",
+   "conceptId": "ref-aud-03-05-20261223-018",
+   "subject": "Auditoria Privada",
+   "topic": "Perícia contábil",
+   "front": "O perito continua responsável pelo trabalho do especialista que ele empregar.",
+   "back": "Ele deve orientar e supervisionar os terceiros da equipe.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-019",
+   "conceptId": "ref-aud-03-05-20261223-019",
+   "subject": "Auditoria Privada",
+   "topic": "Perícia contábil",
+   "front": "Impedimento × suspeição do perito",
+   "back": "• Impedimento: situação objetiva que proíbe atuar.\n• Suspeição: situação subjetiva que compromete a imparcialidade. Pode ser declarada por foro íntimo, sem expor o motivo.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-020",
+   "conceptId": "ref-aud-03-05-20261223-020",
+   "subject": "Auditoria Privada",
+   "topic": "Perícia contábil",
+   "front": "Quais são os procedimentos periciais contábeis?",
+   "back": "• Exame\n• Vistoria\n• Indagação\n• Investigação\n• Arbitramento\n• Mensuração\n• Avaliação\n• Certificação\n• Testabilidade",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-021",
+   "conceptId": "ref-aud-03-05-20261223-021",
+   "subject": "Auditoria Privada",
+   "topic": "Perícia contábil",
+   "front": "Arbitramento × mensuração × avaliação, na perícia",
+   "back": "• Arbitramento: chegar a um valor ou solução por critério técnico.\n• Mensuração: qualificar e quantificar fisicamente.\n• Avaliação: estabelecer o valor de coisas, direitos e obrigações.",
+   "sources": [
+    "Auditoria Aula 03 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-03"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-022",
+   "conceptId": "ref-aud-03-05-20261223-022",
+   "subject": "Auditoria Privada",
+   "topic": "Fraude e erro",
+   "front": "O que diferencia fraude de erro?",
+   "back": "A intenção. O valor e a relevância não entram na distinção.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-023",
+   "conceptId": "ref-aud-03-05-20261223-023",
+   "subject": "Auditoria Privada",
+   "topic": "Fraude e erro",
+   "front": "O auditor é o principal responsável por prevenir e detectar fraudes.",
+   "back": "A responsabilidade principal é da governança e da administração. O auditor busca segurança razoável de que não há distorção relevante, por fraude ou erro.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-024",
+   "conceptId": "ref-aud-03-05-20261223-024",
+   "subject": "Auditoria Privada",
+   "topic": "Fraude e erro",
+   "front": "Quais são os dois tipos de fraude que interessam ao auditor?",
+   "back": "• Informações contábeis fraudulentas: manipular números, documentos ou princípios.\n• Apropriação indevida de ativos: desvio de bens, em geral com documento falso para esconder.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-025",
+   "conceptId": "ref-aud-03-05-20261223-025",
+   "subject": "Auditoria Privada",
+   "topic": "Fraude e erro",
+   "front": "Quais são os três lados do triângulo da fraude? Dê um exemplo de cada.",
+   "back": "• Incentivo ou pressão: meta irreal, dívida pessoal.\n• Oportunidade: controle interno fraco.\n• Racionalização: \"a empresa me deve isso\".",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-026",
+   "conceptId": "ref-aud-03-05-20261223-026",
+   "subject": "Auditoria Privada",
+   "topic": "Fraude e erro",
+   "front": "Não detectar fraude é um risco maior do que não detectar erro.",
+   "back": "A fraude costuma envolver esquema para escondê-la, como conluio e falsificação. O risco é ainda maior quando quem frauda é a administração.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-027",
+   "conceptId": "ref-aud-03-05-20261223-027",
+   "subject": "Auditoria Privada",
+   "topic": "Fraude e erro",
+   "front": "Cabe ao auditor declarar juridicamente que houve fraude.",
+   "back": "Ele identifica ou suspeita, trata os efeitos contábeis e comunica. A definição jurídica é da Justiça.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-028",
+   "conceptId": "ref-aud-03-05-20261223-028",
+   "subject": "Auditoria Privada",
+   "topic": "Fraude e erro",
+   "front": "Suspeita de fraude: a quem o auditor comunica?",
+   "back": "• À administração, no nível apropriado.\n• À governança, se envolver a administração.\n• A autoridade externa, só se houver obrigação legal ou regulatória.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-029",
+   "conceptId": "ref-aud-03-05-20261223-029",
+   "subject": "Auditoria Privada",
+   "topic": "Risco de auditoria",
+   "front": "O que é risco de auditoria?",
+   "back": "O risco de o auditor dar opinião inadequada quando as demonstrações contêm distorção relevante.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-030",
+   "conceptId": "ref-aud-03-05-20261223-030",
+   "subject": "Auditoria Privada",
+   "topic": "Risco de auditoria",
+   "front": "Pela norma, o risco de auditoria não inclui o risco de apontar distorção relevante que não existe.",
+   "back": "A definição só trata do caso em que há distorção relevante e a opinião é inadequada por não apontá-la.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-031",
+   "conceptId": "ref-aud-03-05-20261223-031",
+   "subject": "Auditoria Privada",
+   "topic": "Risco de auditoria",
+   "front": "Risco inerente × risco de controle × risco de detecção",
+   "back": "• Inerente: chance de distorção antes de considerar controles.\n• De controle: o controle da entidade não evita nem corrige a distorção.\n• De detecção: os procedimentos do auditor não acham a distorção.\nOs dois primeiros são da entidade.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-032",
+   "conceptId": "ref-aud-03-05-20261223-032",
+   "subject": "Auditoria Privada",
+   "topic": "Risco de auditoria",
+   "front": "Risco de distorção relevante alto pede risco de detecção alto.",
+   "back": "A relação é inversa. Com risco alto na entidade, o auditor precisa baixar o risco de detecção, com mais testes ou testes melhores.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-033",
+   "conceptId": "ref-aud-03-05-20261223-033",
+   "subject": "Auditoria Privada",
+   "topic": "Risco de auditoria",
+   "front": "O auditor pode eliminar o risco de detecção?",
+   "back": "Não. Só pode reduzi-lo, ajustando a natureza, a época e a extensão dos procedimentos.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-034",
+   "conceptId": "ref-aud-03-05-20261223-034",
+   "subject": "Auditoria Privada",
+   "topic": "Materialidade",
+   "front": "Quando uma distorção é relevante?",
+   "back": "Quando se espera, de forma razoável, que ela influencie decisões econômicas dos usuários, sozinha ou em conjunto. Consideram-se os usuários como grupo.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-035",
+   "conceptId": "ref-aud-03-05-20261223-035",
+   "subject": "Auditoria Privada",
+   "topic": "Materialidade",
+   "front": "O que é materialidade para execução da auditoria?",
+   "back": "Valor fixado abaixo da materialidade global. É uma margem para que a soma das distorções não corrigidas e não detectadas não ultrapasse a materialidade do conjunto.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-036",
+   "conceptId": "ref-aud-03-05-20261223-036",
+   "subject": "Auditoria Privada",
+   "topic": "Materialidade",
+   "front": "Distorção abaixo do valor de materialidade pode ser relevante.",
+   "back": "O valor não é limite absoluto. A natureza ou a circunstância pode torná-la relevante, como em uma fraude.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-037",
+   "conceptId": "ref-aud-03-05-20261223-037",
+   "subject": "Auditoria Privada",
+   "topic": "Materialidade",
+   "front": "Quem define a materialidade e quando ela pode mudar?",
+   "back": "O auditor, por julgamento profissional. Ele deve revisá-la se, durante o trabalho, souber de algo que teria levado a outro valor no início.",
+   "sources": [
+    "Auditoria Aula 04 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-04"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-038",
+   "conceptId": "ref-aud-03-05-20261223-038",
+   "subject": "Auditoria Privada",
+   "topic": "Evidência",
+   "front": "Suficiência × adequação da evidência",
+   "back": "Muita evidência ruim não compensa a má qualidade.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Suficiência",
+    "b": "Adequação",
+    "rows": [
+     [
+      "Mede",
+      "quantidade",
+      "qualidade"
+     ],
+     [
+      "Depende de",
+      "risco avaliado e qualidade da evidência",
+      "relevância e confiabilidade"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-aud-03-05-20261223-039",
+   "conceptId": "ref-aud-03-05-20261223-039",
+   "subject": "Auditoria Privada",
+   "topic": "Evidência",
+   "front": "Quanto melhor a qualidade da evidência, maior a quantidade necessária.",
+   "back": "Evidência melhor pode reduzir a quantidade. O que aumenta a quantidade é o risco de distorção.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-040",
+   "conceptId": "ref-aud-03-05-20261223-040",
+   "subject": "Auditoria Privada",
+   "topic": "Evidência",
+   "front": "Em cada par, qual evidência é mais confiável?",
+   "back": "• Externa, mais que interna.\n• Obtida direto pelo auditor, mais que por inferência.\n• Documental, mais que oral.\n• Original, mais que cópia.\n• Interna com bom controle, mais que interna sem ele.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-041",
+   "conceptId": "ref-aud-03-05-20261223-041",
+   "subject": "Auditoria Privada",
+   "topic": "Evidência",
+   "front": "A recusa da administração em fornecer uma informação pode ser evidência de auditoria.",
+   "back": "A ausência de informação também é usada pelo auditor e serve de base para suas conclusões.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-042",
+   "conceptId": "ref-aud-03-05-20261223-042",
+   "subject": "Auditoria Privada",
+   "topic": "Procedimentos",
+   "front": "Inspeção × observação",
+   "back": "Inspeção examina coisa. Observação examina ação.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Inspeção",
+    "b": "Observação",
+    "rows": [
+     [
+      "Examina",
+      "documentos, registros ou ativo físico",
+      "processo executado por outros"
+     ],
+     [
+      "Exemplo",
+      "verificar a máquina ou a nota fiscal",
+      "assistir à contagem do estoque"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-aud-03-05-20261223-043",
+   "conceptId": "ref-aud-03-05-20261223-043",
+   "subject": "Auditoria Privada",
+   "topic": "Procedimentos",
+   "front": "Recálculo × reexecução",
+   "back": "• Recálculo: conferir a exatidão matemática.\n• Reexecução: o auditor refaz, por conta própria, um procedimento ou controle da entidade.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-044",
+   "conceptId": "ref-aud-03-05-20261223-044",
+   "subject": "Auditoria Privada",
+   "topic": "Procedimentos",
+   "front": "A indagação, sozinha, costuma dar evidência suficiente.",
+   "back": "Ela precisa ser corroborada por outros procedimentos.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-aud-03-05-20261223-045",
+   "conceptId": "ref-aud-03-05-20261223-045",
+   "subject": "Auditoria Privada",
+   "topic": "Procedimentos",
+   "front": "Teste de controle × procedimento substantivo",
+   "back": "Um olha o processo. O outro olha o valor.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Teste de controle",
+    "b": "Procedimento substantivo",
+    "rows": [
+     [
+      "Pergunta",
+      "o controle funciona?",
+      "o dado está correto?"
+     ],
+     [
+      "Tipos",
+      "testes da efetividade operacional",
+      "testes de detalhes e procedimentos analíticos"
+     ],
+     [
+      "Na auditoria interna",
+      "testes de observância",
+      "testes substantivos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-aud-03-05-20261223-046",
+   "conceptId": "ref-aud-03-05-20261223-046",
+   "subject": "Auditoria Privada",
+   "topic": "Procedimentos",
+   "front": "O que são procedimentos analíticos e em quais fases são usados?",
+   "back": "Avaliam relações plausíveis entre dados financeiros e não financeiros.\nPlanejamento: avaliação de riscos.\nExecução: podem ser usados como teste substantivo.\nFinal: são exigidos, para a conclusão geral.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-047",
+   "conceptId": "ref-aud-03-05-20261223-047",
+   "subject": "Auditoria Privada",
+   "topic": "Confirmação externa",
+   "front": "Confirmação positiva × negativa",
+   "back": "A positiva dá evidência mais persuasiva.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Positiva",
+    "b": "Negativa",
+    "rows": [
+     [
+      "Terceiro responde",
+      "sempre, concorde ou não",
+      "só se discordar"
+     ],
+     [
+      "Silêncio",
+      "exige procedimento alternativo",
+      "é lido como concordância"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-aud-03-05-20261223-048",
+   "conceptId": "ref-aud-03-05-20261223-048",
+   "subject": "Auditoria Privada",
+   "topic": "Confirmação externa",
+   "front": "Positiva em branco × positiva em preto",
+   "back": "• Em preto: já traz o valor para o terceiro confirmar.\n• Em branco: o terceiro informa o valor.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ]
+  },
+  {
+   "id": "ref-aud-03-05-20261223-049",
+   "conceptId": "ref-aud-03-05-20261223-049",
+   "subject": "Auditoria Privada",
+   "topic": "Confirmação externa",
+   "front": "Se a administração não deixar enviar a confirmação, o auditor deve se retirar do trabalho.",
+   "back": "Primeiro ele indaga o motivo, avalia o efeito nos riscos, inclusive de fraude, e faz procedimentos alternativos.",
+   "sources": [
+    "Auditoria Aula 05 · bizus do Guruja (AUD-BASE) e Estratégia"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "AUD-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  }
+ ]
+}

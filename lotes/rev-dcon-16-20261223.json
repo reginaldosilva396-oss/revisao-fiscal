@@ -1,0 +1,975 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dcon-16-20261223",
+ "source": "Revisão DCON Aula 16 (Sistema Constitucional Tributário), meta 35",
+ "cards": [
+  {
+   "id": "rev-dcon-16-20261223-001",
+   "conceptId": "rev-dcon-16-20261223-001",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "Quais são as 5 espécies de tributo reconhecidas pelo STF?",
+   "back": "• Impostos\n• Taxas\n• Contribuições de melhoria\n• Empréstimos compulsórios\n• Contribuições especiais",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ]
+  },
+  {
+   "id": "rev-dcon-16-20261223-002",
+   "conceptId": "rev-dcon-16-20261223-002",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "O que diferencia o fato gerador do imposto do fato gerador da taxa?",
+   "back": "• Imposto: situação do contribuinte, sem atividade estatal ligada a ele (não vinculado).\n• Taxa: atividade do Estado relativa ao contribuinte (vinculado).",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ]
+  },
+  {
+   "id": "rev-dcon-16-20261223-003",
+   "conceptId": "rev-dcon-16-20261223-003",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "Quais são as duas situações que autorizam cobrar taxa?",
+   "back": "• Exercício regular do poder de polícia.\n• Uso, efetivo ou potencial, de serviço público específico e divisível, prestado ou posto à disposição.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 145, II"
+  },
+  {
+   "id": "rev-dcon-16-20261223-004",
+   "conceptId": "rev-dcon-16-20261223-004",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "O serviço de iluminação pública pode ser remunerado mediante taxa.",
+   "back": "É serviço geral e indivisível. O custeio é por contribuição própria (COSIP), do Município e do DF.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "Súmula Vinculante 41; CF, art. 149-A"
+  },
+  {
+   "id": "rev-dcon-16-20261223-005",
+   "conceptId": "rev-dcon-16-20261223-005",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "É constitucional a taxa cobrada exclusivamente pela coleta, remoção e tratamento de lixo proveniente de imóveis.",
+   "back": "O serviço tem usuário determinado (o dono do imóvel). Já a limpeza de ruas e praças é serviço geral e não admite taxa.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Súmula Vinculante 19"
+  },
+  {
+   "id": "rev-dcon-16-20261223-006",
+   "conceptId": "rev-dcon-16-20261223-006",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "Uma taxa pode usar elementos da base de cálculo de um imposto?",
+   "back": "Pode usar um ou mais elementos, desde que não haja identidade integral entre as bases. Exemplo aceito pelo STF: taxa de lixo que considera a área do imóvel, também usada no IPTU.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 145, §2º; Súmula Vinculante 29"
+  },
+  {
+   "id": "rev-dcon-16-20261223-007",
+   "conceptId": "rev-dcon-16-20261223-007",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "A contribuição de melhoria exige que a obra pública tenha valorizado o imóvel.",
+   "back": "A obra sozinha não basta. A base de cálculo é a valorização. Recapear via já asfaltada é manutenção e não gera a contribuição.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CF, art. 145, III"
+  },
+  {
+   "id": "rev-dcon-16-20261223-008",
+   "conceptId": "rev-dcon-16-20261223-008",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "Empréstimo compulsório: quem institui, por qual lei e em quais casos?",
+   "back": "• Só a União, por lei complementar.\n• Despesa extraordinária de calamidade pública, guerra externa ou sua iminência.\n• Investimento público urgente e de relevante interesse nacional.\nA receita fica vinculada à despesa que o motivou.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 148"
+  },
+  {
+   "id": "rev-dcon-16-20261223-009",
+   "conceptId": "rev-dcon-16-20261223-009",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Espécies",
+   "front": "Empréstimo compulsório para investimento público urgente respeita a anterioridade anual e a noventena.",
+   "back": "A cobrança imediata só cabe em calamidade pública e em guerra externa ou sua iminência.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CF, arts. 148 e 150, §1º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-010",
+   "conceptId": "rev-dcon-16-20261223-010",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Contribuições",
+   "front": "A União tem competência exclusiva para contribuições especiais. Quais são as duas exceções?",
+   "back": "• Estados, DF e Municípios: contribuição dos servidores para o regime próprio de previdência.\n• Municípios e DF: contribuição de iluminação pública (COSIP).",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, arts. 149 e 149-A"
+  },
+  {
+   "id": "rev-dcon-16-20261223-011",
+   "conceptId": "rev-dcon-16-20261223-011",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Contribuições",
+   "front": "Depois da EC 132/2023, a contribuição do art. 149-A pode custear o quê?",
+   "back": "• Custeio, expansão e melhoria da iluminação pública.\n• Sistemas de monitoramento para segurança e preservação de logradouros públicos.\nPode ser cobrada na fatura de energia.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 149-A"
+  },
+  {
+   "id": "rev-dcon-16-20261223-012",
+   "conceptId": "rev-dcon-16-20261223-012",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Contribuições",
+   "front": "Quais são os requisitos das contribuições sociais residuais para a seguridade?",
+   "back": "• Instituídas pela União, por lei complementar.\n• Não cumulativas.\n• Fato gerador e base de cálculo diferentes dos das contribuições já previstas.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 195, §4º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-013",
+   "conceptId": "rev-dcon-16-20261223-013",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Contribuições",
+   "front": "A alíquota da CIDE-Combustíveis pode ser aumentada livremente por ato do Executivo.",
+   "back": "O Executivo pode reduzir e restabelecer a alíquota, ou seja, voltar ao nível anterior. Para passar desse nível, é preciso lei.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CF, art. 177, §4º, I, b"
+  },
+  {
+   "id": "rev-dcon-16-20261223-014",
+   "conceptId": "rev-dcon-16-20261223-014",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Competência",
+   "front": "Competência tributária × competência para legislar sobre direito tributário",
+   "back": "A primeira cria o tributo; a segunda edita as normas sobre a matéria.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Competência tributária",
+    "b": "Legislar sobre direito tributário",
+    "rows": [
+     [
+      "O que é",
+      "poder de instituir o tributo",
+      "poder de editar normas sobre a matéria"
+     ],
+     [
+      "Quem tem",
+      "União, Estados, DF e Municípios",
+      "concorrente: União, Estados e DF (art. 24)"
+     ],
+     [
+      "Exemplo",
+      "Estado institui o IPVA por lei própria",
+      "União edita normas gerais (CTN)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-16-20261223-015",
+   "conceptId": "rev-dcon-16-20261223-015",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Competência",
+   "front": "Quais temas tributários o art. 146 reserva à lei complementar?",
+   "back": "• Conflitos de competência entre os entes.\n• Regular as limitações ao poder de tributar.\n• Normas gerais: definição de tributos; fato gerador, base de cálculo e contribuintes dos impostos; obrigação, lançamento, crédito, prescrição e decadência; tratamento das cooperativas e das ME e EPP.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 146"
+  },
+  {
+   "id": "rev-dcon-16-20261223-016",
+   "conceptId": "rev-dcon-16-20261223-016",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Competência",
+   "front": "Quais tributos a União só pode instituir por lei complementar?",
+   "back": "• Empréstimo compulsório\n• Imposto sobre grandes fortunas\n• Imposto residual\n• Contribuição social residual\n• Imposto Seletivo (art. 153, VIII)",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, arts. 148, 153, 154, I, e 195, §4º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-017",
+   "conceptId": "rev-dcon-16-20261223-017",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Competência",
+   "front": "Quais são os três requisitos do imposto residual da União?",
+   "back": "• Lei complementar.\n• Não cumulatividade.\n• Fato gerador e base de cálculo diferentes dos impostos já previstos na Constituição.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 154, I"
+  },
+  {
+   "id": "rev-dcon-16-20261223-018",
+   "conceptId": "rev-dcon-16-20261223-018",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Competência",
+   "front": "O imposto extraordinário de guerra pode ter o mesmo fato gerador de um imposto estadual.",
+   "back": "Pode estar ou não na competência da União. Cabe na iminência ou no caso de guerra externa e deve ser suprimido aos poucos quando a causa acabar.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CF, art. 154, II"
+  },
+  {
+   "id": "rev-dcon-16-20261223-019",
+   "conceptId": "rev-dcon-16-20261223-019",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Competência",
+   "front": "Quais impostos são dos Estados e quais são dos Municípios?",
+   "back": "• Estados e DF: ITCMD, ICMS e IPVA.\n• Municípios e DF: IPTU, ITBI e ISS.\n• Competência compartilhada entre todos eles: IBS.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, arts. 155, 156 e 156-A"
+  },
+  {
+   "id": "rev-dcon-16-20261223-020",
+   "conceptId": "rev-dcon-16-20261223-020",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Competência",
+   "front": "A doação de um imóvel entre vivos fica fora do ITBI.",
+   "back": "O ITBI exige ato oneroso. A doação é fato gerador do ITCMD, que é estadual. Direitos reais de garantia também ficam fora do ITBI.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CF, art. 156, II"
+  },
+  {
+   "id": "rev-dcon-16-20261223-021",
+   "conceptId": "rev-dcon-16-20261223-021",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "Quais princípios a EC 132/2023 incluiu para todo o Sistema Tributário Nacional?",
+   "back": "• Simplicidade\n• Transparência\n• Justiça tributária\n• Cooperação\n• Defesa do meio ambiente\nAlém disso, mudanças na legislação devem buscar atenuar efeitos regressivos.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 145, §§3º e 4º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-022",
+   "conceptId": "rev-dcon-16-20261223-022",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "Quais impostos podem ter a alíquota alterada por ato do Executivo?",
+   "back": "• II\n• IE\n• IPI\n• IOF\nIsso vale para alterar alíquota. Para criar tributo, a legalidade não tem exceção.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 153, §1º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-023",
+   "conceptId": "rev-dcon-16-20261223-023",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "A base de cálculo do IPTU pode ser atualizada pela inflação por ato do Executivo.",
+   "back": "A atualização dentro da inflação não é aumento. O aumento real da base de cálculo exige lei.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-16-20261223-024",
+   "conceptId": "rev-dcon-16-20261223-024",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "Norma que muda o prazo de recolhimento do tributo não precisa respeitar a anterioridade.",
+   "back": "Para o STF, o prazo de recolhimento também não está na reserva legal.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Súmula Vinculante 50"
+  },
+  {
+   "id": "rev-dcon-16-20261223-025",
+   "conceptId": "rev-dcon-16-20261223-025",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "IPI, IR e contribuições da seguridade: qual anterioridade cada um respeita?",
+   "back": "Cada um respeita só uma delas.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Anterioridade anual",
+    "b": "Noventena",
+    "rows": [
+     [
+      "IPI",
+      "não respeita",
+      "respeita"
+     ],
+     [
+      "IR",
+      "respeita",
+      "não respeita"
+     ],
+     [
+      "Contribuições da seguridade",
+      "não respeitam",
+      "respeitam"
+     ]
+    ]
+   },
+   "law": "CF, arts. 150, §1º, e 195, §6º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-026",
+   "conceptId": "rev-dcon-16-20261223-026",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "Quais tributos não respeitam nem a anterioridade anual nem a noventena?",
+   "back": "• II\n• IE\n• IOF\n• Imposto extraordinário de guerra\n• Empréstimo compulsório de guerra ou calamidade",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 150, §1º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-027",
+   "conceptId": "rev-dcon-16-20261223-027",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "O aumento da base de cálculo do IPTU e do IPVA precisa esperar 90 dias.",
+   "back": "A base de cálculo desses dois impostos é exceção à noventena. A anterioridade anual continua valendo. Já o aumento de alíquota respeita as duas.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CF, art. 150, §1º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-028",
+   "conceptId": "rev-dcon-16-20261223-028",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "Uma redução de alíquota pode valer de imediato, sem esperar o exercício seguinte.",
+   "back": "A anterioridade protege o contribuinte. Só se aplica a criação ou aumento de tributo.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-16-20261223-029",
+   "conceptId": "rev-dcon-16-20261223-029",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "Como o STF verifica se há efeito de confisco?",
+   "back": "Olha a totalidade da carga tributária cobrada pelo mesmo ente em certo período, e não um tributo isolado. A vedação também alcança taxas e multas.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 150, IV"
+  },
+  {
+   "id": "rev-dcon-16-20261223-030",
+   "conceptId": "rev-dcon-16-20261223-030",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "O Fisco pode apreender mercadorias para forçar o pagamento do tributo.",
+   "back": "É sanção política, vedada pelo STF. Também não pode interditar o estabelecimento nem impedir a atividade do devedor.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "Súmulas 70, 323 e 547 do STF"
+  },
+  {
+   "id": "rev-dcon-16-20261223-031",
+   "conceptId": "rev-dcon-16-20261223-031",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "Uniformidade geográfica × não discriminação por procedência ou destino",
+   "back": "A diferença principal está em quem fica limitado.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Uniformidade geográfica",
+    "b": "Não discriminação",
+    "rows": [
+     [
+      "Limita quem",
+      "só a União",
+      "Estados, DF e Municípios"
+     ],
+     [
+      "O que veda",
+      "tributo não uniforme no País",
+      "diferença tributária por procedência ou destino"
+     ],
+     [
+      "Exceção",
+      "incentivo para equilíbrio regional",
+      "—"
+     ]
+    ]
+   },
+   "law": "CF, arts. 151, I, e 152"
+  },
+  {
+   "id": "rev-dcon-16-20261223-032",
+   "conceptId": "rev-dcon-16-20261223-032",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Princípios",
+   "front": "A União pode isentar tributo estadual ou municipal? Qual é a regra e qual é a saída admitida pelo STF?",
+   "back": "Regra: não pode (veda-se a isenção heterônoma).\nTratado internacional pode prever a isenção, porque ali a União age pela República Federativa do Brasil. Lei complementar também pode excluir o ISS das exportações de serviços.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, arts. 151, III, e 156, §3º, II"
+  },
+  {
+   "id": "rev-dcon-16-20261223-033",
+   "conceptId": "rev-dcon-16-20261223-033",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Imunidades",
+   "front": "A União pode cobrar taxa de um Município, apesar da imunidade recíproca.",
+   "back": "As imunidades do art. 150, VI, alcançam só impostos. Taxas e contribuições podem ser cobradas.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CF, art. 150, VI, a"
+  },
+  {
+   "id": "rev-dcon-16-20261223-034",
+   "conceptId": "rev-dcon-16-20261223-034",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Imunidades",
+   "front": "Autarquias têm imunidade recíproca ampla, igual à do próprio ente.",
+   "back": "Para autarquias, fundações públicas e a empresa pública de serviço postal, a imunidade só cobre patrimônio, renda e serviços ligados às finalidades essenciais ou delas decorrentes.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CF, art. 150, §2º"
+  },
+  {
+   "id": "rev-dcon-16-20261223-035",
+   "conceptId": "rev-dcon-16-20261223-035",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Imunidades",
+   "front": "Empresa estatal tem imunidade recíproca?",
+   "back": "Depende da atividade.\nTem: a que presta serviço público essencial e exclusivo, sem distribuir lucro a particulares.\nNão tem: a que explora atividade econômica. Particular com fins lucrativos que arrenda imóvel público também paga IPTU.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ]
+  },
+  {
+   "id": "rev-dcon-16-20261223-036",
+   "conceptId": "rev-dcon-16-20261223-036",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Imunidades",
+   "front": "Imóvel de instituição de assistência social alugado a terceiro continua imune ao IPTU se o aluguel for aplicado nas atividades dela.",
+   "back": "O que importa é o destino da renda do aluguel.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Súmula Vinculante 52"
+  },
+  {
+   "id": "rev-dcon-16-20261223-037",
+   "conceptId": "rev-dcon-16-20261223-037",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Imunidades",
+   "front": "Templo que funciona em imóvel alugado paga IPTU?",
+   "back": "Não. A EC 116/2022 afastou o IPTU sobre templos de qualquer culto mesmo quando a entidade religiosa é só locatária.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 156, §1º-A"
+  },
+  {
+   "id": "rev-dcon-16-20261223-038",
+   "conceptId": "rev-dcon-16-20261223-038",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Imunidades",
+   "front": "A imunidade do livro alcança o leitor de livro digital (e-reader) com funções acessórias.",
+   "back": "Alcança o e-book e os suportes usados exclusivamente para fixá-lo, mesmo com funções acessórias. É imunidade objetiva: a livraria continua pagando IR.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Súmula Vinculante 57"
+  },
+  {
+   "id": "rev-dcon-16-20261223-039",
+   "conceptId": "rev-dcon-16-20261223-039",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Imunidades",
+   "front": "Entidade beneficente que compra mercadoria arca com o ICMS embutido no preço, mesmo sendo imune.",
+   "back": "A imunidade subjetiva protege o contribuinte de direito. Na compra, a entidade é só contribuinte de fato; quem deve o ICMS é o vendedor.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-16-20261223-040",
+   "conceptId": "rev-dcon-16-20261223-040",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Reforma tributária",
+   "front": "IBS × CBS",
+   "back": "Têm as mesmas regras de fato gerador, base de cálculo, imunidades e créditos.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "par",
+   "table": {
+    "a": "IBS",
+    "b": "CBS",
+    "rows": [
+     [
+      "Espécie",
+      "imposto (art. 156-A)",
+      "contribuição para a seguridade (art. 195, V)"
+     ],
+     [
+      "Competência",
+      "compartilhada: Estados, DF e Municípios",
+      "União"
+     ],
+     [
+      "Alíquota",
+      "lei específica de cada ente",
+      "pode ser fixada em lei ordinária"
+     ],
+     [
+      "Substitui",
+      "ICMS e ISS",
+      "PIS e Cofins"
+     ]
+    ]
+   },
+   "law": "CF, arts. 149-B, 156-A e 195, V"
+  },
+  {
+   "id": "rev-dcon-16-20261223-041",
+   "conceptId": "rev-dcon-16-20261223-041",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Reforma tributária",
+   "front": "No IBS, a alíquota cobrada é a da origem da operação.",
+   "back": "É a soma das alíquotas do Estado e do Município de destino.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CF, art. 156-A, §1º, VII"
+  },
+  {
+   "id": "rev-dcon-16-20261223-042",
+   "conceptId": "rev-dcon-16-20261223-042",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Reforma tributária",
+   "front": "O que faz o Comitê Gestor do IBS?",
+   "back": "• Edita regulamento único e uniformiza a interpretação.\n• Arrecada, compensa e distribui o imposto.\n• Decide o contencioso administrativo.\nA fiscalização e a cobrança ficam com os entes, sob coordenação do Comitê.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 156-B"
+  },
+  {
+   "id": "rev-dcon-16-20261223-043",
+   "conceptId": "rev-dcon-16-20261223-043",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Repartição de receitas",
+   "front": "Quais percentuais o Município recebe de ITR, IPVA, ICMS e IBS estadual?",
+   "back": "• ITR: 50%, ou 100% se optar por fiscalizar e cobrar.\n• IPVA: 50%.\n• ICMS: 25%.\n• IBS distribuído ao Estado: 25%.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 158"
+  },
+  {
+   "id": "rev-dcon-16-20261223-044",
+   "conceptId": "rev-dcon-16-20261223-044",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Repartição de receitas",
+   "front": "A quem pertence o IR retido na fonte sobre pagamentos feitos por Estado ou Município?",
+   "back": "Ao próprio Estado ou Município que pagou, inclusive por suas autarquias e fundações. Vale também para pagamentos a pessoas físicas ou jurídicas contratadas para fornecer bens ou serviços.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, arts. 157, I, e 158, I; STF, Tema 1130"
+  },
+  {
+   "id": "rev-dcon-16-20261223-045",
+   "conceptId": "rev-dcon-16-20261223-045",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Repartição de receitas",
+   "front": "A União entrega 50% do IR, do IPI e do Imposto Seletivo. Como esse total se divide?",
+   "back": "• 21,5% para o FPE.\n• 22,5% para o FPM.\n• 3% para financiar o setor produtivo do Norte, Nordeste e Centro-Oeste.\n• 1% para o FPM em julho, 1% em setembro e 1% em dezembro.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 159, I"
+  },
+  {
+   "id": "rev-dcon-16-20261223-046",
+   "conceptId": "rev-dcon-16-20261223-046",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Repartição de receitas",
+   "front": "Quais destes a União reparte com os Estados: 20%, 10% e 29%?",
+   "back": "• 20% do imposto residual.\n• 10% do IPI e do Imposto Seletivo, conforme a exportação de industrializados.\n• 29% da CIDE-Combustíveis.\nDos 10% e dos 29%, o Estado passa 25% aos seus Municípios.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, arts. 157, II, e 159, II e III"
+  },
+  {
+   "id": "rev-dcon-16-20261223-047",
+   "conceptId": "rev-dcon-16-20261223-047",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Repartição de receitas",
+   "front": "Em quais casos a União ou o Estado pode condicionar o repasse das receitas?",
+   "back": "• Pagamento dos seus créditos, inclusive os de suas autarquias.\n• Aplicação do mínimo em saúde.\nFora disso, é proibido reter ou restringir.",
+   "sources": [
+    "Estratégia, DCON Aula 16 · CF/88, arts. 145 a 162 e 195"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "law": "CF, art. 160"
+  }
+ ]
+}

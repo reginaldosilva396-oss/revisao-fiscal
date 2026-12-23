@@ -1,0 +1,533 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-ecofp-08-09-20261223",
+ "source": "Revisão ECOFP Macro Aulas 08 e 09, meta 35",
+ "cards": [
+  {
+   "id": "rev-ecofp-08-09-20261223-001",
+   "conceptId": "rev-ecofp-08-09-20261223-001",
+   "subject": "Economia",
+   "topic": "Macro · Identidades",
+   "front": "Por que produto, renda e despesa são iguais?",
+   "back": "São três formas de medir o mesmo fluxo: o que foi produzido foi pago a alguém (renda) e comprado por alguém (despesa).",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-002",
+   "conceptId": "rev-ecofp-08-09-20261223-002",
+   "subject": "Economia",
+   "topic": "Macro · Identidades",
+   "front": "Como se calcula o PIB por cada uma das três óticas?",
+   "back": "• Produto: soma dos valores adicionados (ou dos bens finais).\n• Renda: soma das remunerações dos fatores, com os ajustes de impostos, subsídios e depreciação.\n• Despesa: C + I + G + X − M.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-003",
+   "conceptId": "rev-ecofp-08-09-20261223-003",
+   "subject": "Economia",
+   "topic": "Macro · Identidades",
+   "front": "Trigo vendido por 100 vira farinha vendida por 180, que vira pão vendido por 300. Quanto isso soma no PIB?",
+   "back": "300. É o valor do bem final, igual à soma dos valores adicionados: 100 + 80 + 120.\nSomar 100 + 180 + 300 seria dupla contagem.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-004",
+   "conceptId": "rev-ecofp-08-09-20261223-004",
+   "subject": "Economia",
+   "topic": "Macro · Identidades",
+   "front": "PIB, consumo e investimento são variáveis de fluxo.",
+   "back": "São medidos em um período. Estoque é medido em um instante, como a dívida pública ou o capital instalado.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-005",
+   "conceptId": "rev-ecofp-08-09-20261223-005",
+   "subject": "Economia",
+   "topic": "Macro · Identidades",
+   "front": "A variação de estoques entra em qual componente da despesa?",
+   "back": "No investimento. Investimento = formação bruta de capital fixo + variação de estoques.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-006",
+   "conceptId": "rev-ecofp-08-09-20261223-006",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "Como passar do PIB para o PNB?",
+   "back": "PNB = PIB − renda líquida enviada ao exterior (RLEE).\nRLEE = renda enviada − renda recebida.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-007",
+   "conceptId": "rev-ecofp-08-09-20261223-007",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "Se um país envia mais renda ao exterior do que recebe, o PIB é maior que o PNB.",
+   "back": "A RLEE é positiva, e PNB = PIB − RLEE. É o caso típico do Brasil, que remete juros e lucros.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-008",
+   "conceptId": "rev-ecofp-08-09-20261223-008",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "Como passar de preço de mercado para custo de fatores?",
+   "back": "Tire os impostos indiretos e some os subsídios.\nCusto de fatores = preço de mercado − impostos indiretos + subsídios.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-009",
+   "conceptId": "rev-ecofp-08-09-20261223-009",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "Bruto × líquido",
+   "back": "A diferença é a depreciação.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Bruto",
+    "b": "Líquido",
+    "rows": [
+     [
+      "Depreciação",
+      "incluída",
+      "descontada"
+     ],
+     [
+      "Conta",
+      "PIB",
+      "PIL = PIB − depreciação"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-010",
+   "conceptId": "rev-ecofp-08-09-20261223-010",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "Qual agregado corresponde à renda nacional, na convenção do curso?",
+   "back": "O produto nacional líquido a custo de fatores (PNLcf).",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-011",
+   "conceptId": "rev-ecofp-08-09-20261223-011",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "PIBpm 500; impostos indiretos 90; subsídios 10; renda enviada 40; recebida 15; depreciação 35. Renda nacional?",
+   "back": "360.\nPIBcf = 500 − 90 + 10 = 420.\nRLEE = 40 − 15 = 25, então PNBcf = 395.\nMenos a depreciação: 395 − 35 = 360.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-012",
+   "conceptId": "rev-ecofp-08-09-20261223-012",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "PIB nominal 1.320 e PIB real 1.200. Qual é o deflator e o que ele indica?",
+   "back": "1.320 ÷ 1.200 = 1,10 (índice 110). Os preços subiram 10% desde o ano-base.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-013",
+   "conceptId": "rev-ecofp-08-09-20261223-013",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "O PIB nominal pode crescer sem que a produção física aumente.",
+   "back": "Basta os preços subirem. Quem mede quantidade é o PIB real, a preços constantes.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-014",
+   "conceptId": "rev-ecofp-08-09-20261223-014",
+   "subject": "Economia",
+   "topic": "Macro · Agregados",
+   "front": "O PIB per capita mede diretamente o bem-estar da população.",
+   "back": "É uma média. Não mostra distribuição de renda, lazer, trabalho doméstico nem dano ambiental.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-015",
+   "conceptId": "rev-ecofp-08-09-20261223-015",
+   "subject": "Economia",
+   "topic": "Macro · Poupança e investimento",
+   "front": "Qual é a identidade entre poupança e investimento em economia aberta?",
+   "back": "I = poupança privada + poupança do governo + poupança externa.\nEm economia fechada e sem governo, I = S.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-016",
+   "conceptId": "rev-ecofp-08-09-20261223-016",
+   "subject": "Economia",
+   "topic": "Macro · Poupança e investimento",
+   "front": "Sp = 300, I = 320, T = 200, G = 250. Qual é o saldo em transações correntes?",
+   "back": "−70, um déficit.\n(Sp − I) + (T − G) = (300 − 320) + (200 − 250) = −20 − 50.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-017",
+   "conceptId": "rev-ecofp-08-09-20261223-017",
+   "subject": "Economia",
+   "topic": "Macro · Poupança e investimento",
+   "front": "Com orçamento equilibrado e déficit em transações correntes, a poupança privada é menor que o investimento.",
+   "back": "Com T = G, sobra Sp − I = TC. Se TC é negativo, Sp < I, e a poupança externa cobre a diferença.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-018",
+   "conceptId": "rev-ecofp-08-09-20261223-018",
+   "subject": "Economia",
+   "topic": "Macro · Poupança e investimento",
+   "front": "Tudo o mais constante, o que um aumento do déficit público faz com as transações correntes?",
+   "back": "Piora o saldo. Na identidade (Sp − I) + (T − G) = TC, se T − G cai e Sp − I não muda, TC cai junto.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-019",
+   "conceptId": "rev-ecofp-08-09-20261223-019",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "Quais são as três grandes contas do balanço de pagamentos no BPM6?",
+   "back": "• Transações correntes\n• Conta capital\n• Conta financeira\nErros e omissões fecham a diferença.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-020",
+   "conceptId": "rev-ecofp-08-09-20261223-020",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "O que compõe as transações correntes?",
+   "back": "• Balança comercial (bens)\n• Serviços\n• Renda primária\n• Renda secundária",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-021",
+   "conceptId": "rev-ecofp-08-09-20261223-021",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "Renda primária × renda secundária",
+   "back": "Pergunte se houve contrapartida.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Renda primária",
+    "b": "Renda secundária",
+    "rows": [
+     [
+      "O que é",
+      "remuneração de fator",
+      "transferência sem contrapartida"
+     ],
+     [
+      "Exemplos",
+      "juros, lucros, dividendos, salários",
+      "doações, remessas de imigrantes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-022",
+   "conceptId": "rev-ecofp-08-09-20261223-022",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "Lucros enviados por multinacional à matriz entram na conta de serviços.",
+   "back": "Entram na renda primária, junto com juros, dividendos e salários. Serviços são fretes, viagens, seguros.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-023",
+   "conceptId": "rev-ecofp-08-09-20261223-023",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "Fretes e gastos com viagens internacionais: em qual conta?",
+   "back": "Serviços, dentro das transações correntes.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-024",
+   "conceptId": "rev-ecofp-08-09-20261223-024",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "Investimento direto e empréstimo externo: em qual conta?",
+   "back": "Na conta financeira, junto com investimento em carteira, derivativos e ativos de reserva.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-025",
+   "conceptId": "rev-ecofp-08-09-20261223-025",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "Em um empréstimo externo, o principal e os juros são registrados em contas diferentes.",
+   "back": "O principal vai para a conta financeira. Os juros são renda primária, em transações correntes.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-026",
+   "conceptId": "rev-ecofp-08-09-20261223-026",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "O que entra na conta capital?",
+   "back": "• Transferências de capital.\n• Compra e venda de ativos não financeiros não produzidos, como marcas e direitos.\nNão confunda com a conta financeira, que registra investimento e empréstimo.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-027",
+   "conceptId": "rev-ecofp-08-09-20261223-027",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "No BPM6, em regra, qual é a relação entre transações correntes, conta capital e conta financeira?",
+   "back": "Transações correntes + conta capital + erros e omissões = conta financeira.\nDéficit em transações correntes significa captação líquida de recursos externos.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ]
+  },
+  {
+   "id": "rev-ecofp-08-09-20261223-028",
+   "conceptId": "rev-ecofp-08-09-20261223-028",
+   "subject": "Economia",
+   "topic": "Macro · Balanço de pagamentos",
+   "front": "Déficit em transações correntes significa que o país usa poupança externa.",
+   "back": "O país gasta mais do que sua renda e financia a diferença com o resto do mundo ou com reservas.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09 · resumo de revisão das aulas 08 e 09"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  }
+ ]
+}

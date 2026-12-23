@@ -1,0 +1,1065 @@
+{
+ "schemaVersion": 1,
+ "batchId": "ref-ctbga-05-18-20261223",
+ "source": "Reforços CTBGA Aulas 05 a 18",
+ "cards": [
+  {
+   "id": "ref-ctbga-05-18-20261223-001",
+   "conceptId": "ref-ctbga-05-18-20261223-001",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00",
+   "front": "Características qualitativas fundamentais × de melhoria",
+   "back": "Sem as fundamentais, a informação não é útil.",
+   "sources": [
+    "Contabilidade Aula 15 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-15"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Fundamentais",
+    "b": "De melhoria",
+    "rows": [
+     [
+      "Quais",
+      "relevância e representação fidedigna",
+      "comparabilidade, verificabilidade, tempestividade, compreensibilidade"
+     ],
+     [
+      "Papel",
+      "tornam a informação útil",
+      "aumentam a utilidade"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-002",
+   "conceptId": "ref-ctbga-05-18-20261223-002",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00",
+   "front": "Quando uma representação é fidedigna?",
+   "back": "• Completa\n• Neutra\n• Livre de erro\nLivre de erro não significa perfeitamente exata: estimativa razoável e bem descrita atende.",
+   "sources": [
+    "Contabilidade Aula 15 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-15"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-003",
+   "conceptId": "ref-ctbga-05-18-20261223-003",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00",
+   "front": "Tempestividade é característica qualitativa de melhoria.",
+   "back": "As fundamentais são só relevância e representação fidedigna.",
+   "sources": [
+    "Contabilidade Aula 15 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-15"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-004",
+   "conceptId": "ref-ctbga-05-18-20261223-004",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00",
+   "front": "Como o CPC 00 (R2) define ativo?",
+   "back": "Recurso econômico presente, controlado pela entidade como resultado de eventos passados. Recurso econômico é um direito com potencial de produzir benefícios.",
+   "sources": [
+    "Contabilidade Aula 15 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-15"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-005",
+   "conceptId": "ref-ctbga-05-18-20261223-005",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00",
+   "front": "Para existir passivo, a obrigação precisa ter valor certo e ser exigível em juízo.",
+   "back": "Basta ser obrigação presente, de evento passado, que a entidade não tem capacidade prática de evitar. O valor pode ser estimado.",
+   "sources": [
+    "Contabilidade Aula 15 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-15"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-006",
+   "conceptId": "ref-ctbga-05-18-20261223-006",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00",
+   "front": "Quem são os usuários primários dos relatórios financeiros?",
+   "back": "Investidores, credores por empréstimo e outros credores, existentes e potenciais. Não inclui a administração nem o Fisco.",
+   "sources": [
+    "Contabilidade Aula 15 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-15"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-007",
+   "conceptId": "ref-ctbga-05-18-20261223-007",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 00",
+   "front": "Custo histórico × valor atual",
+   "back": "O valor atual tem três formas: valor justo, valor em uso (ou de cumprimento) e custo corrente.\nO custo histórico parte do preço da transação e não é atualizado por mudança de valor, salvo perda por redução ao valor recuperável ou passivo oneroso.",
+   "sources": [
+    "Contabilidade Aula 15 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-15"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-008",
+   "conceptId": "ref-ctbga-05-18-20261223-008",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Princípios",
+   "front": "Venda em dezembro, recebida em janeiro: em que mês fica a receita pela competência?",
+   "back": "Em dezembro, quando o fato ocorreu. O recebimento só afeta o caixa.",
+   "sources": [
+    "Contabilidade Aula 16 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-16"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-009",
+   "conceptId": "ref-ctbga-05-18-20261223-009",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Princípios",
+   "front": "Pelo princípio da entidade, o patrimônio do sócio não se confunde com o da empresa.",
+   "back": "É a autonomia patrimonial. Despesa pessoal do sócio paga pela empresa não é despesa dela.",
+   "sources": [
+    "Contabilidade Aula 16 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-16"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-010",
+   "conceptId": "ref-ctbga-05-18-20261223-010",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Princípios",
+   "front": "Entre duas estimativas igualmente válidas, qual a prudência manda escolher?",
+   "back": "A de menor valor para o ativo e a de maior valor para o passivo. Isso não autoriza criar reserva oculta nem subavaliar de propósito.",
+   "sources": [
+    "Contabilidade Aula 16 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-16"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-011",
+   "conceptId": "ref-ctbga-05-18-20261223-011",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Lei 6.404",
+   "front": "Erro de exercício anterior × mudança de estimativa",
+   "back": "O erro volta ao passado. A estimativa olha para a frente.",
+   "sources": [
+    "Contabilidade Aula 17 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-17"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Erro de exercício anterior",
+    "b": "Mudança de estimativa",
+    "rows": [
+     [
+      "Efeito",
+      "retrospectivo",
+      "prospectivo"
+     ],
+     [
+      "Onde",
+      "ajuste em lucros acumulados",
+      "resultado do período e dos futuros"
+     ],
+     [
+      "Exemplo",
+      "despesa esquecida no ano passado",
+      "nova vida útil da máquina"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-012",
+   "conceptId": "ref-ctbga-05-18-20261223-012",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Lei 6.404",
+   "front": "Quando ativos e passivos são ajustados a valor presente?",
+   "back": "• De longo prazo: sempre.\n• De curto prazo: só quando o efeito for relevante.",
+   "sources": [
+    "Contabilidade Aula 17 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-17"
+   ],
+   "law": "Lei 6.404, arts. 183, VIII, e 184, III"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-013",
+   "conceptId": "ref-ctbga-05-18-20261223-013",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Lei 6.404",
+   "front": "Estoque final superavaliado: qual o efeito no CMV, no lucro e no PL?",
+   "back": "CMV menor, lucro maior e PL maior.\nCMV = estoque inicial + compras − estoque final. Se o final sobe, o CMV cai.",
+   "sources": [
+    "Contabilidade Aula 17 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-17"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-014",
+   "conceptId": "ref-ctbga-05-18-20261223-014",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Lei 6.404",
+   "front": "Estoque final subavaliado em 10.000 neste ano. Qual o efeito no lucro do ano seguinte?",
+   "back": "O lucro do ano seguinte fica 10.000 maior, sem contar tributos. O estoque inicial menor reduz o CMV. Os dois erros se compensam ao fim do segundo ano.",
+   "sources": [
+    "Contabilidade Aula 17 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-17"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-015",
+   "conceptId": "ref-ctbga-05-18-20261223-015",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Operações com mercadorias",
+   "front": "Mercadoria comprada por 50.000 com ICMS recuperável de 18% incluso e frete de 2.000 sem crédito. Custo do estoque?",
+   "back": "43.000.\n50.000 − 9.000 de ICMS + 2.000 de frete.",
+   "sources": [
+    "Contabilidade Aula 07 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-07"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-016",
+   "conceptId": "ref-ctbga-05-18-20261223-016",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Operações com mercadorias",
+   "front": "EI 30.000; compras líquidas 90.000; EF 25.000; vendas líquidas 140.000. Lucro bruto?",
+   "back": "45.000.\nCMV = 30.000 + 90.000 − 25.000 = 95.000.\n140.000 − 95.000 = 45.000.",
+   "sources": [
+    "Contabilidade Aula 07 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-07"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-017",
+   "conceptId": "ref-ctbga-05-18-20261223-017",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Operações com mercadorias",
+   "front": "Desconto comercial × desconto financeiro obtido na compra",
+   "back": "O momento define.",
+   "sources": [
+    "Contabilidade Aula 07 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-07"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Comercial",
+    "b": "Financeiro",
+    "rows": [
+     [
+      "Quando",
+      "na negociação, na nota",
+      "ao pagar antecipado"
+     ],
+     [
+      "Efeito",
+      "reduz o custo do estoque",
+      "receita financeira"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-018",
+   "conceptId": "ref-ctbga-05-18-20261223-018",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Operações com mercadorias",
+   "front": "O frete pago na venda de mercadorias é despesa de vendas, e não custo do estoque.",
+   "back": "O frete que entra no custo do estoque é o da compra.",
+   "sources": [
+    "Contabilidade Aula 07 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-07"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-019",
+   "conceptId": "ref-ctbga-05-18-20261223-019",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Controle de estoques",
+   "front": "Com preços em alta, qual método dá maior lucro: PEPS ou custo médio?",
+   "back": "PEPS. As unidades antigas, mais baratas, saem primeiro: CMV menor, lucro maior e estoque final maior.",
+   "sources": [
+    "Contabilidade Aula 14 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-14"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-020",
+   "conceptId": "ref-ctbga-05-18-20261223-020",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Controle de estoques",
+   "front": "Compra 10 un. a 20 e depois 10 un. a 24; vende 12. Qual o CMV pelo PEPS e pela média?",
+   "back": "PEPS: 10 × 20 + 2 × 24 = 248.\nMédia: custo unitário de 22, então 12 × 22 = 264.",
+   "sources": [
+    "Contabilidade Aula 14 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-14"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-021",
+   "conceptId": "ref-ctbga-05-18-20261223-021",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Controle de estoques",
+   "front": "O UEPS é aceito pelo CPC 16.",
+   "back": "O CPC aceita PEPS e custo médio ponderado, além da identificação específica para itens não intercambiáveis.",
+   "sources": [
+    "Contabilidade Aula 14 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-14"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-022",
+   "conceptId": "ref-ctbga-05-18-20261223-022",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 16",
+   "front": "Custo 100; preço de venda estimado 115; gastos para concluir 8; despesa de venda 12. Por quanto fica o estoque?",
+   "back": "95.\nVRL = 115 − 8 − 12 = 95. Vale o menor entre custo e VRL, com perda de 5.",
+   "sources": [
+    "Contabilidade Aula 18 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-18"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-023",
+   "conceptId": "ref-ctbga-05-18-20261223-023",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 16",
+   "front": "A redução do estoque ao VRL pode ser revertida?",
+   "back": "Pode, se as circunstâncias mudarem, até o limite da redução original. A reversão diminui o CMV do período.",
+   "sources": [
+    "Contabilidade Aula 18 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-18"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-024",
+   "conceptId": "ref-ctbga-05-18-20261223-024",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 16",
+   "front": "O que não entra no custo do estoque e vira despesa?",
+   "back": "• Perdas anormais\n• Armazenagem, salvo se necessária à produção\n• Despesas administrativas sem relação com o estoque\n• Despesas de venda",
+   "sources": [
+    "Contabilidade Aula 18 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-18"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-025",
+   "conceptId": "ref-ctbga-05-18-20261223-025",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 16",
+   "front": "Compra de 200 un. a 10, com ICMS recuperável de 12% incluso, frete de 100; 10 un. se perdem em acidente. Custo unitário?",
+   "back": "R$ 9,30.\n(2.000 − 240 + 100) ÷ 200. As 10 perdidas viram despesa de R$ 93 e não encarecem as demais.",
+   "sources": [
+    "Contabilidade Aula 18 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-18"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-026",
+   "conceptId": "ref-ctbga-05-18-20261223-026",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Balanço patrimonial",
+   "front": "Adiantamento a diretor, fora do negócio da empresa, a receber em 3 meses: qual grupo?",
+   "back": "Realizável a longo prazo. Crédito não operacional com diretores, acionistas, coligadas e controladas vai para lá em qualquer prazo.",
+   "sources": [
+    "Contabilidade Aula 05 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "law": "Lei 6.404, art. 179, II"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-027",
+   "conceptId": "ref-ctbga-05-18-20261223-027",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Balanço patrimonial",
+   "front": "Venda normal de mercadoria a uma controlada, a receber em 60 dias, fica no ativo circulante.",
+   "back": "É operação usual do negócio, então segue o prazo. Só o crédito não operacional vai para o realizável a longo prazo em qualquer prazo.",
+   "sources": [
+    "Contabilidade Aula 05 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-028",
+   "conceptId": "ref-ctbga-05-18-20261223-028",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Balanço patrimonial",
+   "front": "Quais são os quatro subgrupos do ativo não circulante?",
+   "back": "• Realizável a longo prazo\n• Investimentos\n• Imobilizado\n• Intangível",
+   "sources": [
+    "Contabilidade Aula 05 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-05"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-029",
+   "conceptId": "ref-ctbga-05-18-20261223-029",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Balanço patrimonial",
+   "front": "Imóvel mantido para aluguel × imóvel usado na operação: onde fica cada um?",
+   "back": "• Para aluguel ou valorização: investimentos (propriedade para investimento).\n• Usado na operação: imobilizado.",
+   "sources": [
+    "Contabilidade Aula 05 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-05"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-030",
+   "conceptId": "ref-ctbga-05-18-20261223-030",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Balanço patrimonial",
+   "front": "Quais contas formam o patrimônio líquido na Lei 6.404?",
+   "back": "• Capital social\n• Reservas de capital\n• Ajustes de avaliação patrimonial\n• Reservas de lucros\n• Ações em tesouraria (redutora)\n• Prejuízos acumulados (redutora)",
+   "sources": [
+    "Contabilidade Aula 05 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-05"
+   ],
+   "law": "Lei 6.404, art. 178, §2º, III"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-031",
+   "conceptId": "ref-ctbga-05-18-20261223-031",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE",
+   "front": "A perda estimada com clientes reduz o lucro bruto.",
+   "back": "É despesa de vendas, depois do lucro bruto. O lucro bruto é receita líquida menos CMV.",
+   "sources": [
+    "Contabilidade Aula 06 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-06"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-032",
+   "conceptId": "ref-ctbga-05-18-20261223-032",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE",
+   "front": "Receita bruta 200; devoluções 10; ICMS sobre vendas 34; CMV 90; comissões 8. Receita líquida e lucro bruto?",
+   "back": "Receita líquida: 200 − 10 − 34 = 156.\nLucro bruto: 156 − 90 = 66.\nComissão é despesa de vendas e não entra.",
+   "sources": [
+    "Contabilidade Aula 06 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-06"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-033",
+   "conceptId": "ref-ctbga-05-18-20261223-033",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE",
+   "front": "Seguro anual de 12.000 pago em 1º de outubro. Qual a despesa do ano e onde fica o resto?",
+   "back": "Despesa de 3.000 (3 meses). Os 9.000 restantes são despesa antecipada, no ativo circulante.",
+   "sources": [
+    "Contabilidade Aula 06 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-06"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-034",
+   "conceptId": "ref-ctbga-05-18-20261223-034",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE",
+   "front": "Material de consumo: saldo contábil 5.000; contagem física 1.900. Lançamento de ajuste?",
+   "back": "D Despesa com material 3.100\nC Material de consumo 3.100\nO que não está mais na prateleira foi consumido.",
+   "sources": [
+    "Contabilidade Aula 06 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-06"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-035",
+   "conceptId": "ref-ctbga-05-18-20261223-035",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DRE",
+   "front": "Qual é a ordem das linhas finais da DRE, depois do resultado antes dos tributos?",
+   "back": "1) Imposto de renda e contribuição social. 2) Participações de debêntures, empregados, administradores e partes beneficiárias. 3) Lucro líquido.",
+   "sources": [
+    "Contabilidade Aula 06 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-06"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-036",
+   "conceptId": "ref-ctbga-05-18-20261223-036",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Dividendos e reservas",
+   "front": "LL 500.000; capital 1.000.000; reserva legal atual 180.000. Quanto vai para a reserva legal?",
+   "back": "20.000.\n5% do lucro daria 25.000, mas o teto é 20% do capital (200.000), e já há 180.000.",
+   "sources": [
+    "Contabilidade Aula 08 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-08"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-037",
+   "conceptId": "ref-ctbga-05-18-20261223-037",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Dividendos e reservas",
+   "front": "LL 300.000; prejuízo acumulado 50.000; contingência 30.000; estatuto omisso; sem limite na legal. Dividendo obrigatório?",
+   "back": "103.750.\nBase: 300.000 − 50.000 = 250.000.\nReserva legal: 12.500.\nLucro ajustado: 250.000 − 12.500 − 30.000 = 207.500.\nMetade disso.",
+   "sources": [
+    "Contabilidade Aula 08 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-08"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-038",
+   "conceptId": "ref-ctbga-05-18-20261223-038",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Dividendos e reservas",
+   "front": "Reserva legal: limite obrigatório × limite que permite parar",
+   "back": "Os percentuais usam somas diferentes.",
+   "sources": [
+    "Contabilidade Aula 08 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-08"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Limite obrigatório",
+    "b": "Limite facultativo",
+    "rows": [
+     [
+      "Percentual",
+      "20% do capital",
+      "30% do capital"
+     ],
+     [
+      "O que soma",
+      "só a reserva legal",
+      "legal + reservas de capital"
+     ],
+     [
+      "Efeito",
+      "não pode passar",
+      "pode deixar de constituir"
+     ]
+    ]
+   },
+   "law": "Lei 6.404, art. 193"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-039",
+   "conceptId": "ref-ctbga-05-18-20261223-039",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DLPA",
+   "front": "Quais itens a DLPA apresenta?",
+   "back": "• Saldo inicial\n• Ajustes de exercícios anteriores\n• Reversões de reservas\n• Lucro líquido do período\n• Destinações: reservas, dividendos, incorporação ao capital\n• Saldo final",
+   "sources": [
+    "Contabilidade Aula 09 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-09"
+   ],
+   "law": "Lei 6.404, art. 186"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-040",
+   "conceptId": "ref-ctbga-05-18-20261223-040",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DLPA",
+   "front": "A companhia pode incluir a DLPA na DMPL, em vez de publicá-la separada.",
+   "back": "A DMPL é mais ampla: mostra todas as contas do PL.",
+   "sources": [
+    "Contabilidade Aula 09 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-09"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "Lei 6.404, art. 186, §2º"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-041",
+   "conceptId": "ref-ctbga-05-18-20261223-041",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DLPA",
+   "front": "Descobriu-se despesa de 8.000 do ano anterior não registrada por erro. Onde entra a correção?",
+   "back": "Como ajuste de exercícios anteriores, em lucros acumulados. Não passa pela DRE do ano atual.",
+   "sources": [
+    "Contabilidade Aula 09 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-09"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-042",
+   "conceptId": "ref-ctbga-05-18-20261223-042",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DMPL",
+   "front": "Dividendo proposto, lucro do período e aumento de capital com reservas: quais mudam o PL total?",
+   "back": "• Lucro do período: aumenta.\n• Dividendo obrigatório proposto: diminui.\n• Aumento de capital com reservas: não muda, só troca contas.",
+   "sources": [
+    "Contabilidade Aula 10 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-10"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-043",
+   "conceptId": "ref-ctbga-05-18-20261223-043",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DMPL",
+   "front": "Compra de ações da própria empresa altera o total do PL.",
+   "back": "Ações em tesouraria são conta redutora. A compra reduz o PL e o caixa.",
+   "sources": [
+    "Contabilidade Aula 10 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-10"
+   ],
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-044",
+   "conceptId": "ref-ctbga-05-18-20261223-044",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 26",
+   "front": "Quais demonstrações formam o conjunto completo no CPC 26?",
+   "back": "• Balanço patrimonial\n• DRE\n• Resultado abrangente\n• DMPL\n• DFC\n• Notas explicativas\n• DVA, se exigida por lei ou regulador",
+   "sources": [
+    "Contabilidade Aula 11 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-11"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-045",
+   "conceptId": "ref-ctbga-05-18-20261223-045",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "CPC 26",
+   "front": "Resultado do período × outros resultados abrangentes",
+   "back": "Os dois juntos formam o resultado abrangente total.",
+   "sources": [
+    "Contabilidade Aula 11 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-11"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Resultado do período",
+    "b": "Outros resultados abrangentes",
+    "rows": [
+     [
+      "Onde aparece",
+      "DRE",
+      "DRA; acumula no PL"
+     ],
+     [
+      "Exemplos",
+      "receitas, CMV, despesas",
+      "ajuste de conversão, ganhos e perdas atuariais"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-046",
+   "conceptId": "ref-ctbga-05-18-20261223-046",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC",
+   "front": "LL 50.000; depreciação 10.000; ganho na venda de veículo 4.000; clientes +8.000; fornecedores +5.000; dividendos a pagar +6.000. Caixa operacional?",
+   "back": "53.000.\n50.000 + 10.000 − 4.000 − 8.000 + 5.000.\nDividendo a pagar não é operacional.",
+   "sources": [
+    "Contabilidade Aula 12 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-12"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-047",
+   "conceptId": "ref-ctbga-05-18-20261223-047",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC",
+   "front": "No método indireto, o aumento de estoques é somado ao lucro.",
+   "back": "Aumento de ativo operacional consome caixa: subtrai. Aumento de passivo operacional soma.",
+   "sources": [
+    "Contabilidade Aula 12 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-12"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-048",
+   "conceptId": "ref-ctbga-05-18-20261223-048",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC",
+   "front": "Venda de máquina: valor contábil 40.000, vendida à vista por 46.000. Como aparece na DFC indireta?",
+   "back": "• Operacional: subtrai o ganho de 6.000.\n• Investimento: entrada de 46.000.\nO caixa todo da venda é de investimento.",
+   "sources": [
+    "Contabilidade Aula 12 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-12"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-049",
+   "conceptId": "ref-ctbga-05-18-20261223-049",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC",
+   "front": "Vendas de 100.000; clientes passou de 20.000 para 35.000, sem perdas. Quanto foi recebido de clientes?",
+   "back": "85.000.\n20.000 + 100.000 − 35.000. É o raciocínio do método direto.",
+   "sources": [
+    "Contabilidade Aula 12 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-12"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-050",
+   "conceptId": "ref-ctbga-05-18-20261223-050",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DFC",
+   "front": "Quais transações não aparecem na DFC?",
+   "back": "As que não envolvem caixa: compra de imobilizado a prazo ou por arrendamento, conversão de dívida em capital, aumento de capital com bens. Vão para as notas explicativas.",
+   "sources": [
+    "Contabilidade Aula 12 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-12"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-051",
+   "conceptId": "ref-ctbga-05-18-20261223-051",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DVA",
+   "front": "Quais são as etapas para chegar ao valor adicionado a distribuir?",
+   "back": "1) Receitas. 2) Menos insumos adquiridos de terceiros. 3) Menos depreciação e amortização. 4) Mais valor recebido em transferência.",
+   "sources": [
+    "Contabilidade Aula 13 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-13"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-052",
+   "conceptId": "ref-ctbga-05-18-20261223-052",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DVA",
+   "front": "Para quais grupos a DVA distribui o valor adicionado?",
+   "back": "• Pessoal\n• Impostos, taxas e contribuições\n• Capital de terceiros: juros e aluguéis\n• Capital próprio: dividendos, juros sobre capital próprio e lucros retidos",
+   "sources": [
+    "Contabilidade Aula 13 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-13"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-053",
+   "conceptId": "ref-ctbga-05-18-20261223-053",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DVA",
+   "front": "Na DVA, os insumos entram sem os tributos recuperáveis.",
+   "back": "Entram com os tributos incluídos na compra, recuperáveis ou não. É diferente do CMV da DRE.",
+   "sources": [
+    "Contabilidade Aula 13 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-13"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-054",
+   "conceptId": "ref-ctbga-05-18-20261223-054",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DVA",
+   "front": "Receita bruta 900; insumos de terceiros 500 (com tributos); depreciação 40; receita financeira 25. Valor adicionado a distribuir?",
+   "back": "385.\n900 − 500 = 400 bruto.\n400 − 40 = 360 líquido.\n360 + 25 de transferência.",
+   "sources": [
+    "Contabilidade Aula 13 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-13"
+   ]
+  },
+  {
+   "id": "ref-ctbga-05-18-20261223-055",
+   "conceptId": "ref-ctbga-05-18-20261223-055",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "DVA",
+   "front": "Resultado de equivalência patrimonial e receita financeira: onde entram na DVA?",
+   "back": "No valor adicionado recebido em transferência. A riqueza foi gerada por outra entidade.",
+   "sources": [
+    "Contabilidade Aula 13 · resumo de revisão (Estratégia, CPCs e Lei 6.404)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-13"
+   ]
+  }
+ ]
+}

@@ -157,7 +157,7 @@ function backBlocks(text){
   if(m){const last=out[out.length-1];if(last&&last.t==='entry')last.rows.push([m[1],m[2]]);else out.push({t:'entry',rows:[[m[1],m[2]]]});}
   else if(/^Você marcou/.test(x))out.push({t:'outro',text:x});
   else if(/:$/.test(x))out.push({t:'head',text:x});
-  else item(x);
+  else item(x.replace(/^•\s*/,'')); // o marcador já vem da lista
  };
  const lines=t.split(/\n+/).map(x=>x.trim()).filter(Boolean);
  if(lines.length>1)lines.forEach(line);

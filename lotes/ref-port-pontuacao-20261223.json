@@ -1,0 +1,321 @@
+{
+ "schemaVersion": 1,
+ "batchId": "ref-port-pontuacao-20261223",
+ "source": "Reforço PORT Pontuação",
+ "cards": [
+  {
+   "id": "ref-port-pontuacao-20261223-001",
+   "conceptId": "ref-port-pontuacao-20261223-001",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Quais separações a vírgula nunca pode fazer na ordem direta?",
+   "back": "• Sujeito e verbo.\n• Verbo e complemento.\n• Nome e seu complemento ou adjunto adnominal.\nUma intercalação entre eles pede duas vírgulas, não uma.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-002",
+   "conceptId": "ref-port-pontuacao-20261223-002",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "A frase está correta: \"Os candidatos aprovados na primeira fase, farão a prova oral.\"",
+   "back": "A vírgula separa o sujeito (\"Os candidatos aprovados na primeira fase\") do verbo \"farão\". Sujeito longo não autoriza vírgula.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-003",
+   "conceptId": "ref-port-pontuacao-20261223-003",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Adjunto adverbial no início da frase: quando a vírgula é obrigatória e quando é opcional?",
+   "back": "Pela regra mais cobrada:\n• longo (mais de 3 palavras): obrigatória;\n• curto (até 3 palavras): opcional.\nAo final da oração, na ordem direta, é facultativa.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-004",
+   "conceptId": "ref-port-pontuacao-20261223-004",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "A vírgula é facultativa em: \"Ontem, o edital foi publicado.\"",
+   "back": "\"Ontem\" é adjunto adverbial curto deslocado. Com ou sem vírgula, está correto.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-005",
+   "conceptId": "ref-port-pontuacao-20261223-005",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Posso tirar só uma das vírgulas em \"O fiscal, durante a diligência, encontrou os livros\"?",
+   "back": "Não. O adjunto está intercalado. Ou se usam as duas vírgulas, ou nenhuma, se ele for curto. Uma só separa o sujeito do verbo.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-006",
+   "conceptId": "ref-port-pontuacao-20261223-006",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Oração subordinada adverbial antes da principal exige vírgula?",
+   "back": "Sim: \"Quando o prazo terminou, o recurso foi negado.\" Se vier depois da principal, a vírgula é em geral facultativa.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-007",
+   "conceptId": "ref-port-pontuacao-20261223-007",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Oração adjetiva explicativa × restritiva",
+   "back": "Tirar ou pôr vírgula muda o sentido.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "type": "par",
+   "table": {
+    "a": "Explicativa",
+    "b": "Restritiva",
+    "rows": [
+     [
+      "Vírgula",
+      "com",
+      "sem"
+     ],
+     [
+      "Sentido",
+      "vale para todos",
+      "vale só para parte"
+     ],
+     [
+      "Exemplo",
+      "Os servidores, que são efetivos, votaram.",
+      "Os servidores que são efetivos votaram."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-008",
+   "conceptId": "ref-port-pontuacao-20261223-008",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Retirar as vírgulas de \"Os auditores, que participaram do curso, foram promovidos\" mantém a correção, mas muda o sentido.",
+   "back": "Com vírgulas, todos participaram e foram promovidos. Sem elas, só os que participaram foram promovidos.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-009",
+   "conceptId": "ref-port-pontuacao-20261223-009",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Aposto explicativo × especificativo: qual leva vírgula?",
+   "back": "• Explicativo leva: \"Brasília, capital do País, sedia o tribunal.\"\n• Especificativo não leva: \"O poeta Drummond nasceu em Itabira.\"",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-010",
+   "conceptId": "ref-port-pontuacao-20261223-010",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "O vocativo sempre deve ser isolado por vírgula.",
+   "back": "Exemplo: \"Senhores, a sessão está aberta.\" No meio da frase, vai entre duas vírgulas.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-011",
+   "conceptId": "ref-port-pontuacao-20261223-011",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "O que a vírgula indica em \"Ana estuda Direito; Paulo, Economia\"?",
+   "back": "A omissão do verbo \"estuda\", já dito antes. É a vírgula da elipse (zeugma).",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-012",
+   "conceptId": "ref-port-pontuacao-20261223-012",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Quando cabe vírgula antes do \"e\"?",
+   "back": "• Sujeitos diferentes: \"O juiz decidiu, e o réu recorreu.\"\n• Sentido de \"mas\": \"Estudou, e não passou.\"\n• Repetição: \"E ri, e chora, e canta.\"\nNa simples adição com o mesmo sujeito, não use.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-013",
+   "conceptId": "ref-port-pontuacao-20261223-013",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Conjunção adversativa no meio da oração: como pontuar?",
+   "back": "Entre vírgulas: \"O prazo, porém, foi prorrogado.\" No início da oração, a vírgula vem antes de \"mas\": \"Tentou, mas não conseguiu.\"",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-014",
+   "conceptId": "ref-port-pontuacao-20261223-014",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Em que casos usar ponto e vírgula?",
+   "back": "• Separar itens de enumeração, sobretudo se já têm vírgula interna.\n• Separar orações coordenadas longas.\n• Antes de conjunção adversativa ou conclusiva: \"Passou; logo, parou o curso.\"",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Ponto e vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-015",
+   "conceptId": "ref-port-pontuacao-20261223-015",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "O ponto e vírgula pode separar a oração subordinada da sua principal.",
+   "back": "Ele separa termos ou orações de mesmo valor, como as coordenadas. Entre subordinada e principal, usa-se vírgula.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Ponto e vírgula"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-016",
+   "conceptId": "ref-port-pontuacao-20261223-016",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Para que servem os dois-pontos?",
+   "back": "• Introduzir citação ou fala.\n• Introduzir enumeração.\n• Introduzir explicação ou aposto: \"Só quero uma coisa: justiça.\"",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Outros sinais"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-017",
+   "conceptId": "ref-port-pontuacao-20261223-017",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Os travessões de um termo explicativo intercalado podem ser trocados por vírgulas ou parênteses?",
+   "back": "Em regra, sim, com correção e sentido preservados. A troca vale para o par inteiro. Cuidado se já houver vírgulas dentro do trecho.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Outros sinais"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-018",
+   "conceptId": "ref-port-pontuacao-20261223-018",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Quais são os usos mais cobrados das aspas?",
+   "back": "• Citação\n• Ironia\n• Estrangeirismo, neologismo ou gíria\n• Destaque de um termo usado em sentido especial\nO contexto decide qual é.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Outros sinais"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-019",
+   "conceptId": "ref-port-pontuacao-20261223-019",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Trocar um ponto-final por vírgula entre duas orações completas é sempre correto.",
+   "back": "É preciso ver a relação entre elas. Muitas vezes a troca exige conjunção, ponto e vírgula ou dois-pontos, além de ajustar a letra maiúscula.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Outros sinais"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "ref-port-pontuacao-20261223-020",
+   "conceptId": "ref-port-pontuacao-20261223-020",
+   "subject": "Português",
+   "topic": "Pontuação",
+   "front": "Qual roteiro usar quando a questão pergunta se a vírgula pode ser retirada?",
+   "back": "1) Ache o sujeito, o verbo e o complemento. 2) Veja o que a vírgula isola. 3) Confira se ela faz par com outra. 4) Julgue separadamente a correção e o sentido.",
+   "sources": [
+    "Bizus do Guruja (PORT-BASE), Pontuação · Roteiro de prova"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar"
+  }
+ ]
+}

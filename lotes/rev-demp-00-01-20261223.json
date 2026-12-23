@@ -1,0 +1,845 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-demp-00-01-20261223",
+ "source": "Revisão DEMP Aulas 00 e 01, meta 35",
+ "cards": [
+  {
+   "id": "rev-demp-00-01-20261223-001",
+   "conceptId": "rev-demp-00-01-20261223-001",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário",
+   "front": "Quais elementos caracterizam o empresário no art. 966?",
+   "back": "• Profissionalismo (habitualidade)\n• Atividade econômica\n• Organização dos fatores de produção\n• Produção ou circulação de bens ou de serviços",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 966"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-002",
+   "conceptId": "rev-demp-00-01-20261223-002",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário",
+   "front": "Empresa × empresário × estabelecimento",
+   "back": "• Empresa: a atividade econômica.\n• Empresário: quem exerce a empresa.\n• Estabelecimento: o conjunto de bens usado para exercê-la.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ]
+  },
+  {
+   "id": "rev-demp-00-01-20261223-003",
+   "conceptId": "rev-demp-00-01-20261223-003",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário",
+   "front": "O sócio de uma sociedade empresária é, por isso, empresário.",
+   "back": "Empresário é a própria sociedade, pessoa jurídica, ou o empresário individual, pessoa física. O sócio não é empresário só por ser sócio.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-004",
+   "conceptId": "rev-demp-00-01-20261223-004",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário",
+   "front": "Médico que atende sozinho com uma secretária é empresário?",
+   "back": "Não. Profissão intelectual, científica, literária ou artística não é empresarial, mesmo com auxiliares. Seria se o exercício da profissão fosse elemento de empresa, como em um hospital organizado.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 966, parágrafo único"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-005",
+   "conceptId": "rev-demp-00-01-20261223-005",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário",
+   "front": "O empresário individual responde pelas dívidas da empresa só com os bens usados na atividade.",
+   "back": "Ele é pessoa física e responde de forma ilimitada. Ter CNPJ não cria pessoa jurídica nem separa o patrimônio.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-006",
+   "conceptId": "rev-demp-00-01-20261223-006",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "Quais são os dois requisitos para exercer a atividade de empresário?",
+   "back": "• Pleno gozo da capacidade civil.\n• Não ser legalmente impedido.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 972"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-007",
+   "conceptId": "rev-demp-00-01-20261223-007",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "Pessoa legalmente impedida que exerce empresa responde pelas obrigações que contrair.",
+   "back": "O impedimento não pode servir de desculpa contra os credores.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CC, art. 973"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-008",
+   "conceptId": "rev-demp-00-01-20261223-008",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "O incapaz pode iniciar uma empresa individual se estiver assistido.",
+   "back": "Não pode iniciar. Pode continuar a empresa que ele exercia quando capaz, ou que era dos pais ou do autor da herança.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CC, art. 974"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-009",
+   "conceptId": "rev-demp-00-01-20261223-009",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "O que o incapaz precisa para continuar a empresa?",
+   "back": "• Representante ou assistente.\n• Autorização judicial prévia, por alvará, após exame dos riscos e da conveniência.\nO juiz pode revogar a autorização, sem prejuízo dos direitos de terceiros.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 974, §1º"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-010",
+   "conceptId": "rev-demp-00-01-20261223-010",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "Quais bens do incapaz ficam protegidos quando ele continua a empresa?",
+   "back": "Os que ele já possuía na sucessão ou na interdição, desde que estranhos ao acervo da empresa. Isso deve constar do alvará.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 974, §2º"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-011",
+   "conceptId": "rev-demp-00-01-20261223-011",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "E se o representante do incapaz for impedido de ser empresário?",
+   "back": "Ele nomeia um ou mais gerentes, com aprovação do juiz. Mesmo assim, continua responsável pelos atos desses gerentes.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 975"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-012",
+   "conceptId": "rev-demp-00-01-20261223-012",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "Quais requisitos a Junta exige para registrar sociedade com sócio incapaz?",
+   "back": "• Ele não pode exercer a administração.\n• Capital social totalmente integralizado.\n• Relativamente incapaz assistido e absolutamente incapaz representado.\nOs três são cumulativos.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 974, §3º"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-013",
+   "conceptId": "rev-demp-00-01-20261223-013",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário casado",
+   "front": "Em quais regimes de bens os cônjuges não podem ser sócios entre si?",
+   "back": "• Comunhão universal.\n• Separação obrigatória.\nNesses regimes, também não podem ser sócios juntos com terceiros.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 977"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-014",
+   "conceptId": "rev-demp-00-01-20261223-014",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário casado",
+   "front": "O empresário casado pode vender imóvel da empresa sem autorização do cônjuge, em qualquer regime de bens.",
+   "back": "Vale para alienar e para gravar de ônus real os imóveis do patrimônio da empresa.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CC, art. 978"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-015",
+   "conceptId": "rev-demp-00-01-20261223-015",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "A inscrição na Junta Comercial é o que caracteriza alguém como empresário.",
+   "back": "O que caracteriza é exercer a atividade do art. 966. A inscrição é obrigatória antes do início e dá regularidade.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CC, art. 967"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-016",
+   "conceptId": "rev-demp-00-01-20261223-016",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "Filial em outro Estado: o que registrar e onde?",
+   "back": "• Inscrever a filial na Junta do Estado dela, com prova da inscrição originária.\n• Averbar na Junta da sede.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 969"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-017",
+   "conceptId": "rev-demp-00-01-20261223-017",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "Qual é o efeito da inscrição para o produtor rural?",
+   "back": "A inscrição é facultativa. Se ele se inscreve, fica equiparado ao empresário. Sem ela, não é empresário.\nAqui, ao contrário da regra geral, o registro muda a condição.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, art. 971"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-018",
+   "conceptId": "rev-demp-00-01-20261223-018",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "Quem é o pequeno empresário do Código Civil e de que ele é dispensado?",
+   "back": "Empresário individual, caracterizado como microempresa, com receita bruta anual de até R$ 81 mil. É dispensado do sistema de contabilidade e do balanço anual.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, arts. 970 e 1.179, §2º; LC 123/2006, art. 68"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-019",
+   "conceptId": "rev-demp-00-01-20261223-019",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "O que é estabelecimento?",
+   "back": "Complexo de bens, materiais e imateriais, organizado para o exercício da empresa. A doutrina majoritária o trata como universalidade de fato. Não se confunde com o local, que pode ser físico ou virtual.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.142"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-020",
+   "conceptId": "rev-demp-00-01-20261223-020",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "O que é trespasse e quando ele vale contra terceiros?",
+   "back": "É a alienação do estabelecimento.\nVale contra terceiros depois de averbado na Junta Comercial e publicado na imprensa oficial. O mesmo vale para usufruto e arrendamento.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.144"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-021",
+   "conceptId": "rev-demp-00-01-20261223-021",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Se o vendedor do estabelecimento ficar sem bens para pagar o passivo, a venda é eficaz?",
+   "back": "Só se ele pagar todos os credores ou obtiver o consentimento deles, expresso ou tácito, em 30 dias da notificação.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.145"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-022",
+   "conceptId": "rev-demp-00-01-20261223-022",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Quem compra o estabelecimento responde por quais dívidas anteriores?",
+   "back": "Pelas regularmente contabilizadas. O vendedor continua solidário por 1 ano:\n• dívidas vencidas: contado da publicação;\n• dívidas a vencer: contado do vencimento.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.146"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-023",
+   "conceptId": "rev-demp-00-01-20261223-023",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "A regra do Código Civil sobre dívidas no trespasse vale também para as tributárias e trabalhistas.",
+   "back": "Essas seguem regras próprias: art. 133 do CTN e art. 448 da CLT. Quem compra na falência, em regra, não assume as dívidas do falido.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-024",
+   "conceptId": "rev-demp-00-01-20261223-024",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Por quanto tempo o vendedor não pode concorrer com o comprador?",
+   "back": "• Trespasse: 5 anos após a transferência.\n• Usufruto e arrendamento: durante o prazo do contrato.\nAutorização expressa pode liberar.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.147"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-025",
+   "conceptId": "rev-demp-00-01-20261223-025",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "No trespasse, o que acontece com os contratos de exploração do estabelecimento?",
+   "back": "Passam ao comprador, salvo os de caráter pessoal ou acordo em contrário. O terceiro pode rescindir em 90 dias da publicação, se houver justa causa.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.148"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-026",
+   "conceptId": "rev-demp-00-01-20261223-026",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Devedor que paga de boa-fé ao antigo dono do estabelecimento fica exonerado, mesmo depois da publicação do trespasse.",
+   "back": "A cessão dos créditos produz efeito desde a publicação, mas a boa-fé de quem pagou ao cedente é protegida.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CC, art. 1.149"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-027",
+   "conceptId": "rev-demp-00-01-20261223-027",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro",
+   "front": "Junta Comercial × Registro Civil das Pessoas Jurídicas: quem vai para cada um?",
+   "back": "• Junta: empresário e sociedade empresária.\n• Registro Civil das Pessoas Jurídicas: sociedade simples.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.150"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-028",
+   "conceptId": "rev-demp-00-01-20261223-028",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro",
+   "front": "Qual é o prazo para levar o ato a registro e o que ocorre se atrasar?",
+   "back": "30 dias da lavratura. Depois disso, o registro só produz efeito a partir da concessão, e o responsável pela demora responde por perdas e danos.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.151"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-029",
+   "conceptId": "rev-demp-00-01-20261223-029",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro",
+   "front": "Ato ainda não registrado pode ser oposto a terceiro que comprovadamente o conhecia.",
+   "back": "A regra é não poder opor antes do registro. A prova do conhecimento é a exceção.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CC, art. 1.154"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-030",
+   "conceptId": "rev-demp-00-01-20261223-030",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "Firma × denominação",
+   "back": "A firma usa nome civil. A denominação pode usar qualquer expressão.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Firma",
+    "b": "Denominação",
+    "rows": [
+     [
+      "Base",
+      "nome civil do empresário ou de sócio",
+      "expressão livre, com o objeto social"
+     ],
+     [
+      "Quem usa",
+      "empresário individual; sociedade com sócio de responsabilidade ilimitada",
+      "sociedade anônima e cooperativa"
+     ],
+     [
+      "Podem escolher",
+      "limitada e comandita por ações",
+      "limitada e comandita por ações"
+     ]
+    ]
+   },
+   "law": "CC, arts. 1.155 a 1.161"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-031",
+   "conceptId": "rev-demp-00-01-20261223-031",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "A sociedade anônima pode adotar firma social.",
+   "back": "Só denominação, com \"sociedade anônima\" ou \"companhia\". Pode conter o nome de fundador ou de quem ajudou no êxito da empresa.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CC, art. 1.160"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-032",
+   "conceptId": "rev-demp-00-01-20261223-032",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "O que acontece se o administrador omitir a palavra \"limitada\" no nome?",
+   "back": "Os administradores que usarem o nome assim respondem de forma solidária e ilimitada.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.158, §3º"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-033",
+   "conceptId": "rev-demp-00-01-20261223-033",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "O nome empresarial pode ser vendido?",
+   "back": "Não. Mas quem compra o estabelecimento pode, se o contrato permitir, usar o nome do vendedor precedido do seu, com a qualificação de sucessor.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.164"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-034",
+   "conceptId": "rev-demp-00-01-20261223-034",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "A inscrição do nome na Junta garante exclusividade em todo o País.",
+   "back": "Garante no respectivo Estado. A proteção nacional depende de registro na forma de lei especial.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CC, art. 1.166"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-035",
+   "conceptId": "rev-demp-00-01-20261223-035",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "Qual sociedade não pode ter firma nem denominação?",
+   "back": "A sociedade em conta de participação.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.162"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-036",
+   "conceptId": "rev-demp-00-01-20261223-036",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Prepostos",
+   "front": "Preposto agiu com culpa ou com dolo: quem responde?",
+   "back": "• Culpa: ele responde pessoalmente perante o preponente.\n• Dolo: responde perante terceiros, solidariamente com o preponente.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.177, parágrafo único"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-037",
+   "conceptId": "rev-demp-00-01-20261223-037",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Prepostos",
+   "front": "Atos do preposto dentro e fora do estabelecimento: quando obrigam o preponente?",
+   "back": "• Dentro: sempre que relativos à atividade da empresa, mesmo sem autorização escrita.\n• Fora: só nos limites dos poderes dados por escrito.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.178"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-038",
+   "conceptId": "rev-demp-00-01-20261223-038",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Prepostos",
+   "front": "O preposto pode se fazer substituir por outra pessoa sem autorização escrita.",
+   "back": "Se fizer isso, responde pessoalmente pelos atos do substituto. Também não pode concorrer com o preponente sem autorização expressa.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Errado",
+   "law": "CC, arts. 1.169 e 1.170"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-039",
+   "conceptId": "rev-demp-00-01-20261223-039",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Prepostos",
+   "front": "Havendo dois gerentes e nada estipulado, os poderes deles são solidários.",
+   "back": "É a regra na falta de estipulação diversa. O gerente é o preposto permanente e pode estar em juízo pelo preponente nas obrigações da função.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CC, arts. 1.172 a 1.176"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-040",
+   "conceptId": "rev-demp-00-01-20261223-040",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "Qual livro é indispensável a todo empresário e como ele é escriturado?",
+   "back": "O Diário, com lançamento dia a dia. Admite escrituração resumida, com totais de até 30 dias, se houver livros auxiliares autenticados. Pode ser substituído por fichas.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, arts. 1.180 e 1.184"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-041",
+   "conceptId": "rev-demp-00-01-20261223-041",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "Em quais casos o juiz pode ordenar a exibição integral dos livros, segundo o Código Civil?",
+   "back": "• Sucessão\n• Comunhão ou sociedade\n• Administração ou gestão à conta de outrem\n• Falência\nA exibição parcial pode ser ordenada até de ofício.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.191; CPC, art. 421"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-042",
+   "conceptId": "rev-demp-00-01-20261223-042",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "O sigilo dos livros empresariais não impede o exame pela fiscalização tributária.",
+   "back": "As restrições não se aplicam às autoridades fazendárias na fiscalização do pagamento de impostos, nos termos das leis especiais.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "ce",
+   "answer": "Certo",
+   "law": "CC, art. 1.193"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-043",
+   "conceptId": "rev-demp-00-01-20261223-043",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "Os livros provam contra ou a favor do empresário?",
+   "back": "• Contra: sempre, mas ele pode provar que o lançamento não corresponde à verdade.\n• A favor: se escriturados sem vício e confirmados por outros elementos.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 226; CPC, arts. 417 e 418"
+  },
+  {
+   "id": "rev-demp-00-01-20261223-044",
+   "conceptId": "rev-demp-00-01-20261223-044",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "Até quando o empresário deve guardar a escrituração?",
+   "back": "Enquanto não ocorrer prescrição ou decadência dos atos nela registrados.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "law": "CC, art. 1.194"
+  }
+ ]
+}
