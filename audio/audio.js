@@ -114,7 +114,7 @@ $('#p-seek').oninput=e=>{seeking=true;$('#p-cur').textContent=fmt(e.target.value
 $('#p-open').onclick=()=>{const f=$('#p-full');f.hidden=!f.hidden;$('#p-open').setAttribute('aria-expanded',!f.hidden);};
 $('#p-mark').onclick=()=>{const k=mk();if(!k)return;if(S.marks[k])delete S.marks[k];else{const p=par(ci);S.marks[k]={...p,t:T.id,de:`${IDX.materias[T.mat]} · ${T.title}`,em:Date.now()};}save();marcaBtn();$('#nmark').textContent=Object.keys(S.marks).length||'';if(S.kind==='revisar')render();};
 $('#p-again').onclick=()=>{const p=par(ci);if(p){au.currentTime=p.s;play();}};
-$('#p-speed').onclick=()=>{const V=[1,1.15,1.3,1.5,1.75,.85];S.speed=V[(V.indexOf(S.speed)+1)%V.length];au.playbackRate=au.defaultPlaybackRate=S.speed;save();vel();};
+$('#p-speed').onclick=()=>{const V=[1,1.25,1.5,1.75,2,.85];S.speed=V[(V.indexOf(S.speed)+1)%V.length];au.playbackRate=au.defaultPlaybackRate=S.speed;save();vel();};
 document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{S.kind=b.dataset.kind;save();render();});
 $('#mat').onchange=e=>{S.mat=e.target.value;save();render();};
 $('#dl-list').onclick=async()=>{
