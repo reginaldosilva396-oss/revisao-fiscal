@@ -1,0 +1,41 @@
+# O modelo clássico|ECOFP|Aula 12
+Uma única ideia sustenta o modelo clássico: quem decide quanto a economia produz é a capacidade de produzir. Trabalhadores, máquinas e tecnologia. A vontade de comprar só mexe nos preços.
+
+Toda vez que você ouvir a palavra demanda, pense em compras. Demanda agregada são todas as compras da economia. Oferta agregada é toda a produção.
+
+Por que as compras não mudam a produção? Porque preços e salários são flexíveis. Sobrou mercadoria? O preço cai até vender. Sobrou trabalhador? O salário cai até ser contratado. Nada fica encalhado. A economia vive no pleno emprego.
+
+P: Salários rígidos por causa dos sindicatos. Isso é hipótese do modelo clássico?
+R: Não. No clássico, preços e salários são totalmente flexíveis. A rigidez é uma ideia keynesiana.
+
+Então não existe desemprego? Existe o voluntário, de quem não aceita o salário de mercado, e o friccional, de quem está trocando de emprego. O que não existe é desemprego involuntário.
+
+Como a empresa decide quantos contratar? Pense numa padaria com um forno só. O segundo padeiro acrescenta oitenta pães. O terceiro, sessenta. O quarto, quarenta. Eles disputam o mesmo forno, então cada um acrescenta menos. Se o salário equivale a cinquenta pães, vale contratar o terceiro, mas não o quarto. A regra: contrate até a produtividade do último igualar o salário real.
+
+Salário real é o que o salário compra. Se o salário dobra e o preço do pão também dobra, nada mudou.
+
+Agora, a lei de Say: a oferta cria a sua própria demanda. Parece estranho, mas siga o dinheiro. Produzir cem reais gera cem reais de renda para alguém. Uma parte dessa renda é consumida. A outra é poupada e, por meio do crédito, vira investimento. Tudo volta a ser gasto. Logo, não há crise por falta de compradores.
+
+P: E a parte da renda que é poupada? Ela não some da economia?
+R: Para os clássicos, não. A poupança é emprestada e vira investimento. Os juros fazem os dois se igualarem.
+
+Isso leva aos juros, o ponto que mais cai. No clássico, os juros nascem do encontro entre quem poupa e quem investe. Juros altos aumentam a poupança e reduzem o investimento.
+
+P: Juros determinados pela oferta e pela demanda de moeda. Qual é o modelo?
+R: Keynesiano. No clássico, é poupança com investimento.
+
+A curva de oferta agregada é vertical, porque a produção está travada na capacidade. Em linguagem de prova: é perfeitamente inelástica em relação ao nível de preços. Cuidado, porque infinitamente elástica é o oposto: é a horizontal.
+
+P: No modelo clássico, a demanda agregada aumentou. O que acontece com o produto e com os preços?
+R: O produto fica igual, e os preços sobem.
+
+E a moeda? Ela é neutra. Se a quantidade de moeda dobra, e a velocidade e o produto não mudam, os preços dobram. Mais dinheiro, mesma quantidade de pães. A separação entre o lado real e o lado monetário se chama dicotomia clássica.
+
+E o gasto do governo? Para gastar mais, ele toma emprestado e disputa a poupança com as empresas. Os juros sobem, e o investimento privado cai no mesmo valor. O bolo não cresce. Só muda quem come. É o crowding out total.
+
+P: No modelo clássico, a política fiscal expansionista aumenta o produto pelo menos no curto prazo?
+R: Não. Nem no curto prazo. O gasto público só toma o lugar do gasto privado.
+
+Uma palavra sobre Adam Smith. Dividir o trabalho aumenta a produtividade. E, se outro país produz mais barato, vale a pena importar. A ideia de evitar importar o que é mais barato lá fora é mercantilista, e Smith criticou justamente isso.
+
+Recapitulando. Preços flexíveis. Pleno emprego sempre. Oferta vertical. Juros: poupança com investimento. Moeda neutra. Gasto do governo expulsa o privado. Se a alternativa disser que a compra muda a produção, ela não é clássica.

@@ -1,0 +1,42 @@
+# Estrutura conceitual e efeito dos erros|CTBGA|Aulas 15 a 17
+A estrutura conceitual parece decoreba, mas tem lógica. A informação contábil existe para quem empresta e para quem investe: investidores e credores, atuais e possíveis, que precisam decidir se colocam recursos na empresa.
+
+Para servir a essa decisão, a informação precisa de duas qualidades fundamentais: relevância e representação fidedigna.
+
+Relevante é a informação capaz de fazer diferença na decisão. E como ela consegue isso? Tendo valor preditivo, valor confirmatório ou os dois. Preditivo olha para a frente. Confirmatório olha para trás e confere o que se esperava.
+
+P: Basta que o usuário leve a informação em conta para que ela seja relevante?
+R: Não. Ela precisa ser capaz de fazer diferença, por ter valor preditivo, confirmatório ou ambos. É relevante mesmo que alguém escolha não usar.
+
+A materialidade é um aspecto da relevância, específico de cada empresa. Por isso a norma não fixa um percentual único.
+
+Representação fidedigna tem três marcas: completa, neutra e livre de erro. A prudência apoia a neutralidade. E livre de erro não quer dizer exata em tudo. Uma estimativa bem descrita também é fidedigna.
+
+Depois vêm as quatro qualidades de melhoria: comparabilidade, verificabilidade, tempestividade e compreensibilidade. A frase que ajuda é: comparar, verificar, a tempo, e compreender. A restrição de tudo isso é o custo. E a premissa é a continuidade.
+
+P: Tempestividade é característica fundamental ou de melhoria?
+R: De melhoria. Fundamentais são só duas: relevância e representação fidedigna.
+
+Os elementos. Ativo é um recurso econômico presente, controlado pela entidade, resultado de eventos passados. Repare: controlado, não necessariamente de propriedade dela. E o recurso é um direito com potencial de gerar benefícios. Não se exige certeza.
+
+Passivo é a obrigação presente de transferir um recurso econômico, resultado de eventos passados. Obrigação é o dever que a empresa não tem capacidade prática de evitar.
+
+P: O passivo precisa de um compromisso indiscutível, com valor certo?
+R: Não. Basta que a entidade não possa evitar a transferência na prática. O valor pode ser estimado.
+
+Receitas e despesas são variações de ativos e passivos que mexem no patrimônio líquido, tirando o que vem dos sócios. Aporte de sócio não é receita. Dividendo não é despesa.
+
+Agora a parte de raciocínio: o efeito dominó de um erro. A empresa vendeu todo o estoque, mas baixou só a metade. O que acontece?
+
+Siga a corrente sem pular elo. O custo da mercadoria vendida ficou menor do que devia. Logo, o lucro ficou maior. Logo, o imposto de renda ficou maior. O patrimônio líquido ficou maior. E o estoque, que devia ser zero, continua inflado no ativo.
+
+P: Custo subavaliado deixa o patrimônio líquido subavaliado ou superavaliado?
+R: Superavaliado. Custo menor gera lucro maior, e lucro maior engorda o patrimônio líquido.
+
+Descoberto o erro, como corrigir? Erro de períodos anteriores é corrigido para trás, de forma retrospectiva, ajustando os lucros acumulados de abertura. Já a mudança de estimativa, como a vida útil de uma máquina, vale daqui para a frente. É prospectiva. Uma dica de som: erro, retro. Estimativa, para a frente.
+
+E a venda de uma máquina usada? Outras receitas e despesas operacionais. A expressão não operacional saiu de cena.
+
+Um último ponto: ajuste a valor presente. Vale para ativos e passivos de longo prazo, sempre. Para os de curto prazo, só quando o efeito for relevante.
+
+Recapitulando. Fundamentais: relevância e representação fidedigna. Relevância: preditivo, confirmatório ou ambos. Passivo: não dá para evitar. Erro, retrospectivo; estimativa, prospectiva. E, no efeito dominó, siga elo por elo.

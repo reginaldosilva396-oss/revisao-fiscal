@@ -1,0 +1,44 @@
+# Patrimônio líquido, reservas e dividendos|CTBGA|Aulas 08 a 10
+Quase todas as contas desta aula saem de uma única fila. Se você souber a ordem da fila, acerta. Então vamos montá-la.
+
+Primeiro da fila: o prejuízo acumulado. Antes de destinar qualquer coisa, o lucro cobre o prejuízo dos anos anteriores.
+
+Segundo: a reserva legal. Cinco por cento do lucro que sobrou. Ela é a única reserva obrigatória.
+
+Terceiro: a reserva para contingências, se houver uma perda futura provável que possa ser estimada.
+
+Quarto: o dividendo obrigatório.
+
+P: Lucro de oitenta mil, prejuízo acumulado de vinte mil. Sobre que valor calculo os cinco por cento da reserva legal?
+R: Sobre sessenta mil. Primeiro o lucro absorve o prejuízo. A reserva legal é de três mil.
+
+Continue a mesma conta. De sessenta mil, tire três mil da legal. Suponha doze mil de contingências. Sobram quarenta e cinco mil. Esse é o lucro ajustado. Com dividendo de cinquenta por cento, são vinte e dois mil e quinhentos.
+
+Guarde quem mexe nessa base: legal, contingências e, se a lei permitir a exclusão, incentivos fiscais. Reserva estatutária e retenção para expansão não reduzem o dividendo obrigatório. Faz sentido: se reduzissem, o controlador poderia zerar o dividendo quando quisesse.
+
+P: O estatuto não fala nada sobre dividendos. Qual é o percentual?
+R: Cinquenta por cento do lucro ajustado.
+
+Volte à reserva legal, porque ela tem dois números parecidos. Vinte por cento e trinta por cento.
+
+Vinte por cento do capital social é o teto. Bateu no teto, para. Trinta por cento é a dispensa: quando a reserva legal somada às reservas de capital passa de trinta por cento do capital, a empresa pode deixar de constituir.
+
+P: Lucro de oito milhões. Capital de três milhões. A reserva legal já tem duzentos e cinquenta mil. Quanto posso constituir agora?
+R: Cinco por cento seriam quatrocentos mil. Mas o teto é vinte por cento de três milhões, ou seja, seiscentos mil. Como já existem duzentos e cinquenta, só cabem trezentos e cinquenta mil.
+
+Repare no erro comum: achar o teto e esquecer de descontar o que já existe.
+
+E para que serve a reserva legal? Para assegurar a integridade do capital social. Não é do patrimônio líquido. É do capital social. Ela só pode ser usada para compensar prejuízo ou aumentar o capital.
+
+A reserva de lucros a realizar tem uma palavrinha perigosa. Ela poderá ser constituída, quando o dividendo obrigatório passar da parcela já realizada do lucro. Poderá, e não deverá.
+
+Agora as reservas de capital. Elas recebem dinheiro que veio dos sócios sem passar pelo resultado: ágio na emissão de ações, venda de partes beneficiárias e venda de bônus de subscrição.
+
+P: Ágio na emissão de ações entra na demonstração do resultado?
+R: Não. Vai direto para a reserva de capital, no patrimônio líquido.
+
+Falta a demonstração das mutações. Pergunte: o total do patrimônio líquido mudou? Se só trocou de bolso, a mutação é interna. Exemplos: aumentar o capital com reservas ou constituir uma reserva. Se o total mudou, é externa: integralização em dinheiro, lucro do período, dividendos.
+
+E o investidor, quando reconhece dividendo a receber antes da declaração? Só o mínimo obrigatório. O adicional espera a aprovação.
+
+Recapitulando a fila: prejuízo, legal, contingências, dividendo. Vinte por cento é teto. Trinta por cento é dispensa. A legal protege o capital social. E lucros a realizar é poderá.

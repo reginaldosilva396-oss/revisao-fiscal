@@ -1,0 +1,38 @@
+# Provisões e contingências|CTBGA|Aula 22
+Este assunto cabe em três palavras: provável, possível e remota. Provável, reconhece. Possível, conta em nota. Remota, silêncio.
+
+Provisão é um passivo de prazo ou valor incerto. Ela vai para o balanço quando três condições aparecem juntas: obrigação presente, nascida de um evento passado; saída de recursos provável; e estimativa confiável.
+
+O passivo contingente é o que falhou em alguma dessas condições. Ou a obrigação é só possível, ou ela existe mas a saída não é provável, ou não dá para estimar. Ele nunca é reconhecido. Só aparece em nota explicativa. E, se a chance de saída for remota, nem na nota.
+
+P: Um enunciado diz: passivo contingente deve ser reconhecido quando houver estimativa confiável. Certo ou errado?
+R: Errado. Passivo contingente nunca é reconhecido. Se cumprisse todos os requisitos, seria provisão.
+
+Do outro lado está o ativo contingente. Imagine uma indenização que a empresa espera ganhar na justiça. Se a entrada for provável, ela divulga em nota, mas não registra. Só registra quando o ganho for praticamente certo. E aí ele já deixou de ser contingente.
+
+Perceba a assimetria: a saída provável é registrada; a entrada provável, não. É a prudência em ação.
+
+P: A empresa considera provável receber quinhentos mil de uma ação judicial. Ela reconhece o ativo?
+R: Não. Só divulga em nota. Para reconhecer, o ganho precisa ser praticamente certo.
+
+Uma questão típica dá quatro processos e pergunta quanto vai para a nota como passivo contingente. Fiscal, quinhentos, provável. Garantia, cento e trinta, possível. Cível, cento e vinte, possível. Trabalhista, oitenta, remoto. Resposta: só os possíveis. Cento e trinta mais cento e vinte, duzentos e cinquenta. O provável é provisão. O remoto some.
+
+Quanto medir? A melhor estimativa. Se são muitos casos parecidos, como garantia de milhares de produtos, use a média ponderada pelas probabilidades. Se é um processo só, em geral, o resultado mais provável.
+
+Quando o prazo é longo, a provisão entra a valor presente. Com o passar do tempo, ela cresce.
+
+P: Esse aumento pela passagem do tempo vai para onde?
+R: Para o resultado, como despesa financeira. Não vai para outros resultados abrangentes.
+
+A provisão é revista a cada balanço. Diminuiu a estimativa, reverte uma parte. Deixou de ser provável, reverte tudo. Virou provável, constitui. Em questão de cálculo, trate cada processo como uma linha e some os efeitos no final.
+
+Agora, os casos especiais. Perda operacional futura não vira provisão, porque não existe obrigação presente. Contrato oneroso, sim: aquele em que o custo inevitável supera o benefício.
+
+Reestruturação exige plano formal detalhado e a expectativa criada nas pessoas afetadas. Não basta a diretoria decidir em segredo.
+
+P: Na provisão de reestruturação entra o custo de treinar e remanejar quem vai ficar?
+R: Não. Fica fora, assim como marketing e novos sistemas. Entram os gastos diretos da saída, como as indenizações por demissão.
+
+Um teste para essas listas: o gasto olha para o que está sendo encerrado ou para o futuro do negócio? Se olha para o futuro, não entra.
+
+Recapitulando. Provável, provisão. Possível, nota. Remota, nada. Ativo contingente provável, só nota. Passagem do tempo, despesa financeira. E treinamento de quem fica não é reestruturação.

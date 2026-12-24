@@ -1,0 +1,42 @@
+# Balanço e DRE: onde cada conta mora|CTBGA|Aulas 05 e 06
+Esta aula é um mapa. A pergunta da banca é quase sempre a mesma: em que lugar esta conta mora?
+
+Comece pelo ativo. Ele tem dois andares: circulante e não circulante. No circulante ficam o dinheiro e o que vira dinheiro até o fim do exercício seguinte. Se o ciclo operacional for maior que um ano, vale o ciclo.
+
+O não circulante tem quatro cômodos: realizável a longo prazo, investimentos, imobilizado e intangível. O realizável a longo prazo não foi extinto nem trocou de nome. Ele virou um cômodo dentro do não circulante.
+
+Agora, a exceção mais cobrada. Um empréstimo que a empresa fez a uma coligada, a um diretor ou a um acionista vai para o realizável a longo prazo, mesmo que vença no mês que vem. Mas isso só vale se o crédito não for do negócio da empresa. Se ela vendeu mercadoria para a coligada, na operação normal, vale o prazo comum.
+
+P: A empresa tem um crédito não operacional de trinta mil reais com um diretor, vencendo em março do ano seguinte. Onde classificar?
+R: No realizável a longo prazo. Parte relacionada e crédito não operacional: o prazo não importa.
+
+P: E se for uma venda normal de mercadorias a uma controlada, com o mesmo vencimento?
+R: Ativo circulante. Crédito operacional segue a regra do prazo.
+
+No passivo, grave uma linha só: imposto de renda diferido nunca é circulante.
+
+Agora a demonstração do resultado. Pense numa escada que desce. No topo, a receita bruta. Você tira devoluções, abatimentos e tributos sobre vendas e chega à receita líquida. Tira o custo da mercadoria vendida e chega ao lucro bruto.
+
+Pare neste degrau. O lucro bruto só conhece receita líquida e custo. Comissão, propaganda e perda estimada com clientes ainda não apareceram.
+
+P: Vendas de cem mil, custo da mercadoria vendida de vinte e sete mil, e inadimplência estimada de quatro por cento. Qual é o lucro bruto?
+R: Setenta e três mil. A inadimplência é despesa de vendas e entra só depois do lucro bruto.
+
+Continue descendo. Despesas com vendas: comissão, propaganda, marketing, frete da entrega e perda estimada com clientes. Despesas administrativas: honorários da diretoria, material de escritório, salários do administrativo. Depois, outras receitas e despesas. É aqui que entra a venda de um imobilizado. O grupo não operacional deixou de existir.
+
+Em seguida vem o resultado financeiro, depois o imposto de renda e a contribuição social, depois as participações e, no fim, o lucro líquido.
+
+P: Marketing e honorários da diretoria estão no mesmo grupo?
+R: Não. Marketing é despesa de vendas. Honorários da diretoria são despesa administrativa.
+
+Outra pegadinha está no frete. Frete da compra entra no custo do estoque. Frete da venda é despesa de vendas. A direção do caminhão muda a conta.
+
+E quando a questão disser que não houve devolução nem tributo e pedir a receita líquida? Ela é igual à receita bruta. Não desconte custo. Custo só entra no degrau seguinte.
+
+Nos cálculos longos, faça sempre a mesma coisa: monte a lista antes de somar. Escreva todas as contas do enunciado, marque o grupo de cada uma e só então faça a conta. Quem soma de cabeça esquece uma parcela.
+
+Nos ajustes de fim de mês, o raciocínio é a competência. Do seguro, aproprie só o mês. Do material de consumo, a despesa é o saldo menos o que a contagem física encontrou. O salário do mês é despesa do mês, mesmo que seja pago depois.
+
+Um aviso de atualização. O C P C 51 substitui o C P C 26 e passa a ser obrigatório para exercícios iniciados a partir de primeiro de janeiro de 2027. Ele organiza a demonstração do resultado em cinco categorias: operacional, investimento, financiamento, tributos sobre o lucro e operações descontinuadas. A escada desta aula é a da lei das sociedades por ações e do C P C 26. Olhe no seu edital qual norma é cobrada.
+
+Recapitulando. Crédito não operacional com parte relacionada: longo prazo, sempre. Imposto diferido: nunca circulante. Lucro bruto: só receita líquida menos custo. E frete: na compra é custo, na venda é despesa.

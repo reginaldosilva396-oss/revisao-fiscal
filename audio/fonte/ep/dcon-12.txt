@@ -1,0 +1,49 @@
+# Processo legislativo|DCON|Aula 12
+O processo legislativo é uma linha de produção. Quem começa, quem vota, quem assina. Vamos percorrer a linha.
+
+Quem começa? Muita coisa pode nascer de qualquer parlamentar. Mas alguns temas são reservados ao presidente e, por simetria, ao governador e ao prefeito: criar cargos, aumentar remuneração, regime jurídico dos servidores e criar ou extinguir órgãos.
+
+P: Um deputado estadual propôs uma lei mudando o regime disciplinar dos servidores do Executivo. É válida?
+R: Não. Regime jurídico de servidor é iniciativa do governador. E a sanção não conserta o vício.
+
+Dois temas enganam, porque não são reservados: matéria tributária e regras contra o nepotismo. Esses podem nascer no Legislativo.
+
+A iniciativa popular exige um por cento do eleitorado nacional, em pelo menos cinco Estados, com no mínimo três décimos por cento em cada um.
+
+Quem vota? Lei ordinária, maioria simples. Lei complementar, maioria absoluta. Não há hierarquia entre elas. O que muda é a matéria e o quórum.
+
+Quem assina? O presidente tem quinze dias úteis. Ficou em silêncio, sancionou. Vetou, o Congresso aprecia em sessão conjunta, em trinta dias, e derruba por maioria absoluta.
+
+P: O veto caiu. Quem promulga a lei?
+R: Primeiro o presidente da República, em quarenta e oito horas. Se ele não fizer, o presidente do Senado. Depois, o vice do Senado.
+
+Medida provisória. Relevância e urgência. Vale sessenta dias, mais sessenta. Depois de quarenta e cinco, tranca a pauta. A votação começa na Câmara.
+
+O que ela não pode tratar? Nacionalidade, cidadania, direitos políticos e eleitorais. Direito penal, processo penal e processo civil. Orçamento, com uma exceção. E tudo o que for reservado a lei complementar.
+
+P: Medida provisória pode abrir crédito extraordinário?
+R: Pode. É a exceção dentro do orçamento. Crédito suplementar e especial, não.
+
+E a dívida pública? Emissão e resgate de títulos é matéria de lei complementar. Logo, medida provisória não pode. O mesmo vale para conflito de competência tributária.
+
+Ela pode criar ou aumentar imposto? Pode. Mas, em regra, só produz efeito no ano seguinte se for convertida em lei até o fim do ano em que saiu. Escapam os impostos de importação e de exportação, o I P I, o I O F e o extraordinário.
+
+Rejeitada ou vencida, não volta na mesma sessão legislativa.
+
+Agora, um quadro de quem usa qual ferramenta. Criar ou extinguir órgão: lei. Reorganizar sem gastar mais: decreto autônomo. Extinguir cargo vago: decreto autônomo. Delegar ao presidente o poder de fazer lei: resolução do Congresso.
+
+P: O presidente quer extinguir um ministério. Decreto ou lei?
+R: Lei. Decreto autônomo não cria nem extingue órgão. Só reorganiza e extingue cargo vago.
+
+Emenda à Constituição. Propõem: um terço da Câmara ou do Senado, o presidente ou mais da metade das Assembleias. Aprovação em dois turnos, em cada Casa, por três quintos. Sem sanção.
+
+Não se emenda durante intervenção federal, estado de defesa ou estado de sítio.
+
+As cláusulas pétreas proíbem abolir. Não proíbem mexer. Dá para alterar regras da federação, desde que não haja tendência a acabar com ela.
+
+E a rejeição? Projeto de lei rejeitado pode voltar na mesma sessão, com maioria absoluta. Proposta de emenda rejeitada, não. Não há exceção.
+
+P: Uma proposta de emenda foi rejeitada em janeiro, numa convocação extraordinária. Pode voltar em março do mesmo ano?
+R: Pode. A sessão legislativa começa em dois de fevereiro. Já é outra sessão, mesmo sendo o mesmo ano.
+
+Recapitulando. Servidor é iniciativa do Executivo; tributo, não. Sanção não cura vício. Crédito extraordinário, sim. Órgão, lei; cargo vago, decreto. Emenda rejeitada só volta em outra sessão.

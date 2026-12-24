@@ -1,0 +1,21 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#04060d"><title>Áudio · Revisão Fiscal</title><meta name="robots" content="noindex"><link rel="stylesheet" href="audio.css?v=1"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="../icon-192.png" type="image/png"><link rel="apple-touch-icon" href="../icon-192.png"></head><body>
+<header><a href="../" class="brand">◈ Revisão Fiscal</a><span>Áudio</span></header>
+<main>
+<h1>Ouvir</h1>
+<p class="lead" id="lead">Para caminhar, dirigir ou cozinhar. Você escolhe a matéria e o que tocar.</p>
+<section id="resume" class="win" hidden></section>
+<div class="seg" role="group" aria-label="Tipo de áudio"><button data-kind="aula" aria-pressed="true">Aulas narradas</button><button data-kind="treino" aria-pressed="false">Treino de perguntas</button><button data-kind="revisar" aria-pressed="false">Marcadas <b id="nmark"></b></button></div>
+<p class="note" id="kindnote"></p>
+<div id="filters"><label>Matéria <select id="mat"></select></label></div>
+<div id="list"></div>
+<details class="more"><summary>Baixar para ouvir sem internet</summary><p class="note">Guarda no aparelho o que está na lista acima. Faça isso no Wi-Fi.</p><div class="row"><button id="dl-list">Baixar esta lista</button><button id="dl-clear" class="quiet">Apagar os áudios baixados</button></div><p id="dl-status" role="status" aria-live="polite" class="note"></p></details>
+<details class="more"><summary>Sobre estes áudios</summary><p class="note">As vozes são sintéticas (Piper, modelos Faber e Cadu, em português do Brasil) e podem errar a entonação de alguma palavra. Quando estranhar, leia o texto na tela. As aulas foram escritas a partir dos seus resumos e as perguntas vêm dos cartões deste app. O conteúdo de Constitucional foi conferido com as emendas publicadas até dezembro de 2026; confira no edital qual texto é cobrado.</p><p class="note">Ouvir aqui não muda a agenda dos seus cartões.</p></details>
+</main>
+<section id="player" hidden aria-label="Tocador">
+<button id="p-open" class="p-title" aria-expanded="false" aria-controls="p-full"><span id="p-name"></span><small id="p-sub"></small></button>
+<div id="p-full" hidden><div id="p-text" aria-live="off"></div><div class="row p-extra"><button id="p-mark">Marcar para rever</button><button id="p-again">Repetir este trecho</button><button id="p-speed" aria-label="Velocidade"></button></div></div>
+<div class="p-bar"><input id="p-seek" type="range" min="0" max="1000" value="0" aria-label="Posição"><div class="p-time"><span id="p-cur">0:00</span><span id="p-dur">0:00</span></div></div>
+<div class="p-ctl"><button id="p-prev" aria-label="Trecho anterior"><svg viewBox="0 0 24 24"><path d="M6 5v14M19 5l-10 7 10 7z"/></svg></button><button id="p-back" aria-label="Voltar 15 segundos">−15</button><button id="p-play" aria-label="Tocar"><svg viewBox="0 0 24 24"><path id="p-ico" d="M8 5l11 7-11 7z"/></svg></button><button id="p-fwd" aria-label="Avançar 15 segundos">+15</button><button id="p-next" aria-label="Próximo trecho"><svg viewBox="0 0 24 24"><path d="M18 5v14M5 5l10 7-10 7z"/></svg></button></div>
+</section>
+<audio id="au" preload="metadata"></audio>
+<script src="audio.js?v=1"></script></body></html>

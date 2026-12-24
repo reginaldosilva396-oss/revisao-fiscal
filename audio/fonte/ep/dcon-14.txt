@@ -1,0 +1,54 @@
+# Poder Judiciário: quem julga quem|DCON|Aula 14
+O Judiciário parece uma lista sem fim. Mas dá para organizar em três perguntas. Quem compõe? Quem julga quem? E para onde vai o recurso?
+
+Quem compõe. O Supremo tem onze ministros, todos brasileiros natos. O S T J tem no mínimo trinta e três, em três terços: um terço de juízes dos tribunais regionais federais, um terço de desembargadores dos tribunais de Justiça e um terço dividido entre advogados e Ministério Público.
+
+P: O S T J tem um quinto de advogados e membros do Ministério Público. Certo?
+R: Errado. É um terço. O quinto existe nos tribunais regionais federais e nos tribunais de Justiça.
+
+Uma imagem ajuda: S T J tem três letras, três terços e trinta e três ministros.
+
+O C N J faz parte da lista de órgãos do Judiciário, mas não julga processos. Ele controla a parte administrativa, a financeira e a disciplina dos juízes. Não alcança o Supremo e é controlado por ele.
+
+P: O C N J exerce função jurisdicional?
+R: Não. As atribuições são administrativas, embora ele seja órgão do Poder Judiciário.
+
+Agora, quem julga quem no crime comum. Pense em andares.
+
+No andar do Supremo: presidente, vice, parlamentares federais, ministros de Estado, ministros dos tribunais superiores, membros do Tribunal de Contas da União.
+
+No andar do S T J: governadores, desembargadores, conselheiros dos tribunais de contas dos Estados e dos Municípios, membros dos tribunais regionais.
+
+No tribunal regional federal: juízes federais. No tribunal de Justiça: juízes estaduais, promotores e prefeitos.
+
+P: Ministro do T C U e conselheiro de tribunal de contas estadual, em crime comum. Quem julga cada um?
+R: O ministro do T C U, o Supremo. O conselheiro estadual, o S T J.
+
+A regra por trás é simples. Órgão federal de cúpula, Supremo. Cúpula estadual, S T J.
+
+O prefeito tem um detalhe. O foro acompanha a natureza do crime. Estadual, tribunal de Justiça. Federal, tribunal regional federal. Eleitoral, tribunal regional eleitoral.
+
+P: Um prefeito desviou verba federal sujeita à prestação de contas perante órgão federal. Quem julga?
+R: O tribunal regional federal. Não é o juiz federal de primeira instância.
+
+Para onde vai o recurso ordinário? Ele é de fundamentação livre e serve quando a decisão foi negativa. Negou um tribunal superior: vai ao Supremo. Negou um tribunal regional federal ou de Justiça: vai ao S T J.
+
+Dois casos especiais. Crime político: sai do juiz federal e vai direto ao Supremo. E a causa entre organismo internacional e Município, ou pessoa residente no país.
+
+P: Um organismo internacional processa um Município. Quem julga, e para onde vai o recurso?
+R: Julga o juiz federal. O recurso ordinário vai ao S T J. Se fosse contra a União ou um Estado, iria direto ao Supremo.
+
+Conflitos. Entre União e Estado: Supremo. Conflito de atribuições entre autoridade administrativa e judiciária da União: S T J.
+
+Falta a súmula vinculante. Aprovação por dois terços do Supremo. Vincula o Judiciário e toda a administração pública. Não vincula o legislador, quando legisla, nem o próprio Supremo.
+
+P: O Legislativo pode aprovar uma lei contrária a uma súmula vinculante?
+R: Pode. A súmula não atinge a função de legislar.
+
+Quem pode propor? Os legitimados da ação direta, o defensor público-geral da União e os tribunais do Judiciário. Tribunal de contas, não. O Município só pode dentro de um processo em que seja parte.
+
+Por fim, a súmula vinculante treze, do nepotismo. Alcança parentes até o terceiro grau, inclusive cunhado, em cargo em comissão. Cargo político, como secretário, em regra fica fora, salvo fraude ou falta de qualificação.
+
+E as garantias do juiz? No primeiro grau, vitaliciedade depois de dois anos. Quem entra pelo quinto já é vitalício na posse.
+
+Recapitulando. S T J, três terços. Ministro do T C U no Supremo, conselheiro estadual no S T J. Prefeito: siga a natureza do crime. Tribunal superior negou, Supremo; tribunal regional ou de Justiça negou, S T J.

@@ -1,0 +1,49 @@
+# Contas nacionais e balanço de pagamentos|ECOFP|Aulas 08 e 09
+Tudo aqui parte de uma igualdade: produto é igual a renda, que é igual a despesa. O que alguém produz é o que alguém compra, e o dinheiro da compra vira a renda de quem produziu. São três fotos da mesma coisa.
+
+Somando os valores adicionados, você vê o produto. Somando salários, juros, lucros e aluguéis, vê a renda. Somando consumo, investimento, governo e exportações líquidas, vê a despesa.
+
+Agora, as passagens de um agregado para outro. São três chaves, e cada uma muda uma palavra do nome.
+
+Primeira chave: bruto e líquido. A diferença é a depreciação. Tirou a depreciação, virou líquido.
+
+Segunda chave: interno e nacional. Interno é o que foi produzido dentro do país. Nacional é o que pertence aos residentes. Para ir do interno ao nacional, subtraia a renda líquida enviada ao exterior.
+
+Terceira chave: preço de mercado e custo de fatores. O preço de mercado tem imposto indireto dentro. Para chegar ao custo de fatores, tire os impostos indiretos e some os subsídios.
+
+P: Um país envia muito mais lucros e juros ao exterior do que recebe. Qual é maior: o produto interno ou o nacional?
+R: O interno. Uma parte do que foi produzido aqui pertence a não residentes, e por isso o nacional fica menor.
+
+Vamos fazer a conta completa, devagar. Produto interno bruto a preços de mercado: duzentos e cinquenta. Impostos indiretos: oitenta. Subsídios: vinte. Tire oitenta, some vinte. Cento e noventa, a custo de fatores.
+
+Renda enviada ao exterior, sessenta. Recebida, trinta e cinco. A líquida enviada é vinte e cinco. Cento e noventa menos vinte e cinco: cento e sessenta e cinco. Já é nacional.
+
+Depreciação, trinta. Chegamos a cento e trinta e cinco. Isso é a renda nacional: o produto nacional líquido a custo de fatores.
+
+P: Nas três chaves, o que se faz com o subsídio ao passar do preço de mercado para o custo de fatores?
+R: Soma. O subsídio tinha baixado o preço de mercado. Para voltar ao custo, ele é devolvido.
+
+O deflator é o produto nominal dividido pelo real. E lembre: o produto interno mede produção, não bem-estar.
+
+Agora, o balanço de pagamentos. Ele registra as transações entre residentes e não residentes. São três contas principais.
+
+Transações correntes, com quatro gavetas. Bens. Serviços, como frete, viagem e seguro. Renda primária: salários, juros, lucros e dividendos. Renda secundária: o que vai sem contrapartida, como doações e remessas de imigrantes.
+
+Conta capital: transferências de capital e a negociação de ativos não produzidos, como marcas.
+
+Conta financeira: investimento direto, em carteira, derivativos, empréstimos e reservas.
+
+P: Uma multinacional remeteu lucros para a matriz no exterior. Em que gaveta entra?
+R: Renda primária. Não é serviço. É a remuneração do capital.
+
+P: E o dinheiro que um imigrante manda para a família?
+R: Renda secundária. Não há contrapartida.
+
+Falta ligar tudo. O investimento precisa ser financiado por alguma poupança: a das famílias e empresas, a do governo ou a externa. Se o país tem déficit em transações correntes, ele gasta mais do que produz e usa poupança externa.
+
+P: Governo com orçamento equilibrado e país com déficit em transações correntes. A poupança privada é maior ou menor que o investimento?
+R: Menor. O governo não ajuda nem atrapalha, então o que falta para investir vem de fora.
+
+Teste a lógica com números. Investimento de cem. Poupança do governo, zero, porque o orçamento está equilibrado. Déficit externo de vinte, ou seja, poupança externa de vinte. Então a poupança privada só pode ser oitenta. Menor que cem.
+
+Recapitulando. Bruto para líquido, tire depreciação. Interno para nacional, tire a renda líquida enviada. Mercado para fatores, tire imposto e some subsídio. Lucro remetido é renda primária. Déficit externo é poupança que vem de fora.

@@ -1,0 +1,36 @@
+# Imobilizado, intangível e recuperabilidade|CTBGA|Aulas 19 a 21
+A ideia que organiza esta aula é simples: nenhum ativo pode ficar no balanço por mais do que ele consegue devolver. O teste que verifica isso é o de recuperabilidade.
+
+Antes, a classificação. Imóvel que a empresa usa na operação é imobilizado. Imóvel mantido para ganhar aluguel ou valorizar é propriedade para investimento.
+
+P: A empresa aluga casas para os próprios empregados, a preço de mercado. É propriedade para investimento?
+R: Não. É imobilizado. Imóvel ocupado por empregado é considerado de uso próprio, mesmo com aluguel.
+
+O custo inicial do imobilizado soma o preço, os tributos não recuperáveis, os gastos para deixar o bem pronto para uso e a estimativa de desmontagem. A depreciação começa quando o bem está disponível para uso, e não quando alguém liga a máquina.
+
+A cota é o custo menos o valor residual, dividido pela vida útil. Esquecer o residual é o erro mais barato da prova.
+
+No intangível, tudo depende da vida útil. Vida definida: amortiza e testa quando houver indício de perda. Vida indefinida: não amortiza e testa todo ano. O goodwill, que é o ágio por expectativa de rentabilidade futura, também não amortiza, é testado todo ano, e a perda dele nunca volta.
+
+Agora o teste. Valor recuperável é o maior entre dois números: o valor em uso e o valor justo líquido das despesas de venda. Por que o maior? Porque uma empresa racional escolhe a melhor saída: usar ou vender.
+
+P: Valor contábil de trezentos. Valor em uso de trezentos e cinquenta. Nunca houve perda. O que se lança?
+R: Nada. O recuperável é maior que o contábil. Não existe ganho por teste de recuperabilidade.
+
+Se o contábil for maior, a diferença é perda. E atenção ao passo que quase todo mundo esquece: depois da perda, a cota muda. O novo valor contábil, menos o residual, dividido pela vida que ainda resta.
+
+Vamos sentir isso com uma van. No fim do ano, o contábil é cento e quarenta. O valor em uso é cento e trinta e cinco. O valor justo líquido é cento e trinta e sete. Qual é o recuperável? Cento e trinta e sete, o maior. Perda de três. Com residual de cinquenta e três anos de vida pela frente, a nova cota é oitenta e sete dividido por três: vinte e nove. A cota antiga morreu.
+
+P: Vendi o ativo no meio do ano. O que preciso fazer antes de calcular o resultado?
+R: Depreciar os meses até a data da venda, com a cota nova. Só então comparar o preço com o valor contábil.
+
+A reversão. A situação melhorou e a perda pode voltar. Mas existe um teto. Para um ativo que deprecia, o teto é o valor que ele teria hoje se a perda nunca tivesse existido, já com toda a depreciação normal. Para um intangível de vida indefinida, que não amortiza, o teto é o próprio custo.
+
+P: Marca de vida indefinida. Custo de mil e novecentos, contábil de mil e seiscentos depois da perda, recuperável de dois mil. Quanto reverte?
+R: Trezentos. O teto é o custo, mil e novecentos. Não se chega aos dois mil.
+
+E o goodwill? Não reverte. Nunca.
+
+Dá para resumir a venda de um ativo que sofreu perda em três passos. Um: a cada fim de ano, compare o contábil com o recuperável e recalcule a cota se houver perda. Dois: no ano da venda, deprecie até o mês. Três: preço menos valor contábil.
+
+Recapitulando. Recuperável é o maior dos dois. Recuperável acima do contábil, sem perda anterior, nada se lança. Perdeu, a cota muda. Reversão tem teto. Goodwill não volta.

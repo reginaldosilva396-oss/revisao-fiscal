@@ -1,0 +1,36 @@
+# Arrendamento|CTBGA|Aula 31
+Esqueça a palavra aluguel por alguns minutos. Para o arrendatário, o arrendamento funciona como uma compra financiada: você ganha o direito de usar um bem e assume uma dívida.
+
+No primeiro dia, entram duas coisas no balanço. No ativo, o direito de uso. No passivo, o arrendamento a pagar. Existem duas isenções opcionais: contrato de até doze meses e ativo de baixo valor. Nesses casos, dá para lançar só a despesa, de forma linear.
+
+Quanto vale o passivo? O valor presente do que ainda falta pagar. Entram os pagamentos fixos e os variáveis que dependem de um índice ou de uma taxa. Entram também garantias de valor residual, a opção de compra, se o exercício for razoavelmente certo, e a multa de rescisão, se ela estiver prevista no prazo considerado.
+
+P: O contrato prevê parcela corrigida pela inflação e mais um percentual sobre as vendas da loja. O que entra no passivo?
+R: Só a parcela atrelada ao índice de inflação. O percentual sobre vendas fica fora e vira despesa quando acontecer.
+
+O reembolso de I P T U que varia livremente de ano para ano segue a mesma regra: fica fora. A pergunta é sempre esta: depende de índice ou taxa? Se depende, entra. Se depende de outra coisa, não entra.
+
+Que taxa usar para trazer a valor presente? A taxa implícita do contrato. Só quando ela não puder ser determinada é que se usa a taxa incremental de empréstimo do arrendatário.
+
+P: O enunciado informa a taxa implícita e também a taxa que o banco cobraria da empresa. Qual usar?
+R: A implícita. A incremental é o plano B.
+
+E o ativo? Comece pelo passivo. Some o que já foi pago até a data de início. Some os custos diretos iniciais, como honorários de quem intermediou. Some a estimativa de desmontagem. Tire os incentivos recebidos.
+
+Um exemplo. Passivo de vinte e dois mil, cento e cinquenta e seis reais. Honorários de mil reais pagos no início. O direito de uso é vinte e três mil, cento e cinquenta e seis. O lançamento: debita o direito de uso pelo total, credita o passivo e credita o caixa pelos mil.
+
+Depois do início, vem a armadilha principal. Qual é a despesa do mês?
+
+P: A parcela paga ao arrendador é despesa?
+R: Não. A parcela paga dívida. As despesas são duas: os juros sobre o passivo e a depreciação do direito de uso.
+
+Conta completa. Direito de uso de um milhão, juros de um vírgula dois por cento ao mês. A vida útil é de oitenta e quatro meses. O valor residual é de trezentos e vinte e oito mil. Juros do primeiro mês: doze mil. Depreciação: seiscentos e setenta e dois mil dividido por oitenta e quatro, oito mil. Despesa do mês: vinte mil. O valor da parcela nem precisou aparecer.
+
+Qual prazo usar na depreciação? Se o bem vai ficar com você no fim, ou se a opção de compra é razoavelmente certa, use a vida útil do bem. Se ele será devolvido, use o menor entre a vida útil e o prazo do contrato.
+
+P: Contrato de cinco anos, bem com vida útil de oito, devolução no fim. Deprecio em quanto tempo?
+R: Em cinco anos. O bem volta para o dono, então vale o menor prazo.
+
+E quem aluga o bem para os outros, o arrendador? Para ele, a divisão antiga continua. Arrendamento financeiro, quando transfere substancialmente os riscos e benefícios: ele baixa o bem e registra um recebível. Arrendamento operacional, quando não transfere: mantém o bem e reconhece receita de aluguel.
+
+Recapitulando. Arrendatário tem modelo único. Variável por índice entra, por vendas não entra. Primeiro a taxa implícita. Despesa é juros mais depreciação. A parcela abate a dívida.

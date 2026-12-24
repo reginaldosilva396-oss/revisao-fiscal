@@ -87,6 +87,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .primary:hover{background:linear-gradient(180deg,#3a83ff,#1d58e0)}
 button:disabled{opacity:.4;cursor:default;box-shadow:none}
 nav button{text-transform:uppercase;font-size:14px;letter-spacing:.12em}
+nav .nav-link{display:inline-flex;align-items:center;justify-content:center;font:650 14px var(--hud);text-transform:uppercase;letter-spacing:.12em;text-decoration:none;color:var(--text);background:rgba(14,28,58,.8);border:1px solid var(--line);border-radius:4px;padding:10px 16px}nav .nav-link:hover{border-color:var(--cyan)}
 .panel{padding-top:20px}
 
 /* ---------- placar ---------- */
@@ -192,7 +193,7 @@ dialog::backdrop{background:rgba(0,4,16,.75);backdrop-filter:blur(3px)}
 @media (max-width:600px){
  main{padding:18px 14px 30px}
  header{padding:10px 14px;gap:10px}header span{display:none}header small{margin-left:auto}
- nav{display:grid;grid-template-columns:1fr 1fr}nav button{font-size:12px}
+ nav{display:grid;grid-template-columns:1fr 1fr}nav button,nav .nav-link{font-size:12px}nav button:last-child{grid-column:1/-1}
  .status-window{grid-template-columns:1fr;text-align:left}.lvl{grid-row:auto;display:flex;align-items:center;gap:14px;text-align:left}.lvl b{font-size:48px}
  .dash-row{grid-template-columns:1fr}.session-bar{grid-template-columns:1fr auto}.session-bar .focus-track{display:none}
  .grades{grid-template-columns:repeat(2,1fr)}.tools{grid-template-columns:1fr}.focus-bar button{width:100%}
