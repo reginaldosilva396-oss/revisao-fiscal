@@ -187,7 +187,7 @@ async function importNovos(){
   // cartão aberto que acabou de ser corrigido: mostra o texto novo na hora
   if(upd&&current){const nc=s.cards.find(x=>x.id===current.id);if(nc&&(nc.back!==current.back||nc.front!==current.front)){const rv=revealed;showCard(nc);if(rv)reveal();}}
   if(tot)notify(`${tot} cartões novos chegaram automaticamente (${n} lote${n>1?'s':''}).`);
-  if(upd)notify(`${upd} cartão${upd>1?'ões':''} corrigido${upd>1?'s':''} automaticamente.`);
+  if(upd)notify(`${upd} ${upd>1?'cartões':'cartão'} corrigido${upd>1?'s':''} automaticamente.`);
  }catch(e){console.warn('Lotes automáticos',e);}finally{importNovos.busy=false;}
 }
 window.App={get state(){return s;},persist,showCard,render,notify,el,reveal,get current(){return current;},setSession(v){session=v;current=null;},get session(){return session;},patternLabel,openEditor};

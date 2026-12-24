@@ -1,6 +1,6 @@
-const CACHE='revisao-fiscal-mobile-v54';
+const CACHE='revisao-fiscal-mobile-v55';
 const IMAGE_CACHE='revisao-fiscal-infographics-v3';
-const ASSETS=['./','./index.html','./style.css?v=30','./infographics.css?v=11','./core.js?v=17','./dicas.js?v=3','./app.js?v=25','./focus.js?v=14','./sync-core.js?v=16','./sync.js?v=14','./mobile.js?v=2','./infographics.js?v=23','./modes.js?v=8','./material-data.js?v=3','./material.js?v=1','./dash.js?v=2','./lotes/revisao-de-bolso.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
+const ASSETS=['./','./index.html','./style.css?v=30','./infographics.css?v=11','./core.js?v=17','./dicas.js?v=3','./app.js?v=26','./focus.js?v=14','./sync-core.js?v=16','./sync.js?v=14','./mobile.js?v=2','./infographics.js?v=23','./modes.js?v=8','./material-data.js?v=3','./material.js?v=1','./dash.js?v=2','./lotes/revisao-de-bolso.json','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(url=>new Request(url,{credentials:'include',cache:'reload'})))).then(()=>self.skipWaiting())));
 // Apaga versões antigas do app e o cache de imagens PNG (substituídas por WebP)
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('revisao-fiscal-mobile-')&&k!==CACHE)||(k.startsWith('revisao-fiscal-infographics-')&&k!==IMAGE_CACHE)).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
