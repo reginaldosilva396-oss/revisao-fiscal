@@ -4,8 +4,14 @@ G=[('CTBGA','00-04','Escrituração e conceitos básicos',[0,1,2,3,4],['Escritur
 ('DCON','03-05','Direitos fundamentais e remédios',[3,4,5],['Direitos fundamentais e rem']),('DCON','09-10','Organização do Estado e Administração Pública',[9,10],['Organização do Estado e Adm']),('DCON','11-13','Legislativo, processo legislativo e Executivo',[11,12,13],[]),('DCON','14','Poder Judiciário',[14],['Poder Judiciário']),('DCON','15','Funções essenciais à Justiça',[15],[]),('DCON','16','Sistema tributário nacional',[16],[]),
 ('ECOFP','00-01','Microeconomia',[0,1],[]),('ECOFP','08-09','Contas nacionais',[8,9],[]),('ECOFP','10-11','Moeda e política monetária',[10,11],['Macro: moeda']),('ECOFP','12-13','Clássico e keynesiano',[12,13],[]),
 ('DTRIB','00-04','Espécies, princípios, competência e legislação',[0,1,2,3,4],[]),('DTRIB','07-08','Lançamento e suspensão',[7,8],[]),('DTRIB','09-10','Extinção, decadência, prescrição e isenção',[9,10],[]),('DTRIB','12-15','Administração tributária, ICMS, ISS e outros',[12,14,15],[]),('DTRIB','16-18','IBS, CBS e repartição de receitas',[16,17,18],[]),
-('DADM','06','Atos administrativos',[5,6],[]),('DADM','08','Licitações',[7,8],['Licitações (Lei']),('DADM','imp','Improbidade e Lei Anticorrupção',[],['Improbidade']),('AUD','03-05','Amostragem, fraude, risco e evidência',[3,4,5],[]),('AUD','06','Controle interno e contingências',[6],[]),('DEMP','00-01','Empresário, estabelecimento e nome',[0,1],[]),
+('DADM','06','Atos administrativos',[5,6],[]),('DADM','08','Licitações',[7,8],['Licitações (Lei']),('DADM','imp','Improbidade e Lei Anticorrupção',[],['Improbidade']),('AUD','03-05','Amostragem, fraude, risco e evidência',[3,4,5],[]),('AUD','06b','Princípios, PED e provisões',[],[]),('AUD','06','Controle interno e contingências',[6],[]),('DEMP','00-01','Empresário, estabelecimento e nome',[0,1],[]),
 ('TINFO','00-02','Dados, SGBD e transações',[0,2],[]),('TINFO','03-05','Modelos e normalização',[3,4,5],[]),('TINFO','06-08','SQL, data warehouse e OLAP',[6,7,8],[]),('TINFO','11-13','Big Data, Hadoop e NoSQL',[11,12,13],[]),('TINFO','53','Qualidade de dados',[53],[]),('PORT','pont','Pontuação',[],['Pontuação'])]
+# faixa complementar: escolhe pelo começo do id do cartão, para não mexer na faixa que já existe
+IDS={('AUD','06b'):('rev-aud-06b-','Aula 06 (complemento)')}
+# texto falado de respostas em tabela que soariam mal lidas linha a linha
+FALA={'rev-aud-06b-20261224-001':'O controle contábil protege os ativos e produz dados contábeis confiáveis. Exemplos: segregação de funções, autorização, controle físico de ativos e auditoria interna. O controle administrativo ajuda na condução ordenada dos negócios. Exemplos: controle de qualidade, treinamento, análise de lucratividade e comparação do orçado com o incorrido. O auditor externo avalia os contábeis, e só avalia os administrativos se eles influenciarem os relatórios contábeis.',
+'rev-aud-06b-20261224-010':'Na saída de recursos: se for provável, reconhece provisão, desde que o valor seja estimável. Se for possível, só divulga. Se for remota, não divulga. Na entrada de benefícios: se for praticamente certa, reconhece, porque deixou de ser contingente. Se for provável, só divulga. Se for menos que provável, não divulga.',
+'rev-aud-06b-20261224-015':'O planejamento olha para as transações: o volume, as entradas que geram várias transações simultâneas sem validação independente, e as trocas eletrônicas com outras entidades. O programa de trabalho examina os sistemas: a segurança, a estrutura e confiabilidade, e a integração com os registros contábeis.'}
 SUBJ={'CTBGA':'Contabilidade','DCON':'Direito Const','ECOFP':'Economia','DTRIB':'Direito Trib','DADM':'Direito Adm','TINFO':'Tecnologia','AUD':'Auditoria','DEMP':'Direito Emp','PORT':'Português'}
 def aulas(l):
     if not l: return ''
@@ -65,6 +71,7 @@ def tracks():
         S=[]
         for c in D:
             hit=any(l in[f'{m}-AULA-{x:02d}' for x in ls] for l in c.get('lessons')or[]) or (c['subject'].startswith(SUBJ[m]) and any(c['topic'].startswith(p) for p in tp))
+            if (m,key) in IDS: hit=c['id'].startswith(IDS[m,key][0])
             if not hit or c['id'] in used: continue
             used.add(c['id']); k=re.sub(r'\W','',c['front'].lower())
             stat[0]+=1
@@ -75,8 +82,8 @@ def tracks():
             P=S[i*len(S)//n:(i+1)*len(S)//n]; 
             if not P: continue
             segs=[]
-            for c in P: segs+=[('q',clean(c['front']) if c.get('type')!='ce' else 'Certo ou errado? '+clean(c['front']),ctx(m,q(c),key)),('a',a(c),ctx(m,a(c),key))]
-            T.append(dict(id=f'treino-{m.lower()}-{key}'+(f'-{i+1}' if n>1 else ''),kind='treino',mat=m,title=ti+(f', parte {i+1}' if n>1 else ''),sub=(aulas(ls) or 'Revisão de bolso' if m!='PORT' else 'Regras de pontuação'),n=len(P),segs=[('n','',f'Treino de perguntas. {N[m]}. {ti}'+(f', parte {i+1}' if n>1 else '')+'. Responda em voz alta antes da resposta.')]+segs))
+            for c in P: segs+=[('q',clean(c['front']) if c.get('type')!='ce' else 'Certo ou errado? '+clean(c['front']),ctx(m,q(c),key)),('a',a(c),ctx(m,FALA.get(c['id']) or a(c),key))]
+            T.append(dict(id=f'treino-{m.lower()}-{key}'+(f'-{i+1}' if n>1 else ''),kind='treino',mat=m,title=ti+(f', parte {i+1}' if n>1 else ''),sub=(IDS.get((m,key),('',''))[1] or aulas(ls) or 'Revisão de bolso' if m!='PORT' else 'Regras de pontuação'),n=len(P),segs=[('n','',f'Treino de perguntas. {N[m]}. {ti}'+(f', parte {i+1}' if n>1 else '')+'. Responda em voz alta antes da resposta.')]+segs))
     rest=[c for c in D if c['id'] not in used]
     return T,stat,rest
 if __name__=='__main__':
