@@ -1,5 +1,5 @@
 // Só guarda a página de áudio. As faixas baixadas ficam em outro cache, controlado pelo botão "Baixar".
-const CACHE='rf-audio-pagina-v2',A=['./','./audio.css?v=1','./audio.js?v=2','./manifest.webmanifest','./faixas/index.json','../icon-192.png','../icon-512.png'];
+const CACHE='rf-audio-pagina-v3',A=['./','./audio.css?v=2','./audio.js?v=3','./manifest.webmanifest','./faixas/index.json','../icon-192.png','../icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(A.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('rf-audio-pagina-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;

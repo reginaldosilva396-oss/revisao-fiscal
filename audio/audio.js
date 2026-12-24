@@ -111,7 +111,7 @@ addEventListener('pagehide',guardar);document.addEventListener('visibilitychange
 $('#p-play').onclick=()=>au.paused?play():au.pause();$('#p-back').onclick=()=>{au.currentTime=Math.max(0,au.currentTime-15);};$('#p-fwd').onclick=()=>{au.currentTime=Math.min(T.dur-.5,au.currentTime+15);};
 $('#p-prev').onclick=()=>pular(-1);$('#p-next').onclick=()=>pular(1);
 $('#p-seek').oninput=e=>{seeking=true;$('#p-cur').textContent=fmt(e.target.value/1000*T.dur);};$('#p-seek').onchange=e=>{au.currentTime=Math.min(T.dur-.5,e.target.value/1000*T.dur);seeking=false;tick();};
-$('#p-open').onclick=()=>{const f=$('#p-full');f.hidden=!f.hidden;$('#p-open').setAttribute('aria-expanded',!f.hidden);};
+$('#p-open').onclick=()=>{const f=$('#p-full');f.hidden=!f.hidden;$('#p-open').setAttribute('aria-expanded',!f.hidden);$('#p-hint').textContent=f.hidden?'Ver texto':'Fechar texto';};
 $('#p-mark').onclick=()=>{const k=mk();if(!k)return;if(S.marks[k])delete S.marks[k];else{const p=par(ci);S.marks[k]={...p,t:T.id,de:`${IDX.materias[T.mat]} · ${T.title}`,em:Date.now()};}save();marcaBtn();$('#nmark').textContent=Object.keys(S.marks).length||'';if(S.kind==='revisar')render();};
 $('#p-again').onclick=()=>{const p=par(ci);if(p){au.currentTime=p.s;play();}};
 $('#p-speed').onclick=()=>{const V=[1,1.25,1.5,1.75,2,.85];S.speed=V[(V.indexOf(S.speed)+1)%V.length];au.playbackRate=au.defaultPlaybackRate=S.speed;save();vel();};
