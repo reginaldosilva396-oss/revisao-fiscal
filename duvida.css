@@ -1,0 +1,22 @@
+/* Painel "Tirar dúvida" (app e página de áudio) */
+#dv-btn{position:fixed;z-index:60;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);min-height:44px;padding:10px 20px;border:1px solid var(--cyan);border-radius:6px;background:#1c5fd6;color:#fff;font:700 15px var(--hud);letter-spacing:.03em;box-shadow:0 6px 24px rgba(0,0,0,.6)}
+#dv-btn[style]{transform:none}
+#dv{position:fixed;z-index:55;right:16px;top:84px;bottom:16px;width:390px;display:flex;flex-direction:column;background:#081226;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.6);color:var(--text);font-size:15.5px;line-height:1.55;text-align:left}
+#dv[hidden]{display:none!important}
+#dv button{min-height:44px;padding:9px 14px;font-size:14px}
+#dv-head{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 16px;border-bottom:1px solid var(--line2)}#dv-head b{flex:1;color:#fff;font:700 16px var(--hud)}
+#dv .dv-quiet{background:none;border-color:transparent;color:var(--cyan);box-shadow:none}
+#dv-conv,#dv-cfg{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:14px 16px}
+#dv-quote{margin:0 0 14px;padding:10px 12px;background:rgba(79,184,255,.1);border-radius:6px;color:var(--muted);font-size:14px;white-space:pre-line}
+#dv-log .dv-p{margin:16px 0 8px;font-weight:650;color:var(--cyan)}#dv-log .dv-a p{margin:0 0 10px}#dv-log ul,#dv-log ol,#dv-cfg ol{margin:0 0 10px;padding-left:20px}#dv-log li,#dv-cfg li{margin:4px 0}#dv-log b{color:#fff}
+#dv .dv-note{color:var(--muted);font-size:13px}
+#dv-foot{border-top:1px solid var(--line2);padding:10px 12px calc(12px + env(safe-area-inset-bottom))}#dv-status{margin:0 0 8px;color:var(--gold);font-size:14px}#dv-status:empty{display:none}
+#dv textarea,#dv input{display:block;width:100%;margin:0;padding:10px 12px;font:16px/1.4 inherit;font-family:inherit;color:var(--text);background:#040a18;border:1px solid var(--line);border-radius:6px;resize:none;min-height:0}
+#dv .dv-row{display:flex;gap:8px;margin-top:8px}#dv .dv-row button{flex:1}
+#dv-send,#dv .dv-go{background:#1c5fd6;border-color:var(--cyan);color:#fff}
+#dv-mic[aria-pressed=true]{border-color:var(--bad,#ff5c7a);background:rgba(255,92,122,.18);color:#fff}
+@media(min-width:1000px){.dv-on main{margin-right:422px}}
+@media(min-width:1900px){.dv-on main{margin-right:auto}}
+@media(max-width:699px){#dv{left:0;right:0;top:auto;bottom:0;width:auto;max-height:72vh;max-height:72dvh;border-radius:12px 12px 0 0;border-width:1px 0 0}.dv-on{padding-bottom:60vh}#dv-cfg{padding-bottom:calc(16px + env(safe-area-inset-bottom))}}
+dialog #dv{top:16px}
+body:has(#player:not([hidden])) #dv-btn:not([style]){bottom:calc(92px + env(safe-area-inset-bottom))}
