@@ -2,7 +2,9 @@
 // Usado no app e na página de áudio. A chave fica só neste aparelho e vai apenas para o Google.
 (()=>{'use strict';
 const KEY='revisao-fiscal-gemini',API='https://generativelanguage.googleapis.com/v1beta/';
-const MODELOS=['gemini-3.8-flash','gemini-flash-latest','gemini-3.5-flash-lite']; // se um estiver sem cota ou fora do ar, tenta o próximo
+// Todos gratuitos. O 3.8 às vezes segura o pedido sem responder: passado o limite de espera, tenta o próximo.
+const MODELOS=['gemini-3.8-flash','gemini-3.6-flash','gemini-3.5-flash-lite','gemini-3.1-flash-lite'],ESPERA=10000,PAUSA=15000;
+let bom=null; // modelo que respondeu por último nesta sessão: vai primeiro na próxima pergunta
 const Voz=window.SpeechRecognition||window.webkitSpeechRecognition;
 const mk=(t,p={},...k)=>{const e=document.createElement(t);for(const[a,v]of Object.entries(p)){if(a==='text')e.textContent=v;else if(a.startsWith('on'))e[a]=v;else e.setAttribute(a,v);}e.append(...k);return e;};
 const chave=()=>{try{return localStorage.getItem(KEY)||'';}catch{return '';}};
@@ -19,7 +21,7 @@ const pe=mk('div',{id:'dv-foot'},status,campo,mk('div',{class:'dv-row'},mic,envi
 const kIn=mk('input',{id:'dv-key',type:'password',autocomplete:'off',spellcheck:'false','aria-label':'Chave do Gemini',placeholder:'Cole a chave aqui'});
 const kSt=mk('p',{class:'dv-st',role:'status','aria-live':'polite'}),kOk=mk('button',{type:'button',class:'dv-go',text:'Salvar chave'}),kDel=mk('button',{type:'button',text:'Remover deste aparelho'});
 const cfg=mk('div',{id:'dv-cfg',hidden:''},mk('p',{text:'Para responder, o app usa o Gemini com uma chave sua. Faça isso uma vez em cada aparelho.'}),
- mk('ol',{},mk('li',{},'Abra ',mk('a',{href:'https://aistudio.google.com/apikey',target:'_blank',rel:'noopener',text:'aistudio.google.com/apikey'}),' com a sua conta Google.'),mk('li',{text:'Toque em "Create API key" e copie a chave.'}),mk('li',{text:'Cole abaixo e salve.'})),
+ mk('ol',{},mk('li',{},'Abra ',mk('a',{href:'https://aistudio.google.com/apikey',target:'_blank',rel:'noopener',text:'aistudio.google.com/apikey'}),' com a sua conta Google.'),mk('li',{text:'Toque em "Criar chave de API" (Create API key) e copie a chave.'}),mk('li',{text:'Cole abaixo e salve.'})),
  kIn,mk('div',{class:'dv-row'},kOk,kDel),kSt,mk('p',{class:'dv-note',text:'A chave fica guardada só neste navegador: não vai para a sincronização nem para o backup. No plano gratuito, o Google pode usar as perguntas para melhorar os produtos dele. Não inclua dados pessoais.'}));
 const engr=mk('button',{type:'button',class:'dv-quiet',text:'Chave'}),fechar=mk('button',{type:'button',class:'dv-quiet',text:'Fechar'});
 const painel=mk('aside',{id:'dv',role:'dialog','aria-label':'Tirar dúvida',hidden:''},mk('div',{id:'dv-head'},mk('b',{text:'Tirar dúvida'}),engr,fechar),cfg,conv,pe);
@@ -125,21 +127,34 @@ async function falhou(r){
  if(r.status===401||/API_KEY_INVALID|API key not valid|API key expired/i.test(rs+m))return new Falha('A chave do Gemini não é válida ou expirou. Cole outra (botão Chave).','chave');
  if(r.status===403)return new Falha('O Google recusou esta chave para o Gemini. Crie outra em aistudio.google.com/apikey.','chave');
  if(r.status===429)return new Falha('O limite gratuito acabou por agora. Espere um pouco e tente de novo.','outro');
- if(r.status===404||r.status>=500)return new Falha('O Gemini está fora do ar no momento. Tente de novo em instantes.','outro');
+ if([400,404,408].includes(r.status)||r.status>=500)return new Falha('O Gemini está fora do ar no momento. Tente de novo em instantes.','outro');
  return new Falha('O Gemini não aceitou o pedido ('+r.status+').','fim');
 }
 async function gerar(corpo,sinal,cada){
  let ult;
- for(const m of MODELOS){
-  const r=await fetch(API+'models/'+m+':streamGenerateContent?alt=sse',{method:'POST',signal:sinal,headers:{'x-goog-api-key':chave(),'Content-Type':'application/json'},body:JSON.stringify(corpo)});
-  if(!r.ok){ult=await falhou(r);if(ult.tipo==='outro')continue;throw ult;}
-  const rd=r.body.getReader(),dc=new TextDecoder();let buf='',txt='',fim='';
-  const come=l=>{if(!l.startsWith('data:'))return;let j;try{j=JSON.parse(l.slice(5));}catch{return;}
-   const c=j.candidates?.[0];for(const p of c?.content?.parts||[])if(p.text&&!p.thought)txt+=p.text;
-   if(c?.finishReason)fim=c.finishReason;if(j.promptFeedback?.blockReason)fim='SAFETY';cada(txt);};
-  for(;;){const{value,done}=await rd.read();buf+=done?dc.decode()+'\n':dc.decode(value,{stream:true});const L=buf.split(/\r?\n/);buf=L.pop();L.forEach(come);if(done)break;}
-  if(!txt)throw new Falha(fim==='SAFETY'?'O Gemini bloqueou esta pergunta. Tente escrever de outro jeito.':'A resposta veio vazia. Tente de novo.','fim');
-  return{txt,cortada:fim==='MAX_TOKENS'};
+ for(const m of bom?[bom,...MODELOS.filter(x=>x!==bom)]:MODELOS){
+  const c=new AbortController(),para=()=>c.abort();let lento=false,rel,txt='',fim='';
+  const conta=ms=>{clearTimeout(rel);rel=setTimeout(()=>{lento=true;c.abort();},ms);};
+  sinal.addEventListener('abort',para,{once:true});if(sinal.aborted)c.abort();conta(ESPERA);
+  try{
+   const r=await fetch(API+'models/'+m+':streamGenerateContent?alt=sse',{method:'POST',signal:c.signal,headers:{'x-goog-api-key':chave(),'Content-Type':'application/json'},body:JSON.stringify(corpo)});
+   if(!r.ok){ult=await falhou(r);if(ult.tipo!=='outro')throw ult;}
+   else{
+    const rd=r.body.getReader(),dc=new TextDecoder();let buf='';
+    const come=l=>{if(!l.startsWith('data:'))return;let j;try{j=JSON.parse(l.slice(5));}catch{return;}
+     const k=j.candidates?.[0];let novo=false;for(const p of k?.content?.parts||[])if(p.text&&!p.thought){txt+=p.text;novo=true;}
+     if(k?.finishReason)fim=k.finishReason;if(j.promptFeedback?.blockReason)fim='SAFETY';if(novo){conta(PAUSA);cada(txt);}};
+    for(;;){const{value,done}=await rd.read();buf+=done?dc.decode()+'\n':dc.decode(value,{stream:true});const L=buf.split(/\r?\n/);buf=L.pop();L.forEach(come);if(done)break;}
+    if(txt){bom=m;return{txt,cortada:fim==='MAX_TOKENS'};}
+    if(fim==='SAFETY')throw new Falha('O Gemini bloqueou esta pergunta. Tente escrever de outro jeito.','fim');
+    ult=new Falha('A resposta veio vazia. Tente de novo.','outro');
+   }
+  }catch(e){
+   if(!lento||sinal.aborted)throw e;
+   if(txt){bom=null;return{txt,cortada:true};} // parou no meio: fica o que já chegou
+   ult=new Falha('O Gemini está sobrecarregado e não respondeu. Sua pergunta continua aqui: tente de novo em alguns minutos.','outro');
+  }finally{clearTimeout(rel);sinal.removeEventListener('abort',para);}
+  if(bom===m)bom=null;diz('Está demorando. Tentando outro modelo…');
  }
  throw ult;
 }
@@ -155,7 +170,7 @@ async function perguntar(){
   const r=await gerar({systemInstruction:{parts:[{text:REGRA}]},contents:[...conversa,eu],generationConfig:{maxOutputTokens:3000,thinkingConfig:{thinkingLevel:'low'}}},ac.signal,t=>{if(pedido!==ac)return;if(!parcial&&t){diz('');caixa.previousElementSibling.scrollIntoView({block:'start'});}parcial=t;caixa.replaceChildren(...formata(t));});
   if(pedido!==ac)return;
   conversa.push(eu,{role:'model',parts:[{text:r.txt}]});if(conversa.length>12)conversa.splice(2,2);
-  caixa.append(mk('p',{class:'dv-note',text:(r.cortada?'A resposta ficou longa e foi cortada. ':'')+'Resposta de IA: confira artigo e norma no seu PDF.'}));diz('');
+  caixa.append(mk('p',{class:'dv-note',text:(r.cortada?'A resposta foi cortada antes do fim. ':'')+'Resposta de IA: confira artigo e norma no seu PDF.'}));diz('');
  }catch(e){
   if(pedido!==ac&&pedido!==null)return;
   if(!parcial){caixa.previousElementSibling.remove();caixa.remove();if(!campo.value)campo.value=q;}
