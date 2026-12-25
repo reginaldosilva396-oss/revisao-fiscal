@@ -35,20 +35,21 @@
   return [];
  }
  // ---------- pré-teste: matéria → aulas (várias) ou assunto ----------
+ const SEM='SEM-AULA'; // botão para os cartões da matéria que não são de uma aula (ex.: prova)
  const lessonNum=l=>{const m=l.match(/-AULA-(\d+)$/);return m?+m[1]:9999;};
- const shortLesson=l=>{const m=l.match(/-AULA-(\d+)$/);return m?'Aula '+m[1]:l;};
+ const shortLesson=l=>{const m=l.match(/-AULA-(\d+)$/);return m?'Aula '+m[1]:l===SEM?'Sem aula':l;};
  const ptMem=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('rf-pretest')||'{}')[k];const o=JSON.parse(localStorage.getItem('rf-pretest')||'{}');o[k]=v;localStorage.setItem('rf-pretest',JSON.stringify(o));}catch(e){return undefined;}};
  let ptSel=new Set();
  function ptData(subject){
   const c=active().filter(x=>x.subject===subject),les=new Map(),top=new Map();
-  for(const x of c){for(const l of x.lessons||[]){if(!les.has(l))les.set(l,[]);les.get(l).push(x);}if(!top.has(x.topic))top.set(x.topic,[]);top.get(x.topic).push(x);}
+  for(const x of c){for(const l of x.lessons?.length?x.lessons:[SEM]){if(!les.has(l))les.set(l,[]);les.get(l).push(x);}if(!top.has(x.topic))top.set(x.topic,[]);top.get(x.topic).push(x);}
   return {les:[...les.entries()].sort((a,b)=>lessonNum(a[0])-lessonNum(b[0])||a[0].localeCompare(b[0])),top:[...top.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt'))};
  }
  function ptInit(){
   ptN=active().length;const subs=new Map();for(const x of active())subs.set(x.subject,(subs.get(x.subject)||0)+1);
   const ss=$('pt-subject');ss.replaceChildren();
   for(const [k,n]of [...subs.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt')))ss.append(new Option(k+' ('+n+')',k));
-  const last=ptMem('subject');if(last&&subs.has(last))ss.value=last;
+  const last=R.subjectName(ptMem('subject'));if(last&&subs.has(last))ss.value=last;
   ss.onchange=()=>{ptMem('subject',ss.value);ptSel=new Set();ptFill();};
   $('pt-topic').onchange=ptCount;$('pt-weak').onchange=()=>{ptMem('weak',$('pt-weak').checked);ptCount();};$('pt-weak').checked=!!ptMem('weak');
   ptSel=new Set((ptMem('lessons')||[]).filter(l=>ptData(ss.value).les.some(([k])=>k===l)));
@@ -78,7 +79,7 @@
   return c=>{const p=s.progress[c.id];if(!p||!p.due)return true;if((p.lapses||0)>0||last[c.id]===0)return true;const r=R.retrievability(p);return Number.isFinite(r)&&r<.85;};
  }
  function ptCount(){
-  const p=ptPicked(),n=p.cards.length;window.Material?.showPick($('pt-subject').value,[...ptSel],!!$('pt-topic').value);
+  const p=ptPicked(),n=p.cards.length;window.Material?.showPick($('pt-subject').value,[...ptSel].filter(l=>l!==SEM),!!$('pt-topic').value);
   ptRanked=ptRank(p.cards);$('pt-choose').hidden=!n;ptPickN();
  }
  // ---------- escolha dos cartões: quantidade e, se quiser, um por um ----------

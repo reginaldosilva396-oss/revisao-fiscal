@@ -75,10 +75,50 @@ function migrateProgress(p){
  if(!out.lastReview){const d=new Date(p.due);d.setDate(d.getDate()-Math.round(out.s));out.lastReview=d.toISOString();}
  return out;
 }
+// ---------- matéria e aula ----------
+// Cartões antigos chegaram com outro nome de matéria e sem "lessons"; aqui eles entram na matéria certa,
+// com a aula lida das fontes (ex.: "curso-220893-aula-12-…") ou, em último caso, do assunto.
+const SUBJECT_ALIAS={'Economia':'Economia e Finanças Públicas','Contabilidade Geral':'Contabilidade Geral e Avançada','Auditoria':'Auditoria Privada','Língua Portuguesa':'Português'};
+const SIGLA={'Direito Tributário':'DTRIB','Direito Constitucional':'DCON','Direito Administrativo':'DADM','Contabilidade Geral e Avançada':'CTBGA','Economia e Finanças Públicas':'ECOFP','Tecnologia da Informação':'TINFO','Auditoria Privada':'AUD','Português':'PORT','Raciocínio Lógico':'RLOG','Estatística':'ESTAT','Matemática Financeira':'MATFI','Direito Civil':'DCIV','Direito Empresarial':'DEMP'};
+const TOPIC_LESSON=[
+ ['DADM',/improbidade|anticorrupcao/,['15']],
+ ['DADM',/licitac/,['07']],
+ ['DCON',/poder judiciario/,['14']],
+ ['ECOFP',/keynes|demanda efetiva|multiplicador|orcamento equilibrado/,['13']],
+ ['ECOFP',/classic|lei de say|teoria quantitativa/,['12']],
+ ['ECOFP',/monetari|\bmoeda|selic|compulsorio|redesconto/,['10','11']],
+ ['ECOFP',/balanco de pagamentos/,['09']],
+ ['ECOFP',/contas nacionais|\bpib\b|agregados macro/,['08']],
+ ['ECOFP',/engel|efeito renda|efeito substituicao|indiferenca|restricao orcamentaria|consumidor/,['02']],
+ ['ECOFP',/elasticidade/,['01']],
+ ['ECOFP',/oferta|demanda|escassez|possibilidades de producao|\bcpp\b|custo de oportunidade/,['00']],
+];
+const subjectName=x=>SUBJECT_ALIAS[x]||x;
+function guessLessons(c){
+ const sg=SIGLA[subjectName(c.subject)];if(!sg)return [];
+ const src=(c.sources||[]).join('\n'),n=new Set(),out=()=>[...n].sort().map(x=>sg+'-AULA-'+x);
+ for(const m of src.matchAll(/curso-\d+-aula-(\d{2})\b/g))n.add(m[1]);
+ if(n.size)return out();
+ for(const m of src.matchAll(/\baulas?\s+(\d{1,2}(?:\s*(?:,|e|a|-)\s*\d{1,2}\b)*)/gi)){
+  const range=m[1].match(/^(\d+)\s*(?:a|-)\s*(\d+)$/);
+  if(range&&+range[2]-+range[1]<10)for(let i=+range[1];i<=+range[2];i++)n.add(String(i).padStart(2,'0'));
+  else for(const x of m[1].match(/\d+/g))n.add(x.padStart(2,'0'));
+ }
+ if(n.size)return out();
+ const t=norm(c.topic),hit=TOPIC_LESSON.find(([s,re])=>s===sg&&re.test(t));
+ if(hit)hit[2].forEach(x=>n.add(x));
+ return out();
+}
+function normalizeCard(c){
+ const subject=subjectName(c.subject),ls=c.lessons?.length?null:guessLessons(c);
+ if(subject===c.subject&&!ls?.length)return c;
+ return {...c,subject,...(ls?.length?{lessons:ls}:{})};
+}
 function migrate(state){
  let changed=false;const s={...state,progress:{...state.progress}};
  for(const [id,p]of Object.entries(s.progress)){const m=migrateProgress(p);if(m!==p){s.progress[id]=m;changed=true;}}
  if(!s.settings)s.settings={newPerDay:10};
+ if(Array.isArray(s.cards)){const cards=s.cards.map(normalizeCard);if(cards.some((c,i)=>c!==s.cards[i])){s.cards=cards;changed=true;}}
  return changed?s:state;
 }
 
@@ -232,6 +272,7 @@ function importBatch(state,b,opts={}){
   if(old.localEdited||old.conceptId!==c.conceptId||c.changeType!=='wording'){result.conflicts.push(c.id+': edição local ou mudança de conceito; revise manualmente');continue;}
   s.cards[i]=clone(c);result.updated++;
  }
+ s.cards=s.cards.map(normalizeCard);
  s.imports.push({at:new Date().toISOString(),batchId:b.batchId||'',...result});return {state:s,result};
 }
 
@@ -288,7 +329,7 @@ function stats(s,now=new Date()){
 }
 const retrievability=(p,now=new Date())=>Number.isFinite(p?.s)?retr(Math.max(0,(+new Date(now)-Date.parse(p.lastReview||now))/DAY),p.s):0;
 
-const api={empty,validateBatch,importBatch,queue,review,undo,validateBackup,migrate,preview,intervalLabel,day,dueLimit,streak,stats,live,
+const api={subjectName,guessLessons,normalizeCard,empty,validateBatch,importBatch,queue,review,undo,validateBackup,migrate,preview,intervalLabel,day,dueLimit,streak,stats,live,
  guessPattern,patternOf,cleanBack,backParts,backBlocks,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
 if(typeof module!=='undefined')module.exports=api;else root.Revisao=api;
 })(globalThis);

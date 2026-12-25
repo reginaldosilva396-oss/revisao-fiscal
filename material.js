@@ -3,7 +3,7 @@
 // Os PDFs resumem aulas pagas: o app guarda só o endereço; o arquivo abre no Drive com o login do usuário.
 (function(){
  const $=id=>document.getElementById(id),el=window.App.el,PDFS=window.MATERIAL_PDFS||[];
- const SUBJ={DTRIB:'Direito Tributário',DCON:'Direito Constitucional',DADM:'Direito Administrativo',CTBGA:'Contabilidade Geral e Avançada',ECOFP:'Economia',TINFO:'Tecnologia da Informação',AUD:'Auditoria Privada',PORT:'Português',RLOG:'Raciocínio Lógico',ESTAT:'Estatística',MATFI:'Matemática Financeira'};
+ const SUBJ={DTRIB:'Direito Tributário',DCON:'Direito Constitucional',DADM:'Direito Administrativo',CTBGA:'Contabilidade Geral e Avançada',ECOFP:'Economia e Finanças Públicas',TINFO:'Tecnologia da Informação',AUD:'Auditoria Privada',PORT:'Português',RLOG:'Raciocínio Lógico',ESTAT:'Estatística',MATFI:'Matemática Financeira'};
  const url=p=>'https://drive.google.com/file/d/'+p.id+'/view';
  const link=(p,short)=>el('a',{class:'pdf-link',href:url(p),target:'_blank',rel:'noopener'},el('span',{class:'pdf-ico',text:'📄'}),el('span',{},el('b',{text:short?p.aulas:p.sigla+' · '+p.aulas}),' — '+p.assunto));
  // PDFs que cobrem alguma das aulas (sem repetir)
