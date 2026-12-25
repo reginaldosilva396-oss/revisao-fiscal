@@ -1,0 +1,380 @@
+{
+ "schemaVersion": 1,
+ "batchId": "fix-ecofp-08-09-20261225",
+ "source": "Fixação Ativa do Guruja: ECOFP Revisão Aulas 08 e 09 (17 cards não lembrados)",
+ "cards": [
+  {
+   "id": "fix-ecofp-08-09-20261225-001",
+   "conceptId": "fix-ecofp-08-09-20261225-001",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O que a Macroeconomia estuda?",
+   "back": "O comportamento da economia como um todo, por meio dos agregados (PIB, inflação, desemprego, crescimento).\nMicroeconomia: olha cada consumidor, empresa e mercado.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 1: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 08"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Ela olha a floresta ou cada árvore?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-002",
+   "conceptId": "fix-ecofp-08-09-20261225-002",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O que é o Produto em Macroeconomia?",
+   "back": "O valor de todos os bens e serviços FINAIS produzidos em um período.\nBem intermediário fica fora, para não contar duas vezes.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 3: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 08, p. 20 a 28"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Qual palavra da definição evita a dupla contagem?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-003",
+   "conceptId": "fix-ecofp-08-09-20261225-003",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Qual é a identidade básica das Contas Nacionais?",
+   "back": "PRODUTO = RENDA = DESPESA (dispêndio)\nO que foi produzido virou renda de alguém e foi comprado por alguém.\nO que não foi vendido entra como estoque, no investimento. Por isso a igualdade sempre fecha.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 7: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 08, p. 20 a 25"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Um picolé de R$ 10: quanto foi produzido, quanto virou renda e quanto foi gasto?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-004",
+   "conceptId": "fix-ecofp-08-09-20261225-004",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O que é o Produto Nacional Bruto (PNB)?",
+   "back": "O valor dos bens e serviços finais produzidos por fatores de propriedade dos RESIDENTES do país, dentro ou fora do território.\nPNB = PIB − RLEE (renda líquida enviada ao exterior)\nPIB: importa ONDE foi produzido\nPNB: importa DE QUEM é o fator",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 8: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 08, p. 28 a 33"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Interno olha o mapa. Nacional olha o quê?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-005",
+   "conceptId": "fix-ecofp-08-09-20261225-005",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Qual é a diferença entre preço de mercado e custo de fatores?",
+   "back": "Preço de mercado: o que o comprador paga, com impostos indiretos e já barateado pelos subsídios.\nCusto de fatores: o que remunera quem produziu (salários, juros, lucros e aluguéis).\nCusto de fatores = preço de mercado − impostos indiretos + subsídios",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 9: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 08, p. 28 a 33"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "O imposto infla o preço e o subsídio barateia. Para voltar ao custo, desfaça os dois.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-006",
+   "conceptId": "fix-ecofp-08-09-20261225-006",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Como se mede o PIB pela ótica da PRODUÇÃO?",
+   "back": "Soma dos VALORES ADICIONADOS em cada etapa.\nValor adicionado = valor da produção − consumo intermediário\nExemplo: trigo 40, farinha 70, pão 120. PIB = 40 + 30 + 50 = 120",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 19: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 08, p. 20 a 25"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Quanto cada etapa acrescentou ao que comprou da anterior?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-007",
+   "conceptId": "fix-ecofp-08-09-20261225-007",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Como se mede o PIB pela ótica da RENDA?",
+   "back": "Soma das remunerações dos fatores: SALÁRIOS + JUROS + LUCROS + ALUGUÉIS.\nEssa soma dá o PIB a custo de fatores.\nPara chegar ao preço de mercado: some os impostos indiretos e tire os subsídios.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 20: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 08, p. 20 a 25"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Trabalho, capital emprestado, empresa e imóvel: quanto cada um recebe?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-008",
+   "conceptId": "fix-ecofp-08-09-20261225-008",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O que é o Balanço de Pagamentos?",
+   "back": "O registro das transações econômicas entre RESIDENTES e NÃO RESIDENTES de um país, em um período.\nÉ fluxo, não estoque.\nResidente se define pelo centro de interesse econômico, não pela nacionalidade.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 11: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 4 a 8"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Quem está em cada ponta da transação?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-009",
+   "conceptId": "fix-ecofp-08-09-20261225-009",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Transações correntes, conta capital, erros e omissões e mais uma. Qual conta falta na estrutura do Balanço de Pagamentos?",
+   "back": "A conta FINANCEIRA.\nEla registra investimento direto, investimento em carteira, derivativos, empréstimos e ativos de reserva.\nFechamento: transações correntes + conta capital + erros e omissões = conta financeira",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 12: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 9 a 41"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Onde entram os empréstimos e as reservas?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-010",
+   "conceptId": "fix-ecofp-08-09-20261225-010",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Frete e seguros são registrados na balança comercial.",
+   "back": "Entram em SERVIÇOS.\nA balança comercial registra só os bens, pelo valor FOB, sem frete e sem seguro.\nVocê marcou Certo.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 13: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 9 a 31"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Frete é uma mercadoria ou algo que alguém faz por você?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-011",
+   "conceptId": "fix-ecofp-08-09-20261225-011",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Royalties e aluguéis são contabilizados na balança de serviços.",
+   "back": "Pagar pelo USO de marca, patente ou equipamento é contratar um serviço.\nComprar a marca ou a patente, em vez de usar: conta capital.\nVocê marcou Errado.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 14: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 9 a 31"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Usar ou comprar: qual dos dois é royalty?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-012",
+   "conceptId": "fix-ecofp-08-09-20261225-012",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Dividendos e reinvestimento de lucros fazem parte da conta capital.",
+   "back": "São RENDA PRIMÁRIA, dentro das transações correntes: remuneram o capital.\nNo lucro reinvestido, a contrapartida vai para a conta financeira, como investimento direto.\nVocê marcou Certo.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 15: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 9 a 48"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "É a remuneração de um fator de produção ou a transferência de um patrimônio?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-013",
+   "conceptId": "fix-ecofp-08-09-20261225-013",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Renda primária × renda secundária, com exemplos",
+   "back": "Pergunte: alguém recebeu por ter cedido trabalho ou capital, ou recebeu de graça?",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 21: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 9 a 31"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Uma tem contrapartida e a outra não.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "par",
+   "table": {
+    "a": "Renda primária",
+    "b": "Renda secundária",
+    "rows": [
+     [
+      "O que é",
+      "Remuneração de um fator de produção",
+      "Transferência sem contrapartida"
+     ],
+     [
+      "Exemplos",
+      "Salários, juros, lucros e dividendos",
+      "Doações e dinheiro enviado à família"
+     ],
+     [
+      "Nome antigo (BPM5)",
+      "Rendas",
+      "Transferências unilaterais"
+     ],
+     [
+      "Onde fica",
+      "Transações correntes",
+      "Transações correntes"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-014",
+   "conceptId": "fix-ecofp-08-09-20261225-014",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "Em qual conta do Balanço de Pagamentos entram as transferências de bens não financeiros não produzidos? E o patrimônio de migrantes?",
+   "back": "Bens não financeiros não produzidos (marcas, patentes, recursos naturais): conta CAPITAL.\nPatrimônio de migrantes: conta capital na regra antiga (BPM5). No BPM6, ficou FORA do balanço.\nCuidado: o card do Guruja põe os dois na mesma conta. Se a questão citar o BPM6, vale a regra nova.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 22: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 9 a 31 e 49"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Não é renda, não é empréstimo: é patrimônio trocando de dono.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-015",
+   "conceptId": "fix-ecofp-08-09-20261225-015",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O que representa um déficit em conta corrente (transações correntes)?",
+   "back": "O país gastou mais do que a própria renda.\nA diferença é coberta por POUPANÇA EXTERNA: déficit de 70 = poupança externa de +70.\nComo se financia: entrada de capital estrangeiro ou queda das reservas.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 16: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 12 e 37 a 41"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Quem gasta mais do que ganha precisa do dinheiro de quem?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-016",
+   "conceptId": "fix-ecofp-08-09-20261225-016",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O que significa saldo positivo no Balanço de Pagamentos?",
+   "back": "Entraram mais divisas do que saíram, e as RESERVAS internacionais aumentaram.\nNo registro contábil, o balanço sempre fecha. O \"superávit\" é o resultado antes de contar a variação das reservas.",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 17: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 37 a 41"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Se sobrou dólar no período, onde ele foi parar?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "fix-ecofp-08-09-20261225-017",
+   "conceptId": "fix-ecofp-08-09-20261225-017",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O que o país pode fazer quando o saldo do Balanço de Pagamentos é negativo?",
+   "back": "Para cobrir o déficit (capitais compensatórios):\n• Usar as reservas internacionais\n• Tomar empréstimo de regularização, como o do FMI\nPara corrigir a causa:\n• Desvalorizar o câmbio, o que estimula exportações e encarece importações\n• Subir os juros, para atrair capital externo",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 18: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 12 e 37 a 41"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Primeiro pague a conta. Depois ataque a causa.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  }
+ ]
+}
