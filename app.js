@@ -198,7 +198,9 @@ if('serviceWorker'in navigator&&location.protocol!=='file:'){
  // Atualização automática: procura versão nova ao abrir e ao voltar para o app; quando ela assume, recarrega uma vez
  // (a revisão em andamento fica salva e aparece em "Continuar").
  let hadController=!!navigator.serviceWorker.controller,reloaded=false;
- navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!reloaded){reloaded=true;location.reload();}hadController=true;});
+ // Nunca no meio do uso: se você já tocou na página, a versão nova só entra na próxima vez que o app for aberto.
+ let emUso=false;for(const ev of ['pointerdown','keydown'])document.addEventListener(ev,()=>{emUso=true;},{capture:true,once:true});
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!reloaded&&!emUso){reloaded=true;location.reload();}hadController=true;});
  navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>{
   const check=()=>reg.update().catch(()=>{});
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')check();});
