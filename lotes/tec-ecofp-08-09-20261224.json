@@ -1,0 +1,375 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-ecofp-08-09-20261224",
+ "source": "Erros do Tec: ECOFP aulas 08 e 09 (questões e Teste)",
+ "cards": [
+  {
+   "id": "tec-ecofp-08-09-20261224-001",
+   "conceptId": "ecofp-tec-3738721",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Y = 2.000, T = 400, C = 1.200, G = 500, FBKF = 350, X = 250, M = 300. Quais são a poupança privada, a do governo e a externa?",
+   "back": "Privada: Y − T − C = 2.000 − 400 − 1.200 = 400\nGoverno: T − G = 400 − 500 = −100\nExterna: M − X = 300 − 250 = +50\nProva: 400 − 100 + 50 = 350, igual ao investimento.\nVocê marcou 400, 100 e −50: inverteu o sinal das duas últimas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3738721",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "No fim, some as três: o total tem de bater com o investimento.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-002",
+   "conceptId": "ecofp-tec-1888945",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Laranja vale 20, morango vale 10 e o suco feito com os dois vale 50. Qual é o produto agregado, o valor adicionado e o valor bruto da produção?",
+   "back": "Produto agregado: 50, só o bem final\nValor adicionado: 20 + 10 + (50 − 30) = 50\nValor bruto da produção: 20 + 10 + 50 = 80, conta tudo, com dupla contagem\nVocê marcou 20, 20 e 80: usou só o valor adicionado na etapa do suco e esqueceu o das frutas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1888945",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Quem colheu as frutas também adicionou valor. Quantas etapas existem?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-003",
+   "conceptId": "ecofp-tec-2570881",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "A igualdade entre produto e dispêndio decorre do conceito de produto, que engloba todos os destinos possíveis da produção.",
+   "back": "Quem engloba todos os destinos da produção é o conceito de dispêndio: consumo, investimento, governo e exportações líquidas.\nProduto: o que foi produzido.\nRenda: a remuneração dos fatores de produção. Essa era a alternativa certa da questão.\nVocê marcou esta afirmação como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2570881",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "\"Destino\" responde à pergunta \"quem comprou?\". Isso é qual das três óticas?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-004",
+   "conceptId": "ecofp-tec-3176963",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "O PNB reúne os bens e serviços finais produzidos pelos fatores nacionais, dentro e fora do país, excluída a depreciação.",
+   "back": "A primeira parte está certa. O erro é a depreciação: \"bruto\" quer dizer que ela está incluída.\nSem depreciação, o agregado seria o PNL (líquido).\nA alternativa certa dizia que o PIB nominal é medido a preços correntes, sem ajuste pela inflação.\nVocê marcou esta afirmação como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3176963",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Olhe para a letra B da sigla. O que ela promete?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-005",
+   "conceptId": "ecofp-tec-3041618",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "O PIB é uma medida de bem-estar: quanto maior o PIB, maior o bem-estar da nação.",
+   "back": "O PIB mede produção, não bem-estar.\nEle pode crescer com renda concentrada, poluição ou reconstrução depois de um desastre. Também ignora lazer e trabalho doméstico.\nVocê marcou Certo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3041618",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Reconstruir uma cidade depois de uma enchente aumenta o PIB. As pessoas ficaram melhor?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-006",
+   "conceptId": "ecofp-tec-2414620",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "A soma das remunerações dos fatores (salários, juros, lucros e aluguéis) dá o PIB a custo de fatores ou o PNB a custo de fatores?",
+   "back": "PIB a custo de fatores.\nA soma considera tudo o que foi pago aos fatores dentro do país, seja quem for o dono deles.\nPara chegar ao PNB, ainda falta descontar a renda líquida enviada ao exterior.\nVocê marcou PNB a custo de fatores.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2414620",
+    "Tec · Aula 08 C01 (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "O enunciado falou em tirar a renda enviada ao exterior?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-007",
+   "conceptId": "ecofp-tec-2621477",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Como sair do PIB a preços de mercado e chegar ao PNB a custo de fatores?",
+   "back": "PNBcf = PIBpm − impostos indiretos + subsídios − RLEE.\nDe mercado para fatores: tire os impostos indiretos e some os subsídios.\nDe interno para nacional: tire a renda líquida enviada ao exterior.\nDepreciação: não mexa, porque o agregado continua bruto.\nVocê marcou \"soma das poupanças pública, privada e externa\". Isso é igual ao investimento, não ao PNB.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2621477",
+    "Tec · Aula 08 C01 (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Compare as siglas letra por letra: o que muda e o que fica igual?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-008",
+   "conceptId": "ecofp-tec-2220293",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "No sistema de quatro contas de Stone, o que caracteriza cada conta?",
+   "back": "Produção: mostra como o PIB se divide. O PIB a custo de fatores menos os salários (excedente operacional bruto) entra no débito.\nApropriação da renda: mostra a renda recebida e o que se faz com ela. Aqui os subsídios e o excedente operacional se compensam no crédito.\nAcumulação de capital: compara o investimento com as poupanças que o financiam, incluindo o saldo externo em conta corrente.\nResto do mundo: é vista pelo lado do estrangeiro. O que pagamos a não residentes é recebimento corrente dessa conta.\nVocê trocou produção com apropriação. A ordem certa era 2, 1, 3 e 4.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2220293",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Produzir, repartir a renda, investir e negociar com fora. Qual conta divide o PIB entre salários e excedente?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-009",
+   "conceptId": "ecofp-tec-2220294",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "No BPM6, os serviços de manutenção e reparo passaram para a conta de bens.",
+   "back": "Foi o contrário: saíram de bens e foram para serviços.\nPara serviços: manutenção, reparo e manufatura sobre insumos de terceiros.\nPara bens: merchanting.\nFora do balanço: transferências de patrimônio de migrantes.\nVocê marcou como falsa a mudança da manufatura, que está certa.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2220294",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "O que se vende no conserto de um avião: um bem ou um trabalho?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-010",
+   "conceptId": "ecofp-tec-1992385",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "No BPM6, os erros e omissões equivalem ao saldo da conta financeira menos os saldos das transações correntes e da conta capital.",
+   "back": "É a identidade do balanço rearrumada.\nTC + conta capital + erros e omissões = conta financeira.\nLogo, erros e omissões = conta financeira − TC − conta capital.\nNa mesma questão, também era verdadeiro que o investimento direto segue o critério de ativos e passivos, sem precisar identificar a matriz.\nVocê marcou as duas como falsas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1992385",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Escreva a identidade do balanço e isole os erros e omissões.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-011",
+   "conceptId": "ecofp-tec-3319988",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Com a lista das transações externas de um único período, dá para afirmar qual é o passivo externo líquido do país?",
+   "back": "Não. As transações do período são fluxo e mostram só quanto o passivo variou.\nPassivo externo líquido: é estoque, o saldo acumulado de passivos menos ativos externos.\nOnde ele aparece: na Posição Internacional de Investimentos, não no balanço de pagamentos.\nVocê marcou Certo para um valor calculado só com as transações do período.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3319988",
+    "Tec · Aulas 08,09 C01 (Teste) (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Extrato do mês ou saldo da conta: o que a lista de transações mostra?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-012",
+   "conceptId": "ecofp-tec-3824056",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Exportações 200, importações 260, serviços −10, renda primária −20, renda secundária +5, conta capital +15. Fora as reservas, os ativos externos subiram 30 e os passivos, 120. O que houve com as reservas?",
+   "back": "Aumentaram em 20.\nTransações correntes: −60 − 10 − 20 + 5 = −85\nMais a conta capital: −85 + 15 = −70, que é a conta financeira total\nConta financeira sem reservas: 30 − 120 = −90\nReservas: −70 − (−90) = +20\nVocê marcou que não se alteraram.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3824056",
+    "Tec · Aula 09 C02 (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "São três passos: TC mais capital, conta financeira sem reservas e, por fim, a diferença entre elas.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-013",
+   "conceptId": "ecofp-tec-3454877",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Importações 100; exportações 200 financiadas pelo próprio exportador; empréstimo recebido 50; doações recebidas 30; investimento direto recebido 40; fretes pagos 5. Quanto variaram as reservas?",
+   "back": "+15.\nEntraram: 50 + 30 + 40 = 120\nSaíram: 100 + 5 = 105\nAs exportações de 200 não trouxeram dólares no período. Como foram financiadas, viraram um direito a receber na conta financeira.\nVocê marcou Certo para 215, que soma os 200 como se tivessem sido pagos à vista.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3454877",
+    "Tec · Aula 09 C02 (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 5,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Procure a palavra \"financiamento\". O dinheiro dessa venda já chegou?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-014",
+   "conceptId": "ecofp-tec-3681174",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "A subsidiária de uma multinacional lucra 100 no Brasil e reinveste tudo aqui. Qual é o lançamento no balanço de pagamentos?",
+   "back": "D Renda primária (lucros reinvestidos) 100\nC Conta financeira (investimento direto no país) 100\nDébito na renda: o lucro pertence ao estrangeiro, então é despesa do Brasil.\nCrédito na conta financeira: o valor volta como investimento e aumenta nosso passivo.\nReservas: não mudam. Transações correntes: pioram em 100.\nVocê marcou o lançamento invertido.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3681174",
+    "Tec · Aula 09 C02 (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "De quem é o lucro? Para o Brasil, isso é receita ou despesa?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-015",
+   "conceptId": "ecofp-tec-3567320",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Transferência entre pessoas físicas × transferência de capital",
+   "back": "Você marcou que a conta capital inclui as transferências entre pessoas físicas. A alternativa certa dizia que as rendas de investimento em carteira compõem a renda primária.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3567320",
+    "Tec · Aula 09 C02 (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Mandar dinheiro para a família muda a propriedade de um ativo?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "par",
+   "table": {
+    "a": "Entre pessoas físicas",
+    "b": "De capital",
+    "rows": [
+     [
+      "Conta",
+      "renda secundária",
+      "conta capital"
+     ],
+     [
+      "Grupo",
+      "transações correntes",
+      "fora das transações correntes"
+     ],
+     [
+      "Exemplo",
+      "dinheiro enviado à família",
+      "perdão de dívida pelo credor"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tec-ecofp-08-09-20261224-016",
+   "conceptId": "ecofp-tec-2447871",
+   "subject": "Economia",
+   "topic": "Macro · Erros do Tec 08-09",
+   "front": "Déficit em transações correntes: o que pode financiá-lo e o que só pioraria a falta de divisas?",
+   "back": "Financiam, porque trazem ou liberam divisas:\nInvestimento estrangeiro no país\nEmpréstimos tomados no exterior\nVenda de ações e títulos a estrangeiros\nUso das reservas internacionais\nNão financia:\nAumentar o controle de empresas no exterior, porque isso manda divisas para fora.\nVocê marcou a queda das reservas como a opção que não servia.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2447871",
+    "Tec · Aula 09 C02 (ECOFP)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Pergunte a cada opção: o dólar entra ou sai do país?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  }
+ ]
+}

@@ -1,0 +1,597 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-ecofp-08-09b-20261224",
+ "source": "Revisão ECOFP Macro Aulas 08 e 09, meta 35 (conceito de PIB e aprofundamentos do BPM)",
+ "cards": [
+  {
+   "id": "rev-ecofp-08-09b-20261224-001",
+   "conceptId": "rev-ecofp-08-09b-20261224-001",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "Quais são os quatro elementos da definição de PIB?",
+   "back": "• Bens e serviços finais\n• Produzidos dentro das fronteiras do país\n• Em determinado período de tempo\n• Avaliados a preços de mercado",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 26"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Responda a quatro perguntas: o quê, onde, quando e a que preço?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-002",
+   "conceptId": "rev-ecofp-08-09b-20261224-002",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "O mesmo pneu pode ser bem final ou bem intermediário?",
+   "back": "Sim. O que define é o uso, não a natureza do produto.\nComprado pelo consumidor na loja: bem final, entra no PIB.\nMontado no carro zero pela fábrica: bem intermediário, já está dentro do preço do carro.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 12"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "O critério está no produto ou no destino que ele recebe?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-003",
+   "conceptId": "rev-ecofp-08-09b-20261224-003",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "Máquinas compradas pelas empresas ficam fora do PIB, porque são usadas para produzir outros bens.",
+   "back": "Máquina é bem de capital e entra no PIB como investimento. Ela não se esgota na produção, só se desgasta aos poucos (depreciação).\nFica fora o bem intermediário, que é totalmente consumido ao produzir o bem final.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 26"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "A máquina some dentro do produto, como a farinha no pão?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-004",
+   "conceptId": "rev-ecofp-08-09b-20261224-004",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "Um carro fabricado em 2025 e vendido pela montadora só em 2026 entra no PIB de qual ano?",
+   "back": "No de 2025, ano da produção, como aumento de estoques (investimento).\nEm 2026, a venda aparece no consumo, mas a queda do estoque compensa. O efeito dessa produção no PIB de 2026 é zero.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 27"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "O PIB mede o que foi vendido ou o que foi produzido no período?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-005",
+   "conceptId": "rev-ecofp-08-09b-20261224-005",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "O trabalho da dona de casa no próprio lar e o jogo do bicho entram no PIB medido a preços de mercado?",
+   "back": "Não. Na regra do curso, fica fora o que não é comercializado no mercado formal, como o serviço doméstico não remunerado e as atividades ilegais.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 28"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Existe um preço de mercado registrado para eles?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-006",
+   "conceptId": "rev-ecofp-08-09b-20261224-006",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "Empresa brasileira no Brasil produz 500; brasileira em Portugal, 350; alemã no Brasil, 800. Quais são o PIB e o PNB do Brasil?",
+   "back": "PIB (território): 500 + 800 = 1.300\nPNB (nacionalidade dos fatores): 500 + 350 = 850\nConferindo: RLEE = 800 − 350 = 450, e 1.300 − 450 = 850.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 30 e 31"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Um agregado olha para o mapa e o outro, para o dono do fator de produção.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-007",
+   "conceptId": "rev-ecofp-08-09b-20261224-007",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "Um aumento dos impostos indiretos pode elevar o PIB a preços de mercado sem aumento da produção.",
+   "back": "O preço de mercado inclui os impostos indiretos.\nPIB a preços de mercado = PIB a custo de fatores + impostos indiretos − subsídios.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 28 e 29"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "O que está embutido no preço que o consumidor paga?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-008",
+   "conceptId": "rev-ecofp-08-09b-20261224-008",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "Em 2018 foram produzidos 93 livros a R$ 22. O preço no ano-base era R$ 20. Quais são o PIB nominal, o PIB real e o deflator?",
+   "back": "PIB nominal: 93 × 22 = 2.046\nPIB real: 93 × 20 = 1.860\nDeflator: 2.046 ÷ 1.860 = 1,10, ou seja, preços 10% acima do ano-base.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 34 e 35"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "A quantidade é a mesma nas duas contas. O que muda é o ano do preço.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-009",
+   "conceptId": "rev-ecofp-08-09b-20261224-009",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "PIB efetivo acima do potencial × abaixo do potencial",
+   "back": "A diferença entre PIB efetivo e PIB potencial é o hiato do produto.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 35"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Produzir além da capacidade empurra os preços para onde?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "par",
+   "table": {
+    "a": "Efetivo > potencial",
+    "b": "Efetivo < potencial",
+    "rows": [
+     [
+      "Hiato do produto",
+      "positivo (inflacionário)",
+      "negativo (deflacionário)"
+     ],
+     [
+      "Pressão sobre os preços",
+      "para cima",
+      "para baixo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-010",
+   "conceptId": "rev-ecofp-08-09b-20261224-010",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "O que é absorção interna e como ela se liga ao PIB?",
+   "back": "Absorção interna = C + I + G, o que famílias, empresas e governo do país gastam.\nPIB = absorção interna + (X − M).\nSe a absorção é maior que o PIB, o país importa mais do que exporta.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 18"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Tire o resto do mundo da conta da despesa. O que sobra?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-011",
+   "conceptId": "rev-ecofp-08-09b-20261224-011",
+   "subject": "Economia",
+   "topic": "Macro · Conceito de PIB",
+   "front": "I = poupança privada + T − G + ? Qual é a expressão da poupança externa?",
+   "back": "Poupança externa = M − X + RLEE − TUR.\nRLEE: renda líquida enviada ao exterior.\nTUR: transferências unilaterais recebidas.\nÉ tudo o que o resto do mundo recebe do país menos tudo o que ele nos paga ou transfere.",
+   "sources": [
+    "Estratégia, ECOFP Aula 08, p. 37"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-08"
+   ],
+   "hint": "Pense do ponto de vista do estrangeiro: o que ele recebe entra somando.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-012",
+   "conceptId": "rev-ecofp-08-09b-20261224-012",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Crédito × débito no balanço de pagamentos",
+   "back": "Em regra, crédito é a origem do recurso e débito é a aplicação, como na contabilidade.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 6 e 7"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Exportar traz divisas. De que lado isso fica?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "par",
+   "table": {
+    "a": "Crédito",
+    "b": "Débito",
+    "rows": [
+     [
+      "Comércio",
+      "exportação de bens e serviços",
+      "importação de bens e serviços"
+     ],
+     [
+      "Rendas",
+      "receitas",
+      "despesas"
+     ],
+     [
+      "Ativos de reserva",
+      "redução",
+      "aumento"
+     ],
+     [
+      "Obrigações",
+      "aumento",
+      "redução"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-013",
+   "conceptId": "rev-ecofp-08-09b-20261224-013",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Máquina importada por 10, com frete de 1 e seguro de 1, tudo pago a não residentes. Quais são os lançamentos?",
+   "back": "D Balança comercial (importações) 10\nD Serviços (transportes) 1\nD Serviços (seguros) 1\nC Ativos de reserva 12\nBens entram pelo valor FOB, sem frete e sem seguro.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 13 e 43"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "O bem é registrado pelo valor FOB. O que o FOB deixa de fora?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-014",
+   "conceptId": "rev-ecofp-08-09b-20261224-014",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Um parente no exterior envia um tablet de 3 de presente para a família no Brasil. Como registrar e o que acontece com as transações correntes?",
+   "back": "D Balança comercial (importações) 3\nC Renda secundária 3\nBalança comercial: piora em 3.\nTransações correntes e reservas: não mudam, porque os dois lados se anulam.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 45"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Entrou algum dólar? Se não, a contrapartida não pode ser em reservas.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-016",
+   "conceptId": "rev-ecofp-08-09b-20261224-016",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Uma empresa brasileira paga 4 de principal e 1 de juros de um empréstimo externo. Quais são os lançamentos?",
+   "back": "D Conta financeira (outros investimentos) 4\nD Renda primária (juros) 1\nC Ativos de reserva 5\nSó os juros afetam as transações correntes.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 46"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Devolver o que pegou emprestado é despesa? E remunerar o empréstimo?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-017",
+   "conceptId": "rev-ecofp-08-09b-20261224-017",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Investimento direto × investimento em carteira",
+   "back": "A linha divisória é a influência sobre a empresa.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 22, 27 e 28"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Qual é o percentual do poder de voto que separa um do outro?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "par",
+   "table": {
+    "a": "Direto",
+    "b": "Em carteira",
+    "rows": [
+     [
+      "Poder de voto",
+      "10% ou mais",
+      "abaixo de 10%"
+     ],
+     [
+      "Exemplos",
+      "abrir fábrica, empréstimo entre empresas do grupo",
+      "ações sem influência, títulos públicos"
+     ],
+     [
+      "Em crises",
+      "mais estável",
+      "mais volátil"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-018",
+   "conceptId": "rev-ecofp-08-09b-20261224-018",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Todo investimento estrangeiro direto aumenta o capital produtivo do país.",
+   "back": "Só o greenfield, que cria capacidade nova, como uma fábrica.\nO brownfield apenas troca o dono de algo que já existe, como numa aquisição de empresa. O balanço de pagamentos registra os dois sem diferenciá-los.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 28"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Comprar uma fábrica pronta cria uma fábrica nova?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-019",
+   "conceptId": "rev-ecofp-08-09b-20261224-019",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Capitais autônomos × capitais compensatórios",
+   "back": "A diferença é o motivo da operação.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 10 e 29"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Qual deles existe para cobrir o buraco do balanço?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "par",
+   "table": {
+    "a": "Autônomos",
+    "b": "Compensatórios",
+    "rows": [
+     [
+      "Objetivo",
+      "têm motivação própria",
+      "financiar o balanço de pagamentos"
+     ],
+     [
+      "Exemplos",
+      "investimento direto, carteira, derivativos, empréstimos comuns",
+      "ativos de reserva, empréstimos de regularização (FMI), atrasados"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-020",
+   "conceptId": "rev-ecofp-08-09b-20261224-020",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Déficit de 70 em transações correntes: qual é o valor da poupança externa?",
+   "back": "+70.\nPoupança externa = − saldo em transações correntes.\nEla é a poupança do resto do mundo, que financia o país. Não é o mesmo que reservas internacionais.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 38 e 39"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Se o país gastou além do que recebeu, quem poupou?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-021",
+   "conceptId": "rev-ecofp-08-09b-20261224-021",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Transações correntes −50, conta capital 5, erros e omissões 0 e conta financeira sem reservas −60. O que acontece com as reservas?",
+   "back": "Aumentam em 15.\nAtivos de reserva = TC + conta capital + erros e omissões − conta financeira sem reservas.\n−50 + 5 + 0 − (−60) = 15.\nÉ o que muitas bancas chamam de superávit do balanço de pagamentos.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 40"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Conta financeira negativa é entrada líquida de recursos. Ela cobre o déficit com sobra?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-022",
+   "conceptId": "rev-ecofp-08-09b-20261224-022",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Balanço de pagamentos × Posição Internacional de Investimentos (PII)",
+   "back": "Os fluxos do balanço de pagamentos, com as variações de preço e câmbio, alteram os estoques da PII.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 32 e 33"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Filme ou fotografia?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "par",
+   "table": {
+    "a": "Balanço de pagamentos",
+    "b": "PII",
+    "rows": [
+     [
+      "Tipo de variável",
+      "fluxo",
+      "estoque"
+     ],
+     [
+      "O que mostra",
+      "transações do período",
+      "saldo de ativos e passivos externos numa data"
+     ],
+     [
+      "Ativos de reserva",
+      "variação das reservas",
+      "total das reservas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-023",
+   "conceptId": "rev-ecofp-08-09b-20261224-023",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "O que mudou do BPM5 para o BPM6?",
+   "back": "Rendas: agora é renda primária.\nTransferências unilaterais: agora é renda secundária.\nMerchanting: saiu de serviços e foi para a balança comercial.\nManufatura sobre insumos de terceiros e reparos: saíram da balança comercial e foram para serviços.\nSinais: importações e despesas aparecem com sinal positivo, e o saldo sai por subtração.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 14, 17, 24 e 49"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "São dois novos nomes, uma troca de lugar entre bens e serviços e uma mudança de sinal.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-024",
+   "conceptId": "rev-ecofp-08-09b-20261224-024",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "No BPM6, um residente compra um carro na Alemanha e o revende na Inglaterra, sem trazê-lo ao Brasil. A operação é registrada em serviços.",
+   "back": "É merchanting, que o BPM6 registra na balança comercial, como exportação líquida de bens. A compra entra como exportação negativa e a revenda, como positiva.\nEm serviços era a regra do BPM5.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 14"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Essa é uma das contas que mudou de lugar na troca do manual.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-025",
+   "conceptId": "rev-ecofp-08-09b-20261224-025",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Uma filial de empresa estrangeira instalada no Brasil é não residente para o balanço de pagamentos.",
+   "back": "É residente. O critério é o centro de interesse econômico, não a nacionalidade.\nPelo mesmo motivo, a filial de empresa brasileira no exterior e a embaixada estrangeira no Brasil são não residentes.",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 8"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Residência depende do passaporte ou de onde está a atividade econômica?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ecofp-08-09b-20261224-026",
+   "conceptId": "rev-ecofp-08-09b-20261224-026",
+   "subject": "Economia",
+   "topic": "Macro · Aprofundamentos do BPM",
+   "front": "Passagem aérea, gasto do turista e prêmio de seguro: em que conta de serviços entra cada um?",
+   "back": "Passagem: transportes.\nHotel, comida e compras do turista: viagens.\nPrêmio de seguro: seguros (uma parte vai para a renda secundária, junto com os sinistros).",
+   "sources": [
+    "Estratégia, ECOFP Aula 09, p. 17 e 18"
+   ],
+   "revision": 1,
+   "priority": 80,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "A pegadinha é a passagem. Ela não fica com os outros gastos do turista.",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp"
+  }
+ ]
+}

@@ -26,6 +26,10 @@
     "rev-aud-06-20261223.json",
     "ref-aud-03-05-20261223.json",
     "ref-port-pontuacao-20261223.json",
-    "ref-ctbga-05-18-20261223.json", "rev-aud-06b-20261224.json"
+    "ref-ctbga-05-18-20261223.json",
+    "rev-aud-06b-20261224.json",
+    "rev-ecofp-08-09b-20261224.json",
+    "correcoes-ecofp-08-09-20261224.json",
+    "tec-ecofp-08-09-20261224.json"
   ]
 }
