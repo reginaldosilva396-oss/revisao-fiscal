@@ -1,5 +1,6 @@
 /* Painel "Tirar dúvida" (app e página de áudio) */
-#dv-btn{position:fixed;z-index:60;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);min-height:44px;padding:10px 20px;border:1px solid var(--cyan);border-radius:6px;background:#1c5fd6;color:#fff;font:700 15px var(--hud);letter-spacing:.03em;box-shadow:0 6px 24px rgba(0,0,0,.6)}
+/* No celular o botão fica 104px acima da borda: a barra "Toque para ver os resultados" do Chrome cobre uns 70px embaixo */
+#dv-btn{position:fixed;z-index:60;left:50%;bottom:calc(104px + env(safe-area-inset-bottom));transform:translateX(-50%);min-height:44px;padding:10px 20px;border:1px solid var(--cyan);border-radius:6px;background:#1c5fd6;color:#fff;font:700 15px var(--hud);letter-spacing:.03em;box-shadow:0 6px 24px rgba(0,0,0,.6)}
 #dv-btn[style]{transform:none}
 #dv{position:fixed;z-index:55;right:16px;top:84px;bottom:16px;width:390px;display:flex;flex-direction:column;background:#081226;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.6);color:var(--text);font-size:15.5px;line-height:1.55;text-align:left}
 #dv[hidden]{display:none!important}
@@ -19,4 +20,4 @@
 @media(min-width:1900px){.dv-on main{margin-right:auto}}
 @media(max-width:699px){#dv{left:0;right:0;top:auto;bottom:0;width:auto;max-height:72vh;max-height:72dvh;border-radius:12px 12px 0 0;border-width:1px 0 0}.dv-on{padding-bottom:60vh}#dv-cfg{padding-bottom:calc(16px + env(safe-area-inset-bottom))}}
 dialog #dv{top:16px}
-body:has(#player:not([hidden])) #dv-btn:not([style]){bottom:calc(92px + env(safe-area-inset-bottom))}
+body:has(#player:not([hidden])) #dv-btn:not([style]){bottom:calc(112px + env(safe-area-inset-bottom))}
