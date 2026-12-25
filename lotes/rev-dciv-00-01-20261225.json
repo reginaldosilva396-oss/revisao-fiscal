@@ -1,0 +1,1010 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dciv-00-01-20261225",
+ "source": "Código Civil, arts. 1º a 39 (material indicado no Guruja)",
+ "cards": [
+  {
+   "id": "rev-dciv-00-01-20261225-001",
+   "conceptId": "rev-dciv-00-01-20261225-001",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 1 Vigência",
+   "front": "Quando a lei começa a valer, se ela nada disser?",
+   "back": "No Brasil: 45 DIAS depois de publicada\nNo exterior, quando admitida: 3 MESES depois de publicada\nEsse intervalo é a vacatio legis. Se a lei marcar outra data, vale a data dela.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "São dois prazos, e um é em dias, o outro em meses.",
+   "pattern": 2,
+   "law": "LINDB, art. 1º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-002",
+   "conceptId": "rev-dciv-00-01-20261225-002",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 1 Vigência",
+   "front": "No exterior, a lei brasileira passa a obrigar 90 dias depois de publicada.",
+   "back": "São 3 MESES, não 90 dias. Prazo em meses se conta de data a data, e o resultado pode ser diferente.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "A unidade do prazo está certa?",
+   "pattern": 2,
+   "law": "LINDB, art. 1º, § 1º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-003",
+   "conceptId": "rev-dciv-00-01-20261225-003",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 1 Vigência",
+   "front": "Correção do texto antes × depois de entrar em vigor",
+   "back": "A correção na vacatio só reinicia o prazo; depois disso, é lei nova.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "A lei já obrigava alguém quando foi corrigida?",
+   "pattern": 1,
+   "law": "LINDB, art. 1º, §§ 3º e 4º",
+   "type": "par",
+   "table": {
+    "a": "Antes de vigorar",
+    "b": "Já em vigor",
+    "rows": [
+     [
+      "Efeito",
+      "o prazo recomeça da nova publicação",
+      "considera-se LEI NOVA"
+     ],
+     [
+      "Atos já praticados",
+      "ainda não havia vigência",
+      "ficam regidos pelo texto anterior"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-004",
+   "conceptId": "rev-dciv-00-01-20261225-004",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 2 Revogação",
+   "front": "Em que 3 casos a lei posterior revoga a anterior?",
+   "back": "Declaração: quando diz isso expressamente\nIncompatibilidade: quando contraria a anterior\nRegulação inteira: quando trata de toda a matéria da anterior\nO primeiro é revogação expressa; os outros dois, tácita.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Um é dito; dois são percebidos.",
+   "pattern": 2,
+   "law": "LINDB, art. 2º, § 1º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-005",
+   "conceptId": "rev-dciv-00-01-20261225-005",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 2 Revogação",
+   "front": "Ab-rogação × derrogação",
+   "back": "Uma é total; a outra, parcial.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "\"Ab\" de absoluta.",
+   "pattern": 1,
+   "law": "LINDB, art. 2º",
+   "type": "par",
+   "table": {
+    "a": "Ab-rogação",
+    "b": "Derrogação",
+    "rows": [
+     [
+      "Alcance",
+      "revoga a lei TODA",
+      "revoga PARTE da lei"
+     ],
+     [
+      "Pode ser expressa ou tácita?",
+      "sim",
+      "sim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-006",
+   "conceptId": "rev-dciv-00-01-20261225-006",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 2 Revogação",
+   "front": "A lei nova que traz regras especiais ao lado das gerais já existentes revoga a lei geral.",
+   "back": "Disposições gerais ou especiais \"a par\" das existentes não revogam nem modificam a lei anterior. As duas convivem.\nSó há revogação se houver incompatibilidade, declaração expressa ou regulação inteira da matéria.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Falar do mesmo assunto basta para revogar?",
+   "pattern": 3,
+   "law": "LINDB, art. 2º, § 2º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-007",
+   "conceptId": "rev-dciv-00-01-20261225-007",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 2 Revogação",
+   "front": "Se a lei revogadora perder a vigência, a lei revogada volta a valer automaticamente.",
+   "back": "Isso é REPRISTINAÇÃO, e ela não é automática no Brasil: só ocorre com disposição expressa.\nExemplo: B revoga A; C revoga B. A continua revogada, salvo se C disser o contrário.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "A lei revogada \"ressuscita\" sozinha?",
+   "pattern": 4,
+   "law": "LINDB, art. 2º, § 3º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-008",
+   "conceptId": "rev-dciv-00-01-20261225-008",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 3 Aplicação",
+   "front": "A lei é omissa. O que o juiz usa, e em que ordem?",
+   "back": "Analogia\nCostumes\nPrincípios gerais de direito\nA equidade não está no art. 4º; só se aplica quando a lei autoriza.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Ordem alfabética ajuda: A, C, P.",
+   "pattern": 2,
+   "law": "LINDB, art. 4º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-009",
+   "conceptId": "rev-dciv-00-01-20261225-009",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 3 Aplicação",
+   "front": "Interpretar × integrar",
+   "back": "Interpretar é achar o sentido da norma; integrar é preencher a falta dela.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Existe norma para o caso?",
+   "pattern": 1,
+   "law": "LINDB, arts. 4º e 5º",
+   "type": "par",
+   "table": {
+    "a": "Interpretação",
+    "b": "Integração",
+    "rows": [
+     [
+      "Ponto de partida",
+      "há lei",
+      "há lacuna"
+     ],
+     [
+      "Ferramentas",
+      "gramatical, lógica, sistemática, histórica, teleológica",
+      "analogia, costumes, princípios gerais"
+     ],
+     [
+      "Regra da LINDB",
+      "fins sociais e bem comum (art. 5º)",
+      "art. 4º"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-010",
+   "conceptId": "rev-dciv-00-01-20261225-010",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 3 Aplicação",
+   "front": "Alegar desconhecimento da lei é motivo para não cumpri-la.",
+   "back": "Ninguém se escusa de cumprir a lei alegando que não a conhece. É a obrigatoriedade da norma.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "\"Eu não sabia\" funciona?",
+   "pattern": 4,
+   "law": "LINDB, art. 3º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-011",
+   "conceptId": "rev-dciv-00-01-20261225-011",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 4 Conflito no tempo",
+   "front": "A lei nova tem efeito imediato e geral. O que ela precisa respeitar?",
+   "back": "Ato jurídico perfeito: já consumado segundo a lei da época\nDireito adquirido: o titular já pode exercer, ou depende só de termo prefixado ou condição inalterável por outra pessoa\nCoisa julgada: decisão de que não cabe mais recurso",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Três barreiras: o ato, o direito e a decisão.",
+   "pattern": 2,
+   "law": "LINDB, art. 6º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-012",
+   "conceptId": "rev-dciv-00-01-20261225-012",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 5 Conflito no espaço",
+   "front": "Que lei rege personalidade, nome, capacidade e direitos de família?",
+   "back": "A do país em que a pessoa é DOMICILIADA, não a da nacionalidade.\nExemplo: egípcio domiciliado no Brasil tem a capacidade definida pela lei brasileira.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Nacionalidade ou domicílio?",
+   "pattern": 1,
+   "law": "LINDB, art. 7º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-013",
+   "conceptId": "rev-dciv-00-01-20261225-013",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 5 Conflito no espaço",
+   "front": "Ligue cada tema à lei aplicável: bens, obrigações, sucessão, pessoas jurídicas.",
+   "back": "Bens: lei do lugar onde estão SITUADOS\nObrigações: lei do lugar onde se CONSTITUÍREM\nSucessão: lei do DOMICÍLIO do falecido ou desaparecido\nPessoas jurídicas: lei do Estado onde se CONSTITUÍREM",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Onde está, onde nasceu, onde morava.",
+   "pattern": 1,
+   "law": "LINDB, arts. 8º a 11"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-014",
+   "conceptId": "rev-dciv-00-01-20261225-014",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 5 Conflito no espaço",
+   "front": "O contrato entre ausentes considera-se constituído no lugar em que residir quem aceitou a proposta.",
+   "back": "É o lugar em que residir o PROPONENTE, isto é, quem fez a proposta.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Quem começou a negociação?",
+   "pattern": 1,
+   "law": "LINDB, art. 9º, § 2º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-015",
+   "conceptId": "rev-dciv-00-01-20261225-015",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 5 Conflito no espaço",
+   "front": "O casal com domicílios diferentes ao casar segue, no regime de bens, a lei do primeiro domicílio conjugal.",
+   "back": "Mesmo domicílio: vale a lei desse país\nDomicílios diversos: vale a do PRIMEIRO domicílio conjugal\nA invalidade do casamento segue a mesma ideia quando os domicílios são diversos.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Se cada um morava num país, qual é o primeiro ponto em comum?",
+   "pattern": 3,
+   "law": "LINDB, art. 7º, §§ 3º e 4º",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-016",
+   "conceptId": "rev-dciv-00-01-20261225-016",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 5 Conflito no espaço",
+   "front": "Estrangeiro morre deixando bens no Brasil e cônjuge ou filhos brasileiros. Que lei rege a sucessão desses bens?",
+   "back": "A que for MAIS FAVORÁVEL a eles: a brasileira, salvo se a lei pessoal do falecido for melhor.\nA capacidade para suceder segue a lei do domicílio do herdeiro ou legatário.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "A regra foi escrita para proteger quem?",
+   "pattern": 3,
+   "law": "LINDB, art. 10, §§ 1º e 2º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-017",
+   "conceptId": "rev-dciv-00-01-20261225-017",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 5 Conflito no espaço",
+   "front": "Ação sobre imóvel situado no Brasil pode ser julgada por juiz estrangeiro, se o dono morar fora.",
+   "back": "Só a autoridade judiciária BRASILEIRA conhece de ações sobre imóveis situados no Brasil. É competência exclusiva.\nCompetência não exclusiva: réu domiciliado aqui ou obrigação a ser cumprida aqui.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Imóvel sai do país?",
+   "pattern": 3,
+   "law": "LINDB, art. 12",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-018",
+   "conceptId": "rev-dciv-00-01-20261225-018",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 6 Direito público",
+   "front": "Nas esferas administrativa, controladora e judicial, pode-se decidir com base em valores jurídicos abstratos, sem avaliar consequências práticas.",
+   "back": "É vedado: a decisão deve considerar as consequências PRÁTICAS, e a motivação deve mostrar necessidade e adequação da medida, inclusive diante das alternativas.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Basta invocar \"interesse público\"?",
+   "pattern": 4,
+   "law": "LINDB, art. 20",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-019",
+   "conceptId": "rev-dciv-00-01-20261225-019",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 6 Direito público",
+   "front": "Art. 20 × art. 21: que consequências indicar?",
+   "back": "Decidir com valores abstratos pede consequências práticas; invalidar ato pede consequências jurídicas e administrativas.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "O 21 fala de anular.",
+   "pattern": 1,
+   "law": "LINDB, arts. 20 e 21",
+   "type": "par",
+   "table": {
+    "a": "Art. 20",
+    "b": "Art. 21",
+    "rows": [
+     [
+      "Quando",
+      "decisão baseada em valores jurídicos abstratos",
+      "decisão que INVALIDA ato, contrato, ajuste, processo ou norma"
+     ],
+     [
+      "Consequências",
+      "PRÁTICAS",
+      "JURÍDICAS e ADMINISTRATIVAS, de modo expresso"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-020",
+   "conceptId": "rev-dciv-00-01-20261225-020",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 6 Direito público",
+   "front": "A interpretação nova impõe um dever novo sobre norma de conteúdo indeterminado. O que a decisão deve prever?",
+   "back": "REGIME DE TRANSIÇÃO, quando indispensável para o cumprimento proporcional, equânime e eficiente, sem prejuízo ao interesse geral.\nE para trás? A revisão de ato já completo segue as orientações gerais da ÉPOCA (art. 24).",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Mudou a regra do jogo: precisa de quê para se adaptar?",
+   "pattern": 3,
+   "law": "LINDB, arts. 23 e 24"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-021",
+   "conceptId": "rev-dciv-00-01-20261225-021",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 6 Direito público",
+   "front": "O agente público responde pessoalmente por suas decisões ou opiniões técnicas em caso de culpa simples.",
+   "back": "Só em caso de DOLO ou ERRO GROSSEIRO.",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Qualquer deslize basta?",
+   "pattern": 2,
+   "law": "LINDB, art. 28",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-022",
+   "conceptId": "rev-dciv-00-01-20261225-022",
+   "subject": "Direito Civil",
+   "topic": "LINDB · 6 Direito público",
+   "front": "O compromisso do art. 26 pode desonerar de forma permanente um dever reconhecido por orientação geral.",
+   "back": "É proibida a desoneração PERMANENTE.\nO que ele exige: oitiva do órgão jurídico, razões de relevante interesse geral, obrigações, prazos e sanções claros\nQuando vale: só após a publicação oficial",
+   "sources": [
+    "Estratégia, DCIV Aula 00 · LINDB"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-00"
+   ],
+   "hint": "Acordo pode acabar para sempre com um dever geral?",
+   "pattern": 3,
+   "law": "LINDB, art. 26",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-023",
+   "conceptId": "rev-dciv-00-01-20261225-023",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 1 Personalidade e capacidade",
+   "front": "Quando começa a personalidade civil, e o que a lei garante antes disso?",
+   "back": "Começa no NASCIMENTO COM VIDA.\nDesde a concepção, a lei põe a salvo os direitos do NASCITURO.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Precisa nascer; e precisa de mais o quê?",
+   "pattern": 2,
+   "law": "CC, art. 2º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-024",
+   "conceptId": "rev-dciv-00-01-20261225-024",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 1 Personalidade e capacidade",
+   "front": "Capacidade de direito × capacidade de fato",
+   "back": "Toda pessoa tem a primeira; a segunda pode faltar.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Um bebê pode ser dono de um imóvel? E vendê-lo sozinho?",
+   "pattern": 1,
+   "law": "CC, arts. 1º, 3º e 4º",
+   "type": "par",
+   "table": {
+    "a": "De direito",
+    "b": "De fato",
+    "rows": [
+     [
+      "O que é",
+      "ter direitos e deveres",
+      "exercer sozinho os atos da vida civil"
+     ],
+     [
+      "Quem tem",
+      "toda pessoa",
+      "quem não é incapaz"
+     ],
+     [
+      "Exemplo",
+      "bebê é herdeiro",
+      "o representante assina por ele"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-025",
+   "conceptId": "rev-dciv-00-01-20261225-025",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 1 Personalidade e capacidade",
+   "front": "Quem é absolutamente incapaz hoje?",
+   "back": "SÓ os menores de 16 anos.\nDesde o Estatuto da Pessoa com Deficiência (Lei 13.146/2015), deficiência ou enfermidade mental não gera incapacidade absoluta.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "A lista encolheu para um único caso.",
+   "pattern": 3,
+   "law": "CC, art. 3º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-026",
+   "conceptId": "rev-dciv-00-01-20261225-026",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 1 Personalidade e capacidade",
+   "front": "Quem são os relativamente incapazes?",
+   "back": "Maiores de 16 e menores de 18 anos\nÉbrios habituais e viciados em tóxico\nQuem, por causa transitória ou permanente, não puder exprimir sua vontade\nPródigos\nA capacidade dos indígenas é regulada por lei especial.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Idade, vício, vontade e gasto.",
+   "pattern": 2,
+   "law": "CC, art. 4º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-027",
+   "conceptId": "rev-dciv-00-01-20261225-027",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 1 Personalidade e capacidade",
+   "front": "Quem está em coma e não pode exprimir sua vontade é absolutamente incapaz.",
+   "back": "É RELATIVAMENTE incapaz: \"por causa transitória ou permanente, não puder exprimir sua vontade\" (art. 4º, III). Antes de 2016 era incapacidade absoluta, e a banca explora essa troca.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Depois de 2015, quantos casos restaram na incapacidade absoluta?",
+   "pattern": 1,
+   "law": "CC, art. 4º, III",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-028",
+   "conceptId": "rev-dciv-00-01-20261225-028",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 1 Personalidade e capacidade",
+   "front": "Ato do absolutamente × do relativamente incapaz sem ajuda",
+   "back": "Um nem existe para o direito como válido; o outro pode ser confirmado.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Representar é agir no lugar; assistir é agir ao lado.",
+   "pattern": 1,
+   "law": "CC, arts. 166, I, 171, I, e 1.634, VII",
+   "type": "par",
+   "table": {
+    "a": "Absoluta",
+    "b": "Relativa",
+    "rows": [
+     [
+      "Quem supre",
+      "representante",
+      "assistente"
+     ],
+     [
+      "Ato sem ele",
+      "NULO",
+      "ANULÁVEL"
+     ],
+     [
+      "Pode ser confirmado?",
+      "não",
+      "sim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-029",
+   "conceptId": "rev-dciv-00-01-20261225-029",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 2 Emancipação",
+   "front": "Quais são as causas de emancipação?",
+   "back": "Concessão dos pais: 16 anos completos, por instrumento PÚBLICO, sem homologação judicial\nSentença: 16 anos completos, ouvido o tutor\nCasamento\nEmprego público efetivo\nColação de grau em curso superior\nEstabelecimento ou emprego: 16 anos completos e economia própria",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Duas por vontade de alguém (pais ou juiz) e quatro pela própria vida.",
+   "pattern": 2,
+   "law": "CC, art. 5º, parágrafo único"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-030",
+   "conceptId": "rev-dciv-00-01-20261225-030",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 2 Emancipação",
+   "front": "A emancipação pelos pais depende de homologação do juiz.",
+   "back": "Basta instrumento PÚBLICO, com 16 anos completos. O juiz só atua quando há TUTOR.\nNa falta de um dos pais, o outro concede sozinho.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Quem precisa do juiz: o pai ou o tutor?",
+   "pattern": 1,
+   "law": "CC, art. 5º, parágrafo único, I",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-031",
+   "conceptId": "rev-dciv-00-01-20261225-031",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 3 Fim da personalidade",
+   "front": "Em que casos se declara a morte presumida SEM decretar ausência?",
+   "back": "Perigo de vida: morte extremamente provável\nGuerra: desaparecido em campanha ou prisioneiro não encontrado até 2 anos após o fim da guerra\nEm ambos, só depois de esgotadas as buscas, com sentença que fixa a data provável da morte.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Pense em acidente aéreo e em guerra.",
+   "pattern": 3,
+   "law": "CC, art. 7º"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-032",
+   "conceptId": "rev-dciv-00-01-20261225-032",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 3 Fim da personalidade",
+   "front": "Morrendo dois parentes no mesmo acidente, sem prova de quem morreu primeiro, presume-se que o mais velho morreu antes.",
+   "back": "Presume-se que morreram AO MESMO TEMPO (comoriência).\nEfeito: um não herda do outro",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "O Código usa idade para desempatar?",
+   "pattern": 4,
+   "law": "CC, art. 8º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-033",
+   "conceptId": "rev-dciv-00-01-20261225-033",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 3 Fim da personalidade",
+   "front": "Registro × averbação",
+   "back": "Registro é para o fato original; averbação, para o que muda depois.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "O divórcio cria ou altera um registro?",
+   "pattern": 1,
+   "law": "CC, arts. 9º e 10",
+   "type": "par",
+   "table": {
+    "a": "Registro (art. 9º)",
+    "b": "Averbação (art. 10)",
+    "rows": [
+     [
+      "Exemplos",
+      "nascimento, casamento, óbito, emancipação, interdição, ausência, morte presumida",
+      "divórcio, nulidade ou anulação do casamento, separação, reconhecimento de filho"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-034",
+   "conceptId": "rev-dciv-00-01-20261225-034",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 4 Direitos da personalidade",
+   "front": "Quais são as características dos direitos da personalidade no art. 11?",
+   "back": "Intransmissíveis\nIrrenunciáveis\nO exercício não pode sofrer limitação voluntária, salvo nos casos previstos em lei",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Não passa, não abre mão, não limita.",
+   "pattern": 2,
+   "law": "CC, art. 11"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-035",
+   "conceptId": "rev-dciv-00-01-20261225-035",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 4 Direitos da personalidade",
+   "front": "Quem pode defender os direitos da personalidade de pessoa morta?",
+   "back": "Regra geral (art. 12): cônjuge sobrevivente, parente em linha reta ou COLATERAL até o 4º grau\nImagem (art. 20): só cônjuge, ascendentes e descendentes",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "A lista da imagem é menor. Quem ficou de fora?",
+   "pattern": 1,
+   "law": "CC, arts. 12 e 20, parágrafos únicos"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-036",
+   "conceptId": "rev-dciv-00-01-20261225-036",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 4 Direitos da personalidade",
+   "front": "É válida a doação onerosa de órgão para depois da morte, se feita por escrito.",
+   "back": "A disposição do próprio corpo para depois da morte só vale se for GRATUITA e com objetivo científico ou altruístico. Pode ser revogada a qualquer tempo.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Órgão pode ter preço?",
+   "pattern": 4,
+   "law": "CC, art. 14",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-037",
+   "conceptId": "rev-dciv-00-01-20261225-037",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 4 Direitos da personalidade",
+   "front": "A publicação de biografia depende de autorização prévia do biografado.",
+   "back": "O STF (ADI 4815) dispensou a autorização prévia do biografado e de coadjuvantes. Abusos se resolvem depois, com indenização ou direito de resposta.\nJá o uso COMERCIAL da imagem continua exigindo autorização.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "O que o STF decidiu sobre biografias?",
+   "pattern": 3,
+   "law": "CC, arts. 20 e 21; STF, ADI 4815",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-038",
+   "conceptId": "rev-dciv-00-01-20261225-038",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 4 Direitos da personalidade",
+   "front": "O pseudônimo usado em atividades lícitas tem a mesma proteção do nome.",
+   "back": "Art. 19. O nome inclui prenome e sobrenome e não pode ser usado em propaganda comercial sem autorização.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Nome artístico merece proteção?",
+   "pattern": 3,
+   "law": "CC, arts. 16, 18 e 19",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-039",
+   "conceptId": "rev-dciv-00-01-20261225-039",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 5 Ausência",
+   "front": "Quais são as 3 fases da ausência?",
+   "back": "Curadoria dos bens: o juiz nomeia curador\nSucessão PROVISÓRIA: 1 ano da arrecadação dos bens, ou 3 anos se deixou representante\nSucessão DEFINITIVA: 10 anos do trânsito em julgado da sentença da provisória",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Guardar, entregar com cautela, entregar de vez.",
+   "pattern": 2,
+   "law": "CC, arts. 22, 26 e 37"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-040",
+   "conceptId": "rev-dciv-00-01-20261225-040",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 5 Ausência",
+   "front": "O ausente com 80 anos, sem notícias há 5, pode ter a sucessão definitiva aberta direto.",
+   "back": "Atalho do art. 38: 80 anos de idade e 5 anos das últimas notícias.\nA morte presumida do ausente se dá quando a lei autoriza a sucessão DEFINITIVA (art. 6º).",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "A idade avançada encurta o caminho?",
+   "pattern": 3,
+   "law": "CC, art. 38",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-041",
+   "conceptId": "rev-dciv-00-01-20261225-041",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 5 Ausência",
+   "front": "O ausente volta. O que ele recupera?",
+   "back": "Na sucessão provisória: os bens (cessa a vantagem dos sucessores)\nNos 10 anos após abrir a definitiva: os bens no estado em que estiverem, os sub-rogados ou o preço\nDepois disso: nada",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "O tempo vai diminuindo o que ele recebe de volta.",
+   "pattern": 3,
+   "law": "CC, arts. 36 e 39"
+  },
+  {
+   "id": "rev-dciv-00-01-20261225-042",
+   "conceptId": "rev-dciv-00-01-20261225-042",
+   "subject": "Direito Civil",
+   "topic": "Pessoas naturais · 5 Ausência",
+   "front": "Quem é o curador do ausente, em que ordem?",
+   "back": "Cônjuge não separado judicialmente nem de fato há mais de 2 anos\nPais\nDescendentes, os mais próximos antes dos mais remotos\nNa falta de todos, o juiz escolhe.",
+   "sources": [
+    "Código Civil, arts. 1º a 39 (material indicado no Guruja)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DCIV-AULA-01"
+   ],
+   "hint": "Aqui os pais vêm antes dos filhos, ao contrário da herança.",
+   "pattern": 2,
+   "law": "CC, art. 25"
+  }
+ ]
+}

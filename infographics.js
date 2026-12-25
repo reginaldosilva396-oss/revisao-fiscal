@@ -49,6 +49,8 @@ const items=[
 ['revisao-ctbga-aula-22-cpc25','Contabilidade Geral e Avançada','Provisões e contingências (CPC 25)'],
 ['revisao-ctbga-aula-23-cpc18','Contabilidade Geral e Avançada','Equivalência patrimonial (CPC 18)'],
 ['revisao-ctbga-aula-31-cpc06','Contabilidade Geral e Avançada','Arrendamento (CPC 06)'],
+['revisao-ecofp-a02-renda-substituicao','Economia','Efeito renda e efeito substituição'],
+['revisao-ecofp-a02-engel','Economia','Curva de Engel e renda-consumo'],
 ['revisao-ecofp-aulas-08-09-contas-nacionais-bp','Economia','Contas nacionais e balanço de pagamentos'],
 ['revisao-ecofp-aulas-10-11-politica-monetaria','Economia','Política monetária e moeda'],
 ['revisao-ecofp-aula-13-keynesiano','Economia','Modelo keynesiano'],

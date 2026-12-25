@@ -1,0 +1,446 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-ecofp-02-20261225",
+ "source": "Estratégia, ECOFP Aula 02 · Teoria do consumidor",
+ "cards": [
+  {
+   "id": "rev-ecofp-02-20261225-001",
+   "conceptId": "rev-ecofp-02-20261225-001",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 1 Escolha",
+   "front": "O que a reta orçamentária mostra e qual é a inclinação dela?",
+   "back": "Mostra as cestas que gastam toda a renda: m = p1·x1 + p2·x2.\nInclinação: −p1/p2 (o preço relativo)\nMuda a renda: a reta se desloca em paralelo\nMuda um preço: a reta gira",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Preço muda a inclinação ou a posição?",
+   "pattern": 2
+  },
+  {
+   "id": "rev-ecofp-02-20261225-002",
+   "conceptId": "rev-ecofp-02-20261225-002",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 1 Escolha",
+   "front": "Em que ponto o consumidor escolhe a cesta ótima, com preferências bem-comportadas?",
+   "back": "Onde a curva de indiferença mais alta possível TANGENCIA a reta orçamentária.\nAli, a taxa marginal de substituição (TMS) iguala a relação de preços p1/p2.\nTMS: quanto de um bem ele aceita trocar por mais uma unidade do outro",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Quando a troca que ele aceita é igual à troca que o mercado oferece.",
+   "pattern": 2
+  },
+  {
+   "id": "rev-ecofp-02-20261225-003",
+   "conceptId": "rev-ecofp-02-20261225-003",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 1 Escolha",
+   "front": "Substitutos perfeitos × complementares perfeitos",
+   "back": "Num, tanto faz qual; no outro, só servem juntos.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Azeite A ou B? E sapato esquerdo e direito?",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "Substitutos",
+    "b": "Complementares",
+    "rows": [
+     [
+      "Função utilidade",
+      "linear: U = ax + by",
+      "de mínimo: U = min{ax, by}"
+     ],
+     [
+      "Curva de indiferença",
+      "reta",
+      "em L"
+     ],
+     [
+      "TMS",
+      "CONSTANTE (não precisa ser −1)",
+      "zero ou infinita"
+     ],
+     [
+      "Escolha ótima",
+      "em geral de canto: só o mais vantajoso",
+      "no vértice do L"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-02-20261225-004",
+   "conceptId": "rev-ecofp-02-20261225-004",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 1 Escolha",
+   "front": "A taxa marginal de substituição entre dois substitutos perfeitos é sempre −1.",
+   "back": "Ela é CONSTANTE, mas pode ser −2, −1/2 ou outro número. Só é −1 quando se trocam um por um.\nEssa é a armadilha preferida das bancas neste assunto.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Duas moedas de 50 centavos por uma de 1 real: são substitutas? A troca é um por um?",
+   "pattern": 3,
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-005",
+   "conceptId": "rev-ecofp-02-20261225-005",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 1 Escolha",
+   "front": "Para a mesma arrecadação, o imposto sobre a renda deixa o consumidor melhor do que o imposto sobre um bem.",
+   "back": "Imposto sobre a renda: desloca a reta em paralelo, sem mexer nos preços relativos\nImposto sobre o bem: gira a reta e distorce a escolha\nCom arrecadação igual, o imposto sobre o bem leva a uma curva de indiferença mais baixa.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Qual dos dois distorce os preços relativos?",
+   "pattern": 3,
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-006",
+   "conceptId": "rev-ecofp-02-20261225-006",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 2 Curva de Engel",
+   "front": "Curva renda-consumo × curva de Engel",
+   "back": "As duas variam a renda com preços fixos; mudam os eixos.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Uma mostra dois bens; a outra, um bem e a renda.",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "Renda-consumo",
+    "b": "Engel",
+    "rows": [
+     [
+      "Eixos",
+      "bem 1 e bem 2",
+      "quantidade de UM bem e renda"
+     ],
+     [
+      "Mostra",
+      "cestas ótimas quando a renda muda",
+      "demanda do bem para cada renda"
+     ],
+     [
+      "Fica constante",
+      "os preços",
+      "os preços"
+     ]
+    ]
+   },
+   "infographic": "revisao-ecofp-a02-engel"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-007",
+   "conceptId": "rev-ecofp-02-20261225-007",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 2 Curva de Engel",
+   "front": "Que formato tem a curva de Engel de um bem normal e a de um bem inferior?",
+   "back": "Normal: crescente (mais renda, mais consumo)\nInferior: DECRESCENTE (mais renda, menos consumo)\nA banca também escreve \"negativamente inclinada\" ou \"descendente\".",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Com aumento de salário, você compra mais ou menos disso?",
+   "pattern": 4,
+   "infographic": "revisao-ecofp-a02-engel"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-008",
+   "conceptId": "rev-ecofp-02-20261225-008",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 2 Curva de Engel",
+   "front": "A curva de Engel relaciona a quantidade demandada de um bem ao seu preço, com renda constante.",
+   "back": "Essa é a curva de DEMANDA. A de Engel relaciona quantidade e RENDA, com preços constantes.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Qual variável Engel deixa mudar?",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-ecofp-a02-engel"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-009",
+   "conceptId": "rev-ecofp-02-20261225-009",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 3 Renda e substituição",
+   "front": "O preço de um bem cai. Quais são os dois efeitos sobre o consumo?",
+   "back": "Substituição: o bem ficou mais barato EM RELAÇÃO aos outros; troca-se os outros por ele\nRenda: sobra poder de compra, como se a pessoa tivesse ficado mais rica\nEfeito total (efeito preço) = substituição + renda",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Um vem da comparação com os outros bens; o outro, do bolso.",
+   "pattern": 2,
+   "infographic": "revisao-ecofp-a02-renda-substituicao"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-010",
+   "conceptId": "rev-ecofp-02-20261225-010",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 3 Renda e substituição",
+   "front": "O efeito substituição pode ser positivo ou negativo, conforme o tipo de bem.",
+   "back": "O efeito substituição é SEMPRE negativo: preço e quantidade andam em sentidos opostos.\nQuem muda de sinal é o efeito RENDA: positivo no bem normal, negativo no inferior.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Ficou relativamente mais barato: algum bem é trocado para menos?",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-ecofp-a02-renda-substituicao"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-011",
+   "conceptId": "rev-ecofp-02-20261225-011",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 3 Renda e substituição",
+   "front": "Como agem os dois efeitos no bem normal, no inferior e no de Giffen, quando o preço cai?",
+   "back": "Normal: a renda REFORÇA a substituição; o consumo sobe\nInferior: a renda atua contra, mas perde; o consumo sobe menos\nGiffen: a renda atua contra e VENCE; o consumo cai",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "É uma disputa entre dois efeitos. Quem ganha em cada caso?",
+   "pattern": 1,
+   "infographic": "revisao-ecofp-a02-renda-substituicao"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-012",
+   "conceptId": "rev-ecofp-02-20261225-012",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 3 Renda e substituição",
+   "front": "Todo bem inferior é bem de Giffen.",
+   "back": "É o inverso: todo bem de GIFFEN é inferior, mas nem todo inferior é de Giffen.\nPara ser Giffen, o efeito renda contrário precisa superar o efeito substituição. Só então a demanda cresce com o preço.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Qual dos dois grupos cabe dentro do outro?",
+   "pattern": 4,
+   "type": "ce",
+   "answer": "Errado",
+   "infographic": "revisao-ecofp-a02-renda-substituicao"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-013",
+   "conceptId": "rev-ecofp-02-20261225-013",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 3 Renda e substituição",
+   "front": "O preço cai. A substituição aumenta o consumo em 5 unidades, e o consumo total sobe só 3. Que tipo de bem é?",
+   "back": "Efeito renda = total − substituição = 3 − 5 = −2\nO efeito renda atuou contra: é bem INFERIOR.\nComo o consumo ainda subiu, não é de Giffen.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Ache primeiro o efeito renda e veja o sinal.",
+   "pattern": 5,
+   "infographic": "revisao-ecofp-a02-renda-substituicao"
+  },
+  {
+   "id": "rev-ecofp-02-20261225-014",
+   "conceptId": "rev-ecofp-02-20261225-014",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 3 Renda e substituição",
+   "front": "Bem inferior pela definição: o que acontece com a demanda quando a renda sobe?",
+   "back": "A demanda CAI, com o resto constante.\nA definição olha para a RENDA, não para o preço. Alternativa que fala em \"aumento do preço\" desvia do conceito.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "A palavra-chave da definição é renda ou preço?",
+   "pattern": 1
+  },
+  {
+   "id": "rev-ecofp-02-20261225-015",
+   "conceptId": "rev-ecofp-02-20261225-015",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 4 Hicks, Marshall e Slutsky",
+   "front": "Demanda marshalliana × hicksiana",
+   "back": "Marshall mostra o que o consumidor faz; Hicks isola a substituição.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Qual mantém a renda e qual mantém a satisfação?",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "Marshalliana",
+    "b": "Hicksiana",
+    "rows": [
+     [
+      "Também chamada",
+      "ordinária, não compensada, walrasiana",
+      "compensada"
+     ],
+     [
+      "Mantém constante",
+      "a RENDA",
+      "a UTILIDADE"
+     ],
+     [
+      "Problema",
+      "maximizar a utilidade",
+      "minimizar o gasto"
+     ],
+     [
+      "Capta",
+      "substituição + renda",
+      "só substituição"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ecofp-02-20261225-016",
+   "conceptId": "rev-ecofp-02-20261225-016",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 4 Hicks, Marshall e Slutsky",
+   "front": "Leia a equação de Slutsky em palavras.",
+   "back": "Efeito total do preço = efeito substituição − (quantidade consumida × reação à renda)\nBem normal: −5 = −3 − 2\nBem inferior: −2 = −3 − (−1)\nNo Giffen, o último termo é tão grande que o total fica positivo.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Total é uma soma de duas partes. Qual delas pode trocar de sinal?",
+   "pattern": 5
+  },
+  {
+   "id": "rev-ecofp-02-20261225-017",
+   "conceptId": "rev-ecofp-02-20261225-017",
+   "subject": "Economia",
+   "topic": "Micro · Consumidor · 4 Hicks, Marshall e Slutsky",
+   "front": "Variação compensatória × variação equivalente",
+   "back": "As duas medem em dinheiro o efeito de uma mudança de preço.",
+   "sources": [
+    "Estratégia, ECOFP Aula 02 · Teoria do consumidor"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-02"
+   ],
+   "hint": "Compensar é voltar ao ponto de antes.",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "Compensatória",
+    "b": "Equivalente",
+    "rows": [
+     [
+      "Leva o consumidor à",
+      "utilidade ORIGINAL",
+      "utilidade NOVA"
+     ],
+     [
+      "Usa os preços",
+      "novos",
+      "antigos"
+     ],
+     [
+      "Pergunta",
+      "quanto de renda desfaz a mudança?",
+      "quanto de renda teria o mesmo efeito da mudança?"
+     ]
+    ]
+   }
+  }
+ ]
+}

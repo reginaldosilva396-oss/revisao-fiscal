@@ -1,0 +1,864 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dtrib-19-20261225",
+ "source": "Estratégia, DTRIB Aula 19 · LC 123/2006",
+ "cards": [
+  {
+   "id": "rev-dtrib-19-20261225-001",
+   "conceptId": "rev-dtrib-19-20261225-001",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 1 Base constitucional",
+   "front": "O que o art. 179 da CF manda os entes darem às ME e EPP?",
+   "back": "Tratamento jurídico diferenciado, por TODOS os entes (União, Estados, DF e Municípios).\nComo: simplificação das obrigações administrativas, tributárias, previdenciárias e creditícias, ou eliminação ou redução delas por meio de LEI",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Três palavras: simplificar, eliminar, reduzir. E quem está obrigado?",
+   "pattern": 2,
+   "law": "CF, art. 179"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-002",
+   "conceptId": "rev-dtrib-19-20261225-002",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 1 Base constitucional",
+   "front": "Quais são as 4 marcas constitucionais do regime único de arrecadação?",
+   "back": "Opcional: para o contribuinte\nEnquadramento: pode variar por Estado\nRecolhimento: unificado e centralizado, com repasse IMEDIATO aos entes, vedada retenção ou condicionamento\nFiscalização: arrecadação, fiscalização e cobrança podem ser compartilhadas, com cadastro nacional único",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Quem escolhe? Onde varia? Como paga? Quem fiscaliza?",
+   "pattern": 3,
+   "law": "CF, art. 146, § 1º"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-003",
+   "conceptId": "rev-dtrib-19-20261225-003",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 1 Base constitucional",
+   "front": "O Simples Nacional é opcional tanto para o contribuinte quanto para os Estados e Municípios.",
+   "back": "É opcional só para o CONTRIBUINTE. Estados, DF e Municípios participam obrigatoriamente: ICMS e ISS estão no regime.\nO que o Estado pode escolher é o sublimite, se a participação dele no PIB permitir.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Um Município pode recusar o DAS?",
+   "pattern": 3,
+   "law": "CF, art. 146, § 1º; LC 123, art. 19",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-004",
+   "conceptId": "rev-dtrib-19-20261225-004",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 1 Base constitucional",
+   "front": "A LC 123/2006 trata apenas da tributação das ME e EPP.",
+   "back": "Ela também cuida de obrigações trabalhistas e previdenciárias, acesso a crédito e a mercados (inclusive licitações), associativismo, tecnologia e cadastro único.\nPor isso existem duas vedações: a plena (perde tudo) e a parcial (perde só a parte tributária).",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "ME tem vantagem em licitação. Isso é tributo?",
+   "pattern": 3,
+   "law": "LC 123, art. 1º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-005",
+   "conceptId": "rev-dtrib-19-20261225-005",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 2 Limites",
+   "front": "Quais são os limites anuais de receita bruta de ME e EPP?",
+   "back": "ME: até 360.000\nEPP: acima de 360.000 e até 4.800.000\nExportação: limite EXTRA igual, de mais 4.800.000, para mercadorias e serviços\nICMS e ISS no Simples: só até 3.600.000",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Guarde quatro números: 360 mil, 3,6 milhões, 4,8 milhões e o extra da exportação.",
+   "pattern": 2,
+   "law": "LC 123, arts. 3º e 13-A"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-006",
+   "conceptId": "rev-dtrib-19-20261225-006",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 2 Limites",
+   "front": "A empresa que fatura 4 milhões por ano recolhe todos os tributos, inclusive ICMS e ISS, pelo Simples.",
+   "back": "Acima de 3,6 milhões, ICMS e ISS saem do DAS e seguem as regras das demais empresas. Os tributos federais continuam no Simples até 4,8 milhões.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Existe um teto menor para os tributos estaduais e municipais.",
+   "pattern": 3,
+   "law": "LC 123, art. 13-A",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-007",
+   "conceptId": "rev-dtrib-19-20261225-007",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 2 Limites",
+   "front": "O que é o sublimite de 1,8 milhão e quem pode adotá-lo?",
+   "back": "Teto menor para recolher ICMS e ISS pelo Simples.\nQuem pode: Estado ou DF com participação de até 1% no PIB\nEfeito: vincula TODOS os Municípios do Estado, inclusive para o ISS\nQuando vale: a partir do ano-calendário seguinte\nQuem não adota, ou passa de 1% do PIB, usa 3,6 milhões.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Estado pequeno no PIB pode escolher; e o Município, pode discordar?",
+   "pattern": 3,
+   "law": "LC 123, arts. 19 e 20"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-008",
+   "conceptId": "rev-dtrib-19-20261225-008",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 2 Limites",
+   "front": "Empresa aberta em 20 de setembro. Qual o limite de receita da EPP nesse primeiro ano?",
+   "back": "400.000 por mês, e fração conta como mês inteiro.\nMeses: setembro, outubro, novembro e dezembro = 4\nLimite: 4 × 400.000 = 1.600.000",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "4,8 milhões divididos por 12, vezes quantos meses?",
+   "pattern": 5,
+   "law": "LC 123, art. 3º, § 2º"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-009",
+   "conceptId": "rev-dtrib-19-20261225-009",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 2 Limites",
+   "front": "O desenquadramento de ME ou EPP permite rescindir contratos que ela já tinha firmado.",
+   "back": "Enquadrar ou desenquadrar NÃO altera, denuncia nem restringe contratos anteriores.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "A outra parte do contrato pode ser prejudicada pela mudança de porte?",
+   "pattern": 4,
+   "law": "LC 123, art. 3º, § 3º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-010",
+   "conceptId": "rev-dtrib-19-20261225-010",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 3 Opção",
+   "front": "Em que mês uma empresa já em atividade opta pelo Simples Nacional?",
+   "back": "SETEMBRO, até o último dia útil, com efeitos a partir de 1º de janeiro do ano seguinte (redação da LC 214/2025, art. 16, § 2º).\nRegra antiga: janeiro, com efeitos no próprio ano. Provas anteriores e o PDF do Estratégia ainda trazem essa\nPara 2027, o Comitê Gestor prorrogou o prazo até 15/10/2026.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "A reforma tributária antecipou essa decisão. De janeiro para quando?",
+   "pattern": 2,
+   "law": "LC 123, art. 16, § 2º, com a LC 214/2025; Resolução CGSN 194/2026"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-011",
+   "conceptId": "rev-dtrib-19-20261225-011",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 3 Opção",
+   "front": "A opção pelo Simples Nacional é irretratável para todo o ano-calendário.",
+   "back": "Feita a opção, a empresa fica no regime o ano todo, salvo exclusão por vedação ou excesso de receita.\nTambém é irretratável no ano a escolha entre regime de caixa e de competência.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Dá para entrar e sair no meio do ano por conveniência?",
+   "pattern": 3,
+   "law": "LC 123, art. 16",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-012",
+   "conceptId": "rev-dtrib-19-20261225-012",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 3 Opção",
+   "front": "IBS e CBS dentro do Simples × pelo regime regular",
+   "back": "A empresa continua no Simples nos dois casos; muda como recolhe IBS e CBS.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Quem compra de uma empresa do Simples quer crédito cheio. Qual opção dá isso?",
+   "pattern": 1,
+   "law": "CF, art. 146, §§ 2º e 3º; LC 214/2025, art. 41",
+   "type": "par",
+   "table": {
+    "a": "Dentro do DAS",
+    "b": "Regime regular",
+    "rows": [
+     [
+      "Recolhimento",
+      "no documento único",
+      "em separado"
+     ],
+     [
+      "A optante toma crédito?",
+      "não",
+      "sim"
+     ],
+     [
+      "Crédito de quem compra dela",
+      "só o equivalente ao cobrado no Simples",
+      "pelas regras gerais"
+     ],
+     [
+      "Continua no Simples para os demais tributos?",
+      "sim",
+      "sim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-19-20261225-013",
+   "conceptId": "rev-dtrib-19-20261225-013",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 4 Tributos",
+   "front": "Quais são os 8 tributos tradicionais do DAS?",
+   "back": "Federais: IRPJ, CSLL, IPI, PIS/Pasep, Cofins e CPP (contribuição patronal)\nEstadual: ICMS\nMunicipal: ISS\nCom a reforma, CBS e IBS também passam a poder ser recolhidos no Simples.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Seis federais, um estadual e um municipal.",
+   "pattern": 2,
+   "law": "LC 123, art. 13"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-014",
+   "conceptId": "rev-dtrib-19-20261225-014",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 4 Tributos",
+   "front": "Cite tributos que ficam FORA do Simples, mesmo para a optante.",
+   "back": "Regulatórios: IOF, II e IE\nPatrimônio: ITR\nTrabalho: FGTS, contribuição do trabalhador e do empresário (contribuinte individual)\nRenda: IR sobre ganho de capital e sobre aplicações financeiras, IR retido de pessoas físicas\nNa importação: PIS, Cofins, IPI, ICMS e ISS",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Pense em comércio exterior, folha e ganho de capital.",
+   "pattern": 3,
+   "law": "LC 123, art. 13, § 1º"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-015",
+   "conceptId": "rev-dtrib-19-20261225-015",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 4 Tributos",
+   "front": "O ICMS devido por substituição tributária está incluído no recolhimento único do Simples.",
+   "back": "Fica fora do DAS, assim como:\nMonofásico: tributação concentrada em uma etapa\nDIFAL: diferença de alíquota nas compras de outro Estado\nImportação: ICMS do desembaraço\nSem nota: operação desacobertada de documento fiscal",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "O ICMS que já foi cobrado de outro na cadeia entraria no DAS?",
+   "pattern": 3,
+   "law": "LC 123, art. 13, § 1º, XIII",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-016",
+   "conceptId": "rev-dtrib-19-20261225-016",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 4 Tributos",
+   "front": "Em quais serviços a contribuição patronal (CPP) fica fora do DAS?",
+   "back": "Construção de imóveis e obras de engenharia, paisagismo e decoração de interiores\nVigilância, limpeza ou conservação\nServiços advocatícios\nSão os do Anexo IV: a CPP é paga à parte, como nas demais empresas.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Obra, vigia, limpeza e advogado.",
+   "pattern": 3,
+   "law": "LC 123, arts. 13, VI, e 18, § 5º-C"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-017",
+   "conceptId": "rev-dtrib-19-20261225-017",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 4 Tributos",
+   "front": "Como se chega à alíquota efetiva do Simples?",
+   "back": "(RBT12 × alíquota nominal − parcela a deduzir) ÷ RBT12\nRBT12: receita bruta dos 12 meses anteriores ao período\nExemplo: 1.000.000 × 10,70% − 22.500 = 84.500 → 8,45%\nEssa alíquota incide sobre a receita do MÊS.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "A tabela dá a alíquota nominal; falta descontar o quê?",
+   "pattern": 5,
+   "law": "LC 123, art. 18, §§ 1º e 1º-A"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-018",
+   "conceptId": "rev-dtrib-19-20261225-018",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 4 Tributos",
+   "front": "Quem opta pelo regime de caixa usa a receita recebida também para achar a faixa de alíquota.",
+   "back": "Caixa só serve para a BASE DE CÁLCULO do mês. A faixa de alíquota sai sempre da competência (receita auferida nos 12 meses).",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "São duas contas: a da faixa e a da base. O caixa vale para qual?",
+   "pattern": 1,
+   "law": "LC 123, art. 18, § 3º; Resolução CGSN 140/2018",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-019",
+   "conceptId": "rev-dtrib-19-20261225-019",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 4 Tributos",
+   "front": "A empresa não optante que compra de ME do Simples para revender pode tomar crédito do ICMS incidente na aquisição.",
+   "back": "O crédito é limitado ao ICMS efetivamente devido pela optante, e a mercadoria deve ir para comercialização ou industrialização.\nJá a OPTANTE não se apropria de créditos nem usa incentivo fiscal.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Quem toma crédito: quem compra ou quem vende pelo Simples?",
+   "pattern": 4,
+   "law": "LC 123, arts. 23 e 24",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-020",
+   "conceptId": "rev-dtrib-19-20261225-020",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 5 Vedações",
+   "front": "Vedação plena × vedação parcial",
+   "back": "A plena tira todos os benefícios da lei; a parcial, só o recolhimento unificado.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "A empresa com débito no INSS perde a vantagem na licitação?",
+   "pattern": 1,
+   "law": "LC 123, arts. 3º, § 4º, e 17",
+   "type": "par",
+   "table": {
+    "a": "Plena (art. 3º, § 4º)",
+    "b": "Parcial (art. 17)",
+    "rows": [
+     [
+      "Perde",
+      "benefícios tributários e não tributários",
+      "só os tributários"
+     ],
+     [
+      "Ligada a",
+      "estrutura da empresa e dos sócios",
+      "atividade ou situação fiscal"
+     ],
+     [
+      "Exemplos",
+      "sociedade por ações; pessoa jurídica no capital; filial de empresa estrangeira; cooperativa, salvo de consumo",
+      "débito com INSS ou Fazenda sem suspensão; sócio domiciliado no exterior; factoring; cessão de mão de obra"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-19-20261225-021",
+   "conceptId": "rev-dtrib-19-20261225-021",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 5 Vedações",
+   "front": "A microempresa com cotas em cooperativa de crédito deve ser excluída do Simples, porque participa do capital de outra pessoa jurídica.",
+   "back": "A participação no capital de outra pessoa jurídica é vedada em regra, mas cooperativas de crédito são exceção expressa, assim como centrais de compras, sociedade de propósito específico e sociedades de garantia solidária.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "A regra proíbe participar de outra empresa. Cooperativa de crédito escapa?",
+   "pattern": 3,
+   "law": "LC 123, art. 3º, §§ 4º, VII, e 5º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-022",
+   "conceptId": "rev-dtrib-19-20261225-022",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 5 Vedações",
+   "front": "Cooperativas não podem ser ME ou EPP, salvo as de consumo.",
+   "back": "É vedação plena com uma única ressalva: as cooperativas de CONSUMO.\nOutra vedação plena de forma societária: sociedade por ações.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Qual tipo de cooperativa se parece com um mercado?",
+   "pattern": 3,
+   "law": "LC 123, art. 3º, § 4º, VI e X",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-023",
+   "conceptId": "rev-dtrib-19-20261225-023",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 5 Vedações",
+   "front": "Empresa de vigilância com cessão de mão de obra não pode optar pelo Simples.",
+   "back": "Cessão ou locação de mão de obra é vedada em regra (art. 17, XII), mas a vedação não atinge vigilância, limpeza, conservação e obras (Anexo IV).\nA CPP dessas empresas é paga fora do DAS.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Regra com exceção: que serviços vivem de ceder pessoal e mesmo assim entram?",
+   "pattern": 3,
+   "law": "LC 123, arts. 17, XII, e 18, § 5º-H",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-024",
+   "conceptId": "rev-dtrib-19-20261225-024",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 5 Vedações",
+   "front": "Bebidas alcoólicas e Simples: quem pode e quem não pode?",
+   "back": "Varejo: pode\nProdução ou atacado: vedado, em regra\nExceções na produção e no atacado: micro e pequenas cervejarias, vinícolas e destilarias, e produtores de licores\nCigarros e armas no atacado: vedados, sem exceção; no varejo, permitidos",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Separe varejo de atacado antes de responder.",
+   "pattern": 3,
+   "law": "LC 123, art. 17, X"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-025",
+   "conceptId": "rev-dtrib-19-20261225-025",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 6 Exclusão",
+   "front": "Excesso de receita: até 20% × mais de 20%",
+   "back": "Fora do ano de abertura. Passou pouco, sai no ano seguinte; passou muito, sai no mês seguinte.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "20% acima de 4,8 milhões dá quanto?",
+   "pattern": 1,
+   "law": "LC 123, arts. 3º, §§ 9º a 12, 30 e 31",
+   "type": "par",
+   "table": {
+    "a": "Até 20% (até 5.760.000)",
+    "b": "Mais de 20%",
+    "rows": [
+     [
+      "Efeito da exclusão",
+      "ano-calendário seguinte",
+      "mês seguinte"
+     ],
+     [
+      "No ano de abertura",
+      "ano-calendário seguinte",
+      "RETROATIVO ao início das atividades"
+     ],
+     [
+      "Comunicação",
+      "último dia útil de janeiro seguinte",
+      "último dia útil do mês seguinte"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-19-20261225-026",
+   "conceptId": "rev-dtrib-19-20261225-026",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 6 Exclusão",
+   "front": "Exclusão de ofício por infração (embaraço, contrabando, laranjas, falta de livro-caixa): quando vale e por quanto tempo impede voltar?",
+   "back": "Efeitos: a partir do PRÓPRIO mês da ocorrência\nImpedimento: 3 anos-calendário seguintes\nCom fraude para reduzir tributo: 10 anos",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Aqui a punição não espera o mês seguinte.",
+   "pattern": 2,
+   "law": "LC 123, art. 29, §§ 1º e 2º"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-027",
+   "conceptId": "rev-dtrib-19-20261225-027",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 6 Exclusão",
+   "front": "Quais percentuais de movimento financeiro levam à exclusão de ofício?",
+   "back": "Despesas pagas: mais de 20% ACIMA dos ingressos do período\nCompras de mercadorias: mais de 80% dos ingressos, salvo aumento justificado de estoque\nNenhum dos dois vale no ano de início de atividade.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Um compara gasto com entrada; o outro, compras com entrada.",
+   "pattern": 2,
+   "law": "LC 123, art. 29, IX e X"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-028",
+   "conceptId": "rev-dtrib-19-20261225-028",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 6 Exclusão",
+   "front": "A empresa excluída por débito tributário permanece no Simples se regularizar em até 90 dias da ciência da exclusão.",
+   "back": "Vale para débito sem exigibilidade suspensa e para falta de inscrição ou irregularidade cadastral.\nO prazo de 90 dias é o texto atual do art. 31, § 2º. Questões antigas traziam 30 dias.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "A lei dá uma segunda chance. O prazo atual é maior que o antigo.",
+   "pattern": 2,
+   "law": "LC 123, art. 31, § 2º",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-029",
+   "conceptId": "rev-dtrib-19-20261225-029",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 6 Exclusão",
+   "front": "A exclusão de ofício é ato privativo da Receita Federal.",
+   "back": "Podem fiscalizar e excluir a Receita Federal e as Secretarias de Fazenda ou Finanças dos Estados, do DF e dos Municípios.\nQuem inicia o processo expede o termo de exclusão, que pode ser impugnado; só então ele se torna efetivo.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "A fiscalização do Simples é de um só ente ou compartilhada?",
+   "pattern": 3,
+   "law": "LC 123, art. 33, com a LC 227/2026",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-030",
+   "conceptId": "rev-dtrib-19-20261225-030",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 7 MEI",
+   "front": "Limite do MEI: até 2026 × a partir da LC 238/2026",
+   "back": "A lei nova (21/10/2026) sobe o teto em duas etapas. O PDF do Estratégia ainda traz só o valor antigo.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Duas etapas: uma em 2027, outra em 2028.",
+   "pattern": 1,
+   "law": "LC 123, art. 18-A; LC 238/2026",
+   "type": "par",
+   "table": {
+    "a": "Até 2026",
+    "b": "Com a LC 238/2026",
+    "rows": [
+     [
+      "Limite anual",
+      "81.000",
+      "110.000 em 2027; 140.000 a partir de 2028"
+     ],
+     [
+      "No ano de abertura, por mês",
+      "6.750",
+      "9.166,67 em 2027; 11.666,67 a partir de 2028"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-19-20261225-031",
+   "conceptId": "rev-dtrib-19-20261225-031",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 7 MEI",
+   "front": "O que o MEI paga por mês, além da contribuição previdenciária?",
+   "back": "Valores fixos, seja qual for a receita:\nICMS: 1 real, se contribuinte\nISS: 5 reais, se contribuinte\nPrevidência: 5% do limite mínimo do salário de contribuição (12% para o transportador autônomo de cargas)",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Comércio paga menos que serviço.",
+   "pattern": 2,
+   "law": "LC 123, art. 18-A, § 3º, V"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-032",
+   "conceptId": "rev-dtrib-19-20261225-032",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 7 MEI",
+   "front": "Quem não pode ser MEI, mesmo dentro do limite de receita?",
+   "back": "Quem exerce ocupação não prevista na lista do Comitê Gestor\nQuem tem mais de um estabelecimento\nQuem participa de outra empresa como titular, sócio ou administrador\nStartup\nQuem faz cessão ou locação de mão de obra",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "MEI é um só: um lugar, uma empresa, uma pessoa.",
+   "pattern": 3,
+   "law": "LC 123, art. 18-A, § 4º"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-033",
+   "conceptId": "rev-dtrib-19-20261225-033",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 7 MEI",
+   "front": "O MEI é obrigado a emitir nota fiscal ao vender para consumidor final pessoa física.",
+   "back": "Está dispensado para consumidor final pessoa FÍSICA.\nServiço para pessoa jurídica: obrigado\nMercadoria para CNPJ: obrigado, salvo se o destinatário emitir nota de entrada",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Quem está comprando: CPF ou CNPJ?",
+   "pattern": 1,
+   "law": "LC 123, art. 26, § 6º; Resolução CGSN 140/2018",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-034",
+   "conceptId": "rev-dtrib-19-20261225-034",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 8 Fiscalização e licitações",
+   "front": "Auto de infração no Simples: obrigação principal × acessória",
+   "back": "Quem pode autuar muda conforme a obrigação descumprida.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Um Município pode cobrar o IRPJ do Simples?",
+   "pattern": 1,
+   "law": "LC 123, art. 33",
+   "type": "par",
+   "table": {
+    "a": "Principal",
+    "b": "Acessória",
+    "rows": [
+     [
+      "Quem autua",
+      "qualquer ente que fiscalize, por todos os tributos do regime",
+      "só o ente perante o qual ela devia ser cumprida"
+     ],
+     [
+      "Exemplo",
+      "fiscal estadual lança também tributo federal",
+      "multa por livro municipal: só o Município"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dtrib-19-20261225-035",
+   "conceptId": "rev-dtrib-19-20261225-035",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 8 Fiscalização e licitações",
+   "front": "Na licitação, a ME com restrição fiscal deve ser inabilitada de imediato.",
+   "back": "Ela apresenta toda a documentação, mesmo com restrição. A regularidade fiscal e trabalhista só é exigida para ASSINAR o contrato, com prazo para regularizar.",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "Quando a prova de regularidade é cobrada de fato?",
+   "pattern": 3,
+   "law": "LC 123, arts. 42 e 43",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dtrib-19-20261225-036",
+   "conceptId": "rev-dtrib-19-20261225-036",
+   "subject": "Direito Tributário",
+   "topic": "Simples Nacional · 8 Fiscalização e licitações",
+   "front": "O aporte do investidor-anjo integra o capital social da ME ou EPP e conta como receita bruta.",
+   "back": "Não integra o capital social nem é receita da sociedade.\nContrato: até 7 anos\nResgate: só depois de 2 anos, no mínimo\nPapel: não é sócio, não administra nem responde pelas dívidas",
+   "sources": [
+    "Estratégia, DTRIB Aula 19 · LC 123/2006"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DTRIB-AULA-19"
+   ],
+   "hint": "O anjo vira sócio?",
+   "pattern": 4,
+   "law": "LC 123, arts. 61-A a 61-D",
+   "type": "ce",
+   "answer": "Errado"
+  }
+ ]
+}

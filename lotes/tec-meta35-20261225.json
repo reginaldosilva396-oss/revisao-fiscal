@@ -1,0 +1,809 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-meta35-20261225",
+ "source": "Tec · cadernos da meta 35",
+ "cards": [
+  {
+   "id": "tec-meta35-20261225-001",
+   "conceptId": "dtrib-tec-2813592",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Lançamento",
+   "front": "O lançamento por homologação se aplica aos tributos indicados pela administração tributária, com pagamento antecipado pelo sujeito passivo.",
+   "back": "Quem define os tributos sujeitos à homologação é a LEI, não a administração. O art. 150 fala em tributos \"cuja legislação\" atribua ao sujeito passivo o dever de antecipar o pagamento.\nA segunda metade da frase está certa: o pagamento é mesmo antecipado, sem prévio exame da autoridade.\nVocê marcou esta alternativa como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2813592",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "hint": "Quem tem o poder de escolher a modalidade: o fisco ou o legislador?",
+   "pattern": 2,
+   "law": "CTN, art. 150",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-002",
+   "conceptId": "dtrib-tec-2813592-b",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Lançamento",
+   "front": "A mudança do critério jurídico adotado pelo fisco não autoriza rever lançamento de fato gerador ocorrido antes da mudança.",
+   "back": "Nova interpretação só vale para fatos geradores posteriores a ela, em relação ao mesmo sujeito passivo. Isso protege a confiança do contribuinte.\nErro de fato: pode rever, enquanto não houver decadência\nErro de direito (novo critério): não pode rever para trás\nEra o gabarito da questão em que você marcou a homologação \"indicada pela administração\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2813592",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "hint": "Separe: o fisco descobriu um fato novo ou apenas mudou de opinião?",
+   "pattern": 1,
+   "law": "CTN, arts. 146 e 149",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-meta35-20261225-003",
+   "conceptId": "dtrib-tec-2590758",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Decadência",
+   "front": "Na homologação, se houve declaração e pagamento a menor com fraude comprovada, o prazo para lançar a diferença é prescricional e conta do 1º dia do exercício seguinte.",
+   "back": "O marco inicial está certo, mas o prazo é DECADENCIAL.\nDecadência: prazo para LANÇAR (constituir o crédito)\nPrescrição: prazo para COBRAR o crédito já constituído\nCom dolo, fraude ou simulação, sai a contagem pelo fato gerador (art. 150, § 4º) e entra o 1º dia do exercício seguinte (art. 173, I).\nVocê marcou \"prescricional\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2590758",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "hint": "O fisco ainda vai lançar ou já vai cobrar? A resposta dá o nome do prazo.",
+   "pattern": 1,
+   "law": "CTN, arts. 150, § 4º, e 173, I",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-004",
+   "conceptId": "dtrib-tec-2347141",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Decadência",
+   "front": "Declarado e pago IPI a menor, sem fraude, o fisco tem prazo prescricional de 5 anos, contado do fato gerador, para lançar a diferença.",
+   "back": "O marco (fato gerador) está certo; o nome do prazo, não. Se é para LANÇAR, é decadência.\nHouve pagamento, sem fraude: 5 anos do fato gerador (art. 150, § 4º)\nNão houve pagamento, ou houve fraude: 5 anos do 1º dia do exercício seguinte (art. 173, I)\nVocê marcou \"prescricional\". Foi o mesmo tropeço da questão sobre fraude deste teste.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2347141",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "hint": "Procure o verbo do enunciado: \"lançar\" ou \"cobrar\"?",
+   "pattern": 1,
+   "law": "CTN, art. 150, § 4º; Súmula 555 do STJ, a contrário",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-005",
+   "conceptId": "dtrib-teste0710-dec-presc",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Decadência",
+   "front": "Prazo do fisco: decadência × prescrição",
+   "back": "Lançar é decadência; cobrar é prescrição. Você trocou os dois nomes em duas questões deste teste.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2347141",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "hint": "O lançamento definitivo é a fronteira entre as duas.",
+   "pattern": 1,
+   "law": "CTN, arts. 150, § 4º, 156, V, 173 e 174",
+   "type": "par",
+   "table": {
+    "a": "Decadência",
+    "b": "Prescrição",
+    "rows": [
+     [
+      "Serve para",
+      "lançar (constituir o crédito)",
+      "cobrar (ajuizar a execução)"
+     ],
+     [
+      "Prazo",
+      "5 anos",
+      "5 anos"
+     ],
+     [
+      "Começa",
+      "fato gerador (houve pagamento sem fraude) ou 1º dia do exercício seguinte (demais casos)",
+      "constituição definitiva do crédito"
+     ],
+     [
+      "Efeito",
+      "extingue o crédito",
+      "extingue o crédito"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tec-meta35-20261225-006",
+   "conceptId": "dtrib-tec-877339",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Lançamento",
+   "front": "A definição legal do fato gerador é interpretada levando em conta a validade jurídica dos atos praticados pelos contribuintes.",
+   "back": "É o contrário: interpreta-se ABSTRAINDO a validade jurídica dos atos, a natureza do seu objeto e os efeitos ocorridos. O que importa é o fato ter acontecido.\nExemplo: renda de atividade ilícita também paga imposto de renda (\"o dinheiro não tem cheiro\").\nVocê aceitou a frase com \"levando-se em consideração\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/877339",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "hint": "Renda de atividade ilícita paga imposto? Use isso para julgar a frase.",
+   "pattern": 4,
+   "law": "CTN, art. 118",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-007",
+   "conceptId": "dtrib-tec-877339-b",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Lançamento",
+   "front": "Tratando-se de situação jurídica, o fato gerador ocorre quando se verificam as circunstâncias materiais necessárias a que ela produza seus efeitos.",
+   "back": "Essa é a regra da situação de FATO.\nSituação de fato: circunstâncias materiais presentes (ex.: a mercadoria sai do estabelecimento)\nSituação jurídica: quando está definitivamente constituída, conforme o direito aplicável (ex.: registro da transmissão do imóvel)\nEra o item III da questão que você errou.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/877339",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "hint": "\"Circunstâncias materiais\" combina com fato ou com direito?",
+   "pattern": 1,
+   "law": "CTN, art. 116, I e II",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-008",
+   "conceptId": "dtrib-tec-760021",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Lançamento",
+   "front": "No lançamento por homologação, atos do sujeito passivo anteriores à homologação que visem extinguir o crédito não influem sobre a obrigação tributária.",
+   "back": "É o texto do art. 150, § 2º. O pagamento parcial anterior não altera a obrigação, mas é descontado do saldo e considerado na fixação da penalidade (§ 3º).\nVocê marcou que a homologação é atividade do fisco \"complementada pela declaração final do contribuinte\". É o inverso: o contribuinte apura e paga primeiro; o fisco confere depois.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/760021",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-07"
+   ],
+   "hint": "Pagar uma parte muda a obrigação ou só o saldo que falta?",
+   "pattern": 4,
+   "law": "CTN, art. 150, §§ 2º e 3º",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-meta35-20261225-009",
+   "conceptId": "dtrib-tec-3093560",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Suspensão",
+   "front": "Liminar em mandado de segurança, compensação e transação são causas de suspensão da exigibilidade do crédito tributário.",
+   "back": "Só a liminar suspende. Compensação e transação EXTINGUEM o crédito (art. 156, II e III).\nCuidado com a novidade: desde a LC 236/2026, a PROPOSTA de transação aceita pela administração suspende (art. 151, VIII). A transação concluída continua extinguindo.\nVocê marcou esta alternativa como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3093560",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "hint": "Depois do acordo cumprido, sobra crédito para cobrar?",
+   "pattern": 1,
+   "law": "CTN, arts. 151 e 156",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-010",
+   "conceptId": "dtrib-tec-3093560-b",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Suspensão",
+   "front": "A União pode conceder moratória geral de tributos estaduais e municipais, desde que a conceda ao mesmo tempo para os tributos federais e as obrigações de direito privado.",
+   "back": "É a moratória heterônoma do art. 152, I, \"b\". A União só alcança tributo alheio se atingir, simultaneamente, os federais e as obrigações de direito privado.\nRegra geral: cada ente concede moratória dos seus próprios tributos.\nEra o gabarito da questão em que você marcou a compensação como suspensão.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3093560",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "hint": "A União só mexe no tributo dos outros se mexer também em quê?",
+   "pattern": 3,
+   "law": "CTN, art. 152, I, b",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-meta35-20261225-011",
+   "conceptId": "dtrib-tec-2778744",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Suspensão",
+   "front": "O Município não tem lei própria de parcelamento para empresa em recuperação judicial. Que lei ele aplica?",
+   "back": "As leis GERAIS de parcelamento do próprio Município.\nLimite: o prazo não pode ser menor que o da lei FEDERAL específica para recuperação judicial\nA lei federal serve só de piso de prazo; ela não é aplicada no lugar da municipal.\nVocê marcou a aplicação integral da lei federal.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2778744",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "hint": "A lei federal substitui a local ou só garante um mínimo?",
+   "pattern": 3,
+   "law": "CTN, art. 155-A, §§ 3º e 4º"
+  },
+  {
+   "id": "tec-meta35-20261225-012",
+   "conceptId": "dtrib-tec-2347140",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Suspensão",
+   "front": "A falta de lei local sobre parcelamento para devedor em recuperação judicial leva à aplicação da lei geral federal de parcelamento.",
+   "back": "Aplica-se a lei geral de parcelamento do PRÓPRIO ente, com prazo não inferior ao da lei federal específica.\nVocê errou o mesmo ponto em duas questões deste teste.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2347140",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "hint": "Sem lei específica, o ente usa a lei de quem?",
+   "pattern": 1,
+   "law": "CTN, art. 155-A, § 4º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-013",
+   "conceptId": "dtrib-tec-2347140-b",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Suspensão",
+   "front": "Lei específica pode excluir a incidência de juros no parcelamento do crédito tributário.",
+   "back": "Salvo disposição de lei em contrário, o parcelamento NÃO exclui juros e multas (art. 155-A, § 1º). A ressalva permite que a lei os exclua.\nAlém disso: aplicam-se ao parcelamento, subsidiariamente, as regras da moratória (§ 2º).\nEra o gabarito de uma das questões que você errou.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2347140",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "hint": "A regra é não excluir. Existe porta de saída no texto?",
+   "pattern": 3,
+   "law": "CTN, art. 155-A, §§ 1º e 2º",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-meta35-20261225-014",
+   "conceptId": "dtrib-tec-1928673",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Suspensão",
+   "front": "Quem adere a parcelamento e paga a primeira parcela tem o crédito excluído da dívida ativa.",
+   "back": "O parcelamento apenas SUSPENDE a exigibilidade (art. 151, VI). A inscrição em dívida ativa permanece; só a cobrança fica parada.\nEfeito prático: o contribuinte obtém certidão positiva com efeito de negativa (art. 206)\nO crédito só se extingue quando a última parcela é paga.\nVocê marcou a exclusão da dívida ativa.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1928673",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-08"
+   ],
+   "hint": "Uma parcela paga faz a dívida desaparecer?",
+   "pattern": 3,
+   "law": "CTN, arts. 151, VI, e 206",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-015",
+   "conceptId": "dtrib-tec-1813454",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Decadência",
+   "front": "Em 20/05/2016 a empresa foi autuada por ISS de maio de 2014, 2015 e 2016. Para esses anos, ainda faz sentido discutir decadência?",
+   "back": "Não. O auto de infração já constituiu o crédito dentro do prazo; a decadência ficou para trás. Daí em diante corre a prescrição, contada da constituição definitiva.\nDébito de 2017: não estava na autuação, então pode ser objeto de denúncia espontânea, se feita antes de nova fiscalização\nVocê marcou que a decadência de 2015 e 2016 começou no dia 1º de janeiro seguinte. Com o lançamento feito, o que conta é a prescrição.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1813454",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-09"
+   ],
+   "hint": "O que acontece com a decadência depois que o fisco autua?",
+   "pattern": 5,
+   "law": "CTN, arts. 138, 142, 173 e 174"
+  },
+  {
+   "id": "tec-meta35-20261225-016",
+   "conceptId": "dtrib-tec-758667",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Exclusão",
+   "front": "A isenção de ISS prevista em contrato entre o Município e construtoras dispensa lei que fixe condições, requisitos e prazo.",
+   "back": "A isenção é SEMPRE decorrente de lei, ainda que prevista em contrato. A lei fixa condições, requisitos, tributos alcançados e, se for o caso, a duração.\nVocê marcou esta alternativa como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/758667",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "hint": "O contrato pode substituir a lei em matéria de isenção?",
+   "pattern": 3,
+   "law": "CTN, art. 176; CF, art. 150, § 6º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-017",
+   "conceptId": "dtrib-tec-758667-b",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Exclusão",
+   "front": "A isenção pode ser restrita a uma região do território do ente tributante, em função de condições peculiares a ela.",
+   "back": "É o art. 176, parágrafo único. Exemplo da questão: isenção de ITBI para imóveis próximos a um pântano.\nQuando a isenção não é geral, ela se efetiva caso a caso, por despacho da autoridade, a pedido de quem prova preencher as condições (art. 179).",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/758667",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "hint": "Pense numa área alagada da cidade: a lei pode tratá-la de modo diferente?",
+   "pattern": 3,
+   "law": "CTN, arts. 176, parágrafo único, e 179",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-meta35-20261225-018",
+   "conceptId": "dtrib-tec-867148",
+   "subject": "Direito Tributário",
+   "topic": "Erros do Teste 07-10 · Exclusão",
+   "front": "A anistia pode ser concedida por lei ou por decreto.",
+   "back": "Só por LEI, e específica (CF, art. 150, § 6º; CTN, art. 97, VI).\nO que ela alcança: infrações ANTERIORES à vigência da lei\nO que fica de fora: crimes, contravenções e atos com dolo, fraude ou simulação; salvo disposição em contrário, também o conluio\nVocê marcou \"lei ou decreto\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/867148",
+    "Tec · Aulas 07 a 10 C15 (Teste, DTRIB)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DTRIB-AULA-10"
+   ],
+   "hint": "Perdoar infração é matéria reservada a que tipo de norma?",
+   "pattern": 2,
+   "law": "CTN, arts. 97, VI, e 180; CF, art. 150, § 6º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-019",
+   "conceptId": "ctbga-tec-2591961",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · Erros do Tec",
+   "front": "Para a venda ser altamente provável, ela deve se qualificar como concluída em prazo razoável estimado pela administração.",
+   "back": "O prazo é de até UM ANO da classificação, não o que a administração achar razoável.\nExceção: atraso por fatos fora do controle da entidade, com prova de que ela segue comprometida com o plano\nNa mesma questão, o item sobre \"programa ativo para localizar comprador\" era o único certo. O item \"nível superior da administração\" foi dado como errado: a norma fala em nível hierárquico de gestão APROPRIADO.\nVocê marcou o item do \"nível superior\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2591961",
+    "Tec · Aula 26 C30 (CTBGA)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "A norma deixa o prazo em aberto ou crava um número?",
+   "pattern": 2,
+   "law": "CPC 31, itens 8 e 9",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-020",
+   "conceptId": "ctbga-tec-1889236",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · Erros do Tec",
+   "front": "O prédio que a empresa continua usando até encontrar comprador pode ser classificado como mantido para venda.",
+   "back": "O uso até a venda não impede a classificação, se o bem está disponível para venda imediata em suas condições atuais. O tempo de desocupação é usual nesse tipo de negócio.\nVocê marcou ativo imobilizado, por causa do uso.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1889236",
+    "Tec · Aula 26 C30 (CTBGA)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "O comprador que aparecer amanhã consegue levar o prédio nos prazos normais do mercado?",
+   "pattern": 3,
+   "law": "CPC 31, item 7 e guia de implementação, exemplo 1",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-meta35-20261225-021",
+   "conceptId": "ctbga-tec-1703352",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · Erros do Tec",
+   "front": "A fábrica que só será entregue quando a nova ficar pronta, em quatro meses, já é classificada como mantida para venda.",
+   "back": "Ela continua no IMOBILIZADO, pelo valor contábil. A entrega depende de um evento da própria empresa (terminar a nova fábrica), então o bem não está disponível para venda imediata.\nQuando a nova fábrica ficar pronta, a classificação passa a ser possível.\nVocê marcou mantido para venda.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1703352",
+    "Tec · Aula 26 C30 (CTBGA)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "O que segura a entrega: o trâmite normal da venda ou uma necessidade da vendedora?",
+   "pattern": 3,
+   "law": "CPC 31, item 7 e guia de implementação, exemplo 1",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-022",
+   "conceptId": "ctbga-26-desocupar",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · Erros do Tec",
+   "front": "Vou desocupar o prédio × vou esperar a nova sede",
+   "back": "A demora usual da venda não atrapalha; a espera por interesse da própria empresa, sim. Você errou uma questão de cada lado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1703352",
+    "Tec · Aula 26 C30 (CTBGA)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Pergunte quem causa a demora: o negócio ou a vendedora.",
+   "pattern": 1,
+   "law": "CPC 31, item 7",
+   "type": "par",
+   "table": {
+    "a": "Desocupação usual",
+    "b": "Espera a nova sede",
+    "rows": [
+     [
+      "Motivo da demora",
+      "retirar móveis e pessoas",
+      "construir ou terminar outro imóvel"
+     ],
+     [
+      "Disponível para venda imediata?",
+      "sim",
+      "não"
+     ],
+     [
+      "Classificação",
+      "mantido para venda (circulante)",
+      "imobilizado"
+     ],
+     [
+      "Depreciação",
+      "para",
+      "continua"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tec-meta35-20261225-023",
+   "conceptId": "ctbga-tec-280154",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · Erros do Tec",
+   "front": "Terreno comprado por 100.000, vendido em plano firme. Valor justo 150.000, despesas de venda 10.000. Por quanto fica no grupo mantido para venda?",
+   "back": "Pelo menor entre os dois valores:\nValor contábil: 100.000 (terreno não deprecia)\nValor justo menos despesas de venda: 150.000 − 10.000 = 140.000\nResultado: 100.000. O ganho de 40.000 só aparece na venda.\nVocê marcou 82.500: depreciou o terreno por 5 dos 20 anos, com residual de 30.000. A armadilha era essa.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/280154",
+    "Tec · Aula 26 C30 (CTBGA)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Antes de calcular qualquer coisa: terreno deprecia?",
+   "pattern": 5,
+   "law": "CPC 31, item 15; CPC 27"
+  },
+  {
+   "id": "tec-meta35-20261225-024",
+   "conceptId": "ctbga-tec-284620",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · Erros do Tec",
+   "front": "\"Lucro de operações descontinuadas\" na DRE é o novo nome do antigo resultado não operacional.",
+   "back": "São coisas diferentes. Operação descontinuada é um COMPONENTE da entidade vendido ou mantido para venda, que representa linha de negócio ou área geográfica importante.\nVender um caminhão usado gera ganho ou perda em \"outras receitas e despesas\", não operação descontinuada.\nVocê marcou que um substituiu o outro.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/284620",
+    "Tec · Aula 26 C30 (CTBGA)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Vender uma máquina isolada encerra uma linha de negócios?",
+   "pattern": 1,
+   "law": "CPC 31, itens 32 e 33; Lei 6.404/76, art. 187",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-025",
+   "conceptId": "ctbga-tec-338341",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · Erros do Tec",
+   "front": "Frota: valor contábil de 600.000 em 31/12/x0, 4 anos de vida restante. Mantida para venda em 30/06/x1, estava por 522.000 em 31/12/x1. O plano é cancelado em 31/03/x2 (valor recuperável 521.000). Qual o ajuste?",
+   "back": "Ao desistir da venda, o ativo volta pelo MENOR entre:\nValor contábil como se nunca tivesse saído: 600.000 − 150.000 × 1,25 ano = 412.500\nValor recuperável: 528.000 − 7.000 = 521.000\nVolta por 412.500\nAjuste: 522.000 − 412.500 = redução de 109.500 no resultado\nVocê marcou 108.500: usou 521.000 como saldo de partida.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/338341",
+    "Tec · Aula 26 C30 (CTBGA)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Refaça a depreciação que deixou de ser feita, desde a data da classificação e um pouco antes.",
+   "pattern": 5,
+   "law": "CPC 31, itens 26 a 28"
+  },
+  {
+   "id": "tec-meta35-20261225-026",
+   "conceptId": "tinfo-tec-3251573",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · Erros do Tec",
+   "front": "Que dimensão de qualidade indica se o tempo de resposta e de acesso aos dados atende aos requisitos de uso?",
+   "back": "PERFORMANCE.\nDisponibilidade: diz se o dado está acessível quando se precisa dele\nPerformance: diz se ele chega rápido o bastante\nO enunciado listou as 11 dimensões do DAMA para distrair: a resposta não estava nessa lista.\nVocê marcou disponibilidade.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3251573",
+    "Tec · Aula 53 C03 (TINFO II)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "hint": "Acessível é uma coisa; rápido é outra. Qual o enunciado mede?",
+   "pattern": 1
+  },
+  {
+   "id": "tec-meta35-20261225-027",
+   "conceptId": "tinfo-tec-2773079",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · Erros do Tec",
+   "front": "Quais são os modelos operacionais de governança de dados do DAMA-DMBOK2?",
+   "back": "Três:\nCentralizado: uma única organização governa todos os dados\nReplicado: cada unidade adota o mesmo modelo e as mesmas normas\nFederado: uma organização central coordena com as unidades, mantendo definições comuns\nVocê marcou \"ad hoc e orientado a negócio\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2773079",
+    "Tec · Aula 53 C03 (TINFO II)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "hint": "Pense em como um país se organiza: poder único, cópias iguais ou união com estados.",
+   "pattern": 1,
+   "law": "DAMA-DMBOK2, cap. 3"
+  },
+  {
+   "id": "tec-meta35-20261225-028",
+   "conceptId": "tinfo-tec-3041197",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · Erros do Tec",
+   "front": "A governança de dados garante a qualidade focando nas atividades operacionais de correção de dados.",
+   "back": "Governança define políticas, papéis, padrões e supervisão. A correção do dado no dia a dia é GESTÃO (operação).\nGovernar: decidir e fiscalizar\nGerir: executar\nVocê marcou Certo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3041197",
+    "Tec · Aula 53 C03 (TINFO II)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "hint": "Quem governa decide as regras ou conserta o registro errado?",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-029",
+   "conceptId": "tinfo-tec-2716684",
+   "subject": "Tecnologia da Informação",
+   "topic": "Qualidade de dados · Erros do Tec",
+   "front": "A equipe do programa de qualidade de dados conduz a aplicação de técnicas de gestão da qualidade para que os dados sirvam a diversas finalidades.",
+   "back": "Bate com a definição do DAMA: planejar, implementar e controlar técnicas de gestão da qualidade aplicadas aos dados, para que sejam adequados ao consumo.\nNão confunda com a questão irmã: ali quem \"corrige\" era a GOVERNANÇA (errado); aqui quem aplica as técnicas é a equipe de QUALIDADE (certo).\nVocê marcou Errado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2716684",
+    "Tec · Aula 53 C03 (TINFO II)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "TINFO-AULA-53"
+   ],
+   "hint": "Repare em quem é o sujeito da frase: governança ou equipe de qualidade?",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-meta35-20261225-030",
+   "conceptId": "port-tec-594440",
+   "subject": "Português",
+   "topic": "Concordância · Erros do Tec",
+   "front": "Em \"ocorreram diversos avanços\", dá para trocar \"ocorreram\" por \"houveram\" sem erro gramatical.",
+   "back": "HAVER com sentido de existir, ocorrer ou acontecer é impessoal: fica no singular (\"houve diversos avanços\").\nServem no plural: sucederam, aconteceram, existiram (têm sujeito: \"diversos avanços\")\nCerto: \"sucederam diversos avanços\"\nVocê marcou \"houveram\".",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/594440",
+    "Tec · Aula 10 C11 (PORT)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "PORT-AULA-10"
+   ],
+   "hint": "Haver no sentido de ocorrer tem sujeito?",
+   "pattern": 3,
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-meta35-20261225-031",
+   "conceptId": "port-tec-2235585",
+   "subject": "Português",
+   "topic": "Concordância · Erros do Tec",
+   "front": "Corrija: \"Devem-se aos vários hormônios a sensação que por vezes flue do corpo ao espírito.\"",
+   "back": "\"DEVE-SE aos vários hormônios a sensação que por vezes FLUI do corpo ao espírito.\"\nSujeito: \"a sensação\" (singular), que está depois do verbo\nArmadilha: \"aos vários hormônios\" vem perto do verbo, mas tem preposição, e sujeito não vem com preposição\nFluir: ele flui; os verbos em -uir fazem -ui (influi, possui)\nVocê marcou essa frase como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2235585",
+    "Tec · Aula 10 C11 (PORT)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "PORT-AULA-10"
+   ],
+   "hint": "Ache o termo sem preposição: o que é que se deve aos hormônios?",
+   "pattern": 1
+  },
+  {
+   "id": "tec-meta35-20261225-032",
+   "conceptId": "port-tec-1729327",
+   "subject": "Português",
+   "topic": "Concordância · Erros do Tec",
+   "front": "Qual está certa: \"ele interviu\" ou \"ele interveio\"? E \"se se manterem\" ou \"se se mantiverem\"?",
+   "back": "\"Ele INTERVEIO\" e \"se se MANTIVEREM\".\nIntervir segue VIR: veio, interveio; viesse, interviesse\nManter segue TER: tiver, mantiver; tivesse, mantivesse\nVer no futuro do subjuntivo: \"quando virem\" (e \"quando vierem\" é do verbo vir)\nVocê marcou \"não interviu\" como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1729327",
+    "Tec · Aula 10 C11 (PORT)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "PORT-AULA-10"
+   ],
+   "hint": "Troque o verbo derivado pelo primitivo e conjugue.",
+   "pattern": 1
+  },
+  {
+   "id": "tec-meta35-20261225-033",
+   "conceptId": "rlog-tec-cg2a3-p2",
+   "subject": "Raciocínio Lógico",
+   "topic": "Lógica proposicional · Erros do Tec",
+   "front": "\"Se a demanda sofre retração, diminuem o preço e a quantidade.\" Qual frase com OU equivale a ela?",
+   "back": "\"A demanda NÃO sofre retração OU diminuem o preço e a quantidade.\"\nRegra: P → Q equivale a ¬P ∨ Q (nega a primeira, troca por \"ou\", mantém a segunda)\nOutra equivalente: ¬Q → ¬P (contrapositiva: inverte E nega)\nVocê marcou ¬P → ¬Q, que nega sem inverter: não é equivalente.",
+   "sources": [
+    "Tec · Aulas 00,01,02 C02 (Teste, RLOG)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "RLOG-AULA-01"
+   ],
+   "hint": "Nega a primeira, mantém a segunda. Qual conectivo entra?",
+   "pattern": 4
+  },
+  {
+   "id": "tec-meta35-20261225-034",
+   "conceptId": "estat-tec-y5x100",
+   "subject": "Estatística",
+   "topic": "Dispersão · Erros do Tec",
+   "front": "X tem média 20 e variância 4. Quais são a média e a variância de Y = 5X − 100?",
+   "back": "Média: 5 × 20 − 100 = 0\nVariância: 5² × 4 = 100\nSomar ou subtrair constante muda a média, mas não a variância. Multiplicar por k multiplica a variância por k².\nDesvio-padrão: 5 × 2 = 10\nVocê marcou média 100: a conta da média sofre o −100, e a da variância não.",
+   "sources": [
+    "Tec · Aula 04 C05 (ESTAT Básica)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "ESTAT-AULA-04"
+   ],
+   "hint": "O −100 mexe em qual das duas medidas?",
+   "pattern": 5
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-ctbga-26-20261225",
+ "source": "Estratégia, CTBGA Aula 26 · CPC 31",
+ "cards": [
+  {
+   "id": "rev-ctbga-26-20261225-001",
+   "conceptId": "rev-ctbga-26-20261225-001",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 1 Classificação",
+   "front": "Qual é a condição de fundo para classificar um ativo não circulante como mantido para venda?",
+   "back": "O valor contábil será recuperado principalmente pela VENDA, e não pelo uso contínuo.\nDaí saem dois requisitos:\nDisponível: pronto para venda imediata, nas condições atuais\nProvável: venda altamente provável",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "De onde virá o dinheiro: do uso ou da venda?",
+   "pattern": 1,
+   "law": "CPC 31, itens 6 e 7"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-002",
+   "conceptId": "rev-ctbga-26-20261225-002",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 1 Classificação",
+   "front": "Quais são os 5 sinais de que a venda é altamente provável?",
+   "back": "Gestão: nível hierárquico apropriado comprometido com o plano\nComprador: programa firme iniciado para localizá-lo e concluir o plano\nPreço: razoável em relação ao valor justo corrente\nPrazo: conclusão esperada em até um ano da classificação\nEstabilidade: improvável que o plano mude de forma significativa ou seja abandonado",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Percorra a venda na ordem: quem decide, quem compra, por quanto, até quando, com que firmeza.",
+   "pattern": 3,
+   "law": "CPC 31, item 8"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-003",
+   "conceptId": "rev-ctbga-26-20261225-003",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 1 Classificação",
+   "front": "Se a venda não for concluída em um ano, o ativo deixa necessariamente de ser mantido para venda.",
+   "back": "Pode continuar, se o atraso veio de fatos FORA do controle da entidade e houver prova suficiente de que ela segue comprometida com o plano.\nSe os critérios deixarem de ser atendidos por outro motivo, aí sim sai do grupo.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "A regra de um ano tem exceção? Pense em quem causou o atraso.",
+   "pattern": 3,
+   "law": "CPC 31, item 9",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-004",
+   "conceptId": "rev-ctbga-26-20261225-004",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 1 Classificação",
+   "front": "Bem anunciado muito acima do valor de mercado, sem redução quando os preços caem, não pode ficar como mantido para venda.",
+   "back": "O preço precisa ser razoável em relação ao valor justo corrente. Insistir num preço irreal mostra falta de compromisso com a venda.\nConsequência: o bem fica (ou volta) no imobilizado e segue depreciando.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Quem quer mesmo vender ignora o preço de mercado?",
+   "pattern": 3,
+   "law": "CPC 31, item 8",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-005",
+   "conceptId": "rev-ctbga-26-20261225-005",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 1 Classificação",
+   "front": "O ativo destinado a ser baixado (abandonado) também é classificado como mantido para venda.",
+   "back": "O valor dele será recuperado pelo USO até o fim da vida econômica, ou ele será fechado, e não vendido. Fica fora do grupo.\nCuidado: ativo parado temporariamente não é tratado como baixado.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Abandonar traz dinheiro de venda?",
+   "pattern": 1,
+   "law": "CPC 31, itens 13 e 14",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-006",
+   "conceptId": "rev-ctbga-26-20261225-006",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 1 Classificação",
+   "front": "Ativo comprado só para revender: em que condição já entra como mantido para venda na data da compra?",
+   "back": "Duas condições:\nVenda esperada em até um ano (com a exceção dos atrasos fora do controle)\nOs demais critérios, se ainda não atendidos, devem ser altamente prováveis em curto prazo, em regra TRÊS meses",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "São dois prazos: um para vender, outro para cumprir o que falta.",
+   "pattern": 2,
+   "law": "CPC 31, item 11"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-007",
+   "conceptId": "rev-ctbga-26-20261225-007",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 1 Classificação",
+   "front": "Mantido para venda × mantido para distribuição aos sócios",
+   "back": "A lógica é a mesma; muda o destino do bem e a despesa que se desconta.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Um sai para o mercado; o outro, para o dono.",
+   "pattern": 1,
+   "law": "CPC 31, itens 5A, 12A e 15A",
+   "type": "par",
+   "table": {
+    "a": "Venda",
+    "b": "Distribuição aos sócios",
+    "rows": [
+     [
+      "Compromisso",
+      "vender",
+      "distribuir aos proprietários"
+     ],
+     [
+      "Condição",
+      "disponível para venda imediata",
+      "disponível para distribuição imediata"
+     ],
+     [
+      "Prazo",
+      "até um ano",
+      "até um ano"
+     ],
+     [
+      "Mensuração",
+      "menor entre valor contábil e valor justo menos despesas de VENDA",
+      "menor entre valor contábil e valor justo menos despesas de DISTRIBUIÇÃO"
+     ],
+     [
+      "Ponto extra",
+      "preço razoável",
+      "considerar a chance de aprovação dos sócios, se exigida"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ctbga-26-20261225-008",
+   "conceptId": "rev-ctbga-26-20261225-008",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "Por qual valor se mede o ativo mantido para venda?",
+   "back": "Pelo MENOR entre o valor contábil e o valor justo menos as despesas de venda.\nExemplo: contábil 80, valor justo 90, despesas 5 → fica 80\nExemplo: contábil 80, valor justo 78, despesas 5 → fica 73, com perda de 7",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "A contabilidade antecipa perda ou ganho?",
+   "pattern": 2,
+   "law": "CPC 31, item 15"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-009",
+   "conceptId": "rev-ctbga-26-20261225-009",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "O ativo mantido para venda continua sendo depreciado até a data da venda.",
+   "back": "A depreciação e a amortização CESSAM na classificação, mesmo que o bem ainda esteja em uso. O valor será recuperado pela venda, não pelo uso.\nOs juros e outros gastos dos PASSIVOS do grupo continuam sendo reconhecidos.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Depreciação mede consumo pelo uso. O valor virá do uso?",
+   "pattern": 4,
+   "law": "CPC 31, item 25",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-010",
+   "conceptId": "rev-ctbga-26-20261225-010",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "Valorizando o ativo mantido para venda depois de uma perda, o ganho reconhecido pode superar a perda acumulada.",
+   "back": "O ganho é LIMITADO à perda por redução ao valor recuperável já reconhecida. O bem não ultrapassa o que valeria sem as perdas.\nExemplo: perda de 7 antes; valorização de 10 depois → ganho de 7",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Reverter é devolver o que tirou. Dá para devolver mais?",
+   "pattern": 3,
+   "law": "CPC 31, itens 20 a 22",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-011",
+   "conceptId": "rev-ctbga-26-20261225-011",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "Como se mede o ativo mantido para venda que veio de uma combinação de negócios?",
+   "back": "Pelo valor justo menos as despesas de venda, direto, sem comparar com valor contábil.\nMotivo: ele acabou de ser comprado; não há saldo contábil anterior na adquirente.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Existe valor contábil antigo para comparar?",
+   "pattern": 3,
+   "law": "CPC 31, item 16"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-012",
+   "conceptId": "rev-ctbga-26-20261225-012",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "Se a venda deve ocorrer depois de um ano, as despesas de venda são medidas a valor presente.",
+   "back": "Com prazo maior que um ano, o tempo pesa. O aumento posterior desse valor presente vai para o resultado como despesa financeira.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Passou de um ano: o valor do dinheiro no tempo importa?",
+   "pattern": 2,
+   "law": "CPC 31, item 17",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-013",
+   "conceptId": "rev-ctbga-26-20261225-013",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "Valor contábil 200.000; valor justo 190.000; despesas de venda 6.000. Qual o valor no balanço e o efeito no resultado?",
+   "back": "Valor justo líquido: 190.000 − 6.000 = 184.000\nMenor valor: 184.000\nPerda no resultado: 200.000 − 184.000 = 16.000",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Desconte primeiro as despesas, depois compare.",
+   "pattern": 5,
+   "law": "CPC 31, itens 15 e 20"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-014",
+   "conceptId": "rev-ctbga-26-20261225-014",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "Desistiu da venda: por quanto o ativo volta ao imobilizado?",
+   "back": "Pelo MENOR entre:\nContábil ajustado: o valor antes da classificação, menos a depreciação que teria ocorrido se nunca tivesse saído\nRecuperável: o valor recuperável na data da desistência\nA diferença vai para o resultado das operações em continuidade.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Faça de conta que o bem nunca saiu do imobilizado. E então compare.",
+   "pattern": 5,
+   "law": "CPC 31, itens 27 e 28"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-015",
+   "conceptId": "rev-ctbga-26-20261225-015",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 2 Mensuração",
+   "front": "Que ativos seguem o CPC 31 na apresentação, mas ficam fora da sua regra de MENSURAÇÃO?",
+   "back": "Os que já têm norma própria:\nTributo diferido ativo: CPC 32\nBenefícios a empregados: CPC 33\nAtivos financeiros: CPC 48\nPropriedade para investimento a valor justo: CPC 28\nBiológicos e produtos agrícolas a valor justo menos despesa de venda: CPC 29\nDireitos em contratos de seguro",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Procure os que já são medidos por outra norma.",
+   "pattern": 3,
+   "law": "CPC 31, item 5"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-016",
+   "conceptId": "rev-ctbga-26-20261225-016",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 3 Apresentação",
+   "front": "O ativo não circulante mantido para venda é apresentado no ativo circulante, separado dos demais.",
+   "back": "Apesar do nome, ele vai para o CIRCULANTE, em linha separada, porque a venda é esperada em até um ano.\nOs passivos do mesmo grupo também aparecem separados, no passivo.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "O nome diz \"não circulante\". O prazo esperado diz o quê?",
+   "pattern": 4,
+   "law": "CPC 31, itens 3 e 38",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-017",
+   "conceptId": "rev-ctbga-26-20261225-017",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 3 Apresentação",
+   "front": "Ativos e passivos de um grupo mantido para venda podem ser compensados e apresentados pelo valor líquido.",
+   "back": "Não se compensam. Cada um aparece separado, e as principais classes são divulgadas no balanço ou nas notas.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "O leitor precisa ver o tamanho da dívida que vai junto?",
+   "pattern": 4,
+   "law": "CPC 31, item 38",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-018",
+   "conceptId": "rev-ctbga-26-20261225-018",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 3 Apresentação",
+   "front": "Mantido para venda × operação descontinuada",
+   "back": "Um é a situação do ativo; a outra é o encerramento de uma parte relevante do negócio.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Um caminhão à venda encerra uma linha de negócios?",
+   "pattern": 1,
+   "law": "CPC 31, itens 32, 33, 37 e 38",
+   "type": "par",
+   "table": {
+    "a": "Mantido para venda",
+    "b": "Operação descontinuada",
+    "rows": [
+     [
+      "O que é",
+      "ativo (ou grupo) que será vendido",
+      "COMPONENTE vendido ou mantido para venda"
+     ],
+     [
+      "Exige relevância?",
+      "não",
+      "sim: linha de negócio ou área geográfica importante, parte de plano único ou controlada comprada só para revenda"
+     ],
+     [
+      "Onde aparece",
+      "balanço: circulante, em separado",
+      "DRE: valor único, em separado"
+     ],
+     [
+      "Resultado",
+      "se não for operação descontinuada, entra nas operações em continuidade",
+      "líquido dos tributos"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-ctbga-26-20261225-019",
+   "conceptId": "rev-ctbga-26-20261225-019",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 4 Operação descontinuada",
+   "front": "Quais são as 3 situações em que um componente é operação descontinuada?",
+   "back": "O componente foi vendido ou está mantido para venda e:\nRepresenta: importante linha separada de negócios ou área geográfica\nIntegra: plano único e coordenado para vender essa linha ou área\nOu é: controlada adquirida exclusivamente para revenda",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Linha, plano, revenda.",
+   "pattern": 2,
+   "law": "CPC 31, item 32"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-020",
+   "conceptId": "rev-ctbga-26-20261225-020",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 4 Operação descontinuada",
+   "front": "O que entra no montante único de operações descontinuadas na DRE?",
+   "back": "A soma, já LÍQUIDA de tributos sobre o lucro, de:\nResultado das operações descontinuadas\nGanhos ou perdas na mensuração a valor justo menos despesas de venda, ou na baixa dos ativos\nA abertura desse valor (receitas, despesas, tributos) vai nas notas ou na própria DRE.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Antes ou depois do imposto de renda?",
+   "pattern": 2,
+   "law": "CPC 31, item 33"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-021",
+   "conceptId": "rev-ctbga-26-20261225-021",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 4 Operação descontinuada",
+   "front": "Uma controlada comprada com o único objetivo de revenda já nasce como operação descontinuada.",
+   "back": "É uma das três hipóteses. Ela precisa também cumprir os critérios de mantido para venda, com a gestão comprometida com o plano.\nPara ela, a norma dispensa parte da abertura detalhada do resultado e dos fluxos de caixa.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Ela chegou a fazer parte das operações normais do grupo?",
+   "pattern": 3,
+   "law": "CPC 31, itens 32, c, e 33",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-ctbga-26-20261225-022",
+   "conceptId": "rev-ctbga-26-20261225-022",
+   "subject": "Contabilidade Geral e Avançada",
+   "topic": "Mantido para venda · 4 Operação descontinuada",
+   "front": "O ganho ou a perda de um ativo mantido para venda que não forma operação descontinuada entra no resultado das operações em continuidade.",
+   "back": "Só vai para a linha de descontinuadas o que atende à definição (componente relevante). Um imóvel isolado à venda não atende.",
+   "sources": [
+    "Estratégia, CTBGA Aula 26 · CPC 31"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "CTBGA-AULA-26"
+   ],
+   "hint": "Se não descontinuou nada, em que grupo o resultado fica?",
+   "pattern": 3,
+   "law": "CPC 31, item 37",
+   "type": "ce",
+   "answer": "Certo"
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-tinfo-46-20261225",
+ "source": "Estratégia, TINFO II Aula 46 · CSV e XML",
+ "cards": [
+  {
+   "id": "rev-tinfo-46-20261225-001",
+   "conceptId": "rev-tinfo-46-20261225-001",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 1 CSV",
+   "front": "Quais são as regras básicas do CSV (RFC 4180)?",
+   "back": "Cada registro fica em uma linha, com quebra CRLF\nA última linha pode ou não ter quebra\nO cabeçalho é opcional\nTodas as linhas têm o MESMO número de campos\nEspaços fazem parte do campo\nNão há vírgula depois do último campo",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Linha, cabeçalho, número de campos, espaço.",
+   "pattern": 2,
+   "law": "RFC 4180"
+  },
+  {
+   "id": "rev-tinfo-46-20261225-002",
+   "conceptId": "rev-tinfo-46-20261225-002",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 1 CSV",
+   "front": "Como representar em CSV o valor TV, LCD, 65\" em um só campo?",
+   "back": "\"TV, LCD, 65\"\"\"\nO campo tem vírgula e aspas, então vai entre aspas duplas\nCada aspa de dentro é DOBRADA para não fechar o campo",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "O valor tem dois caracteres problemáticos. O que cada um exige?",
+   "pattern": 3,
+   "law": "RFC 4180"
+  },
+  {
+   "id": "rev-tinfo-46-20261225-003",
+   "conceptId": "rev-tinfo-46-20261225-003",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 1 CSV",
+   "front": "O separador do CSV é obrigatoriamente a vírgula.",
+   "back": "A vírgula dá nome ao formato, mas outros separadores são usados, como o ponto e vírgula. No Brasil isso é comum, porque a vírgula já separa os decimais.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "No Brasil, a vírgula já tem outra função nos números.",
+   "pattern": 3,
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-46-20261225-004",
+   "conceptId": "rev-tinfo-46-20261225-004",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 1 CSV",
+   "front": "CSV × XML",
+   "back": "CSV é leve e tabular; XML é descritivo e hierárquico.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Um milhão de linhas de planilha ou um documento com partes dentro de partes?",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "CSV",
+    "b": "XML",
+    "rows": [
+     [
+      "Estrutura",
+      "tabela plana",
+      "árvore"
+     ],
+     [
+      "Tamanho",
+      "menor",
+      "maior (repete as tags)"
+     ],
+     [
+      "Descreve os dados?",
+      "não",
+      "sim, pelas tags"
+     ],
+     [
+      "Bom para",
+      "grande volume, planilhas e bancos",
+      "documentos e troca entre sistemas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-46-20261225-005",
+   "conceptId": "rev-tinfo-46-20261225-005",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 2 Sintaxe do XML",
+   "front": "Quais são as 5 regras de um XML bem formado?",
+   "back": "Um ÚNICO elemento raiz\nToda tag aberta é fechada\nElementos corretamente aninhados\nValores de atributos entre aspas, simples ou duplas\nNomes diferenciam maiúsculas de minúsculas",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Raiz, fecho, ninho, aspas, caixa.",
+   "pattern": 2
+  },
+  {
+   "id": "rev-tinfo-46-20261225-006",
+   "conceptId": "rev-tinfo-46-20261225-006",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 2 Sintaxe do XML",
+   "front": "Em XML, <Nota>10</nota> está bem formado.",
+   "back": "XML diferencia maiúsculas de minúsculas: \"Nota\" e \"nota\" são tags diferentes. A tag aberta ficou sem fechamento.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Compare letra por letra a abertura e o fechamento.",
+   "pattern": 2,
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-46-20261225-007",
+   "conceptId": "rev-tinfo-46-20261225-007",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 2 Sintaxe do XML",
+   "front": "Elemento × atributo",
+   "back": "Os dois guardam informação; o elemento é mais flexível.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Qual deles pode ter filhos?",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "Elemento",
+    "b": "Atributo",
+    "rows": [
+     [
+      "Onde fica",
+      "entre as tags",
+      "dentro da tag de abertura, nome=\"valor\""
+     ],
+     [
+      "Pode ter hierarquia ou vários valores?",
+      "sim",
+      "não"
+     ],
+     [
+      "Repetição",
+      "pode repetir",
+      "dois com o mesmo nome no mesmo elemento: proibido"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-46-20261225-008",
+   "conceptId": "rev-tinfo-46-20261225-008",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 2 Sintaxe do XML",
+   "front": "O nome de um elemento XML pode começar com número e conter espaços.",
+   "back": "Começa com letra ou sublinhado (_), não pode ter espaço nem começar com \"xml\".\nPode conter letras, números, hífen, sublinhado e ponto.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "<2 nota> passaria?",
+   "pattern": 2,
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-46-20261225-009",
+   "conceptId": "rev-tinfo-46-20261225-009",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 2 Sintaxe do XML",
+   "front": "Quais caracteres são proibidos no texto do XML, e como se escrevem?",
+   "back": "Menor que (<): &lt;\nE comercial (&): &amp;\nOs outros três são recomendados: &gt; (>), &apos; (') e &quot; (\")",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Dois confundem o leitor do arquivo: um abre tag, o outro abre código.",
+   "pattern": 2
+  },
+  {
+   "id": "rev-tinfo-46-20261225-010",
+   "conceptId": "rev-tinfo-46-20261225-010",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 2 Sintaxe do XML",
+   "front": "O XML elimina espaços em branco repetidos, como o HTML.",
+   "back": "O XML PRESERVA os espaços. Quem trunca é o HTML.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Um serve para exibir, o outro para guardar dados. Quem pode perder espaço?",
+   "pattern": 1,
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-tinfo-46-20261225-011",
+   "conceptId": "rev-tinfo-46-20261225-011",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 2 Sintaxe do XML",
+   "front": "Para que servem os namespaces?",
+   "back": "Evitar CONFLITO de nomes quando documentos usam a mesma tag com sentidos diferentes.\nDeclaração: xmlns:prefixo=\"URI\"\nA URI é só um identificador único; não precisa ser um site que abra.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Duas tags <mesa>: móvel ou mesa de jogo?",
+   "pattern": 2
+  },
+  {
+   "id": "rev-tinfo-46-20261225-012",
+   "conceptId": "rev-tinfo-46-20261225-012",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 3 Validação",
+   "front": "XML bem formado × XML válido",
+   "back": "Bem formado obedece à sintaxe; válido obedece também ao esquema.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Texto sem erro de português que foge do tema.",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "Bem formado",
+    "b": "Válido",
+    "rows": [
+     [
+      "Obedece a",
+      "regras de sintaxe",
+      "sintaxe E esquema (DTD ou XSD)"
+     ],
+     [
+      "Precisa de esquema?",
+      "não",
+      "sim"
+     ],
+     [
+      "Relação",
+      "nem todo bem formado é válido",
+      "todo válido é bem formado"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-tinfo-46-20261225-013",
+   "conceptId": "rev-tinfo-46-20261225-013",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 3 Validação",
+   "front": "No DTD, qual a diferença entre PCDATA e CDATA?",
+   "back": "PCDATA: texto que o analisador PROCESSA (interpreta tags e entidades)\nCDATA: texto que ele NÃO processa; os caracteres especiais ficam como estão",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "O P é de \"parsed\".",
+   "pattern": 1
+  },
+  {
+   "id": "rev-tinfo-46-20261225-014",
+   "conceptId": "rev-tinfo-46-20261225-014",
+   "subject": "Tecnologia da Informação",
+   "topic": "CSV e XML · 3 Validação",
+   "front": "DTD × XSD",
+   "back": "Os dois são esquemas para validar XML.",
+   "sources": [
+    "Estratégia, TINFO II Aula 46 · CSV e XML"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "TINFO-AULA-46"
+   ],
+   "hint": "Um deles é, ele mesmo, um XML.",
+   "pattern": 1,
+   "type": "par",
+   "table": {
+    "a": "DTD",
+    "b": "XSD",
+    "rows": [
+     [
+      "Escrito em",
+      "sintaxe própria",
+      "XML"
+     ],
+     [
+      "Tipos de dados",
+      "poucos (texto)",
+      "ricos: inteiro, data, decimal"
+     ],
+     [
+      "Namespaces",
+      "não tem suporte",
+      "suporta"
+     ],
+     [
+      "Onde fica",
+      "dentro do XML ou em arquivo .dtd",
+      "arquivo .xsd"
+     ]
+    ]
+   }
+  }
+ ]
+}
