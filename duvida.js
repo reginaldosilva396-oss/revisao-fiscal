@@ -12,7 +12,7 @@ const chave=()=>{try{return localStorage.getItem(KEY)||'';}catch{return '';}};
 let sel=null,trecho='',ctx='',conversa=[],voz=null,pedido=null,depois=null;
 
 // ---------- interface ----------
-const btn=mk('button',{type:'button',id:'dv-btn',hidden:'',text:'Tirar dúvida'});
+const btn=mk('button',{type:'button',id:'dv-btn',hidden:'','aria-label':'Tirar dúvida',title:'Tirar dúvida',text:'?'});
 const status=mk('p',{id:'dv-status',role:'status','aria-live':'polite'});
 const quote=mk('blockquote',{id:'dv-quote'}),log=mk('div',{id:'dv-log','aria-live':'polite'});
 const campo=mk('textarea',{id:'dv-q',rows:'2','aria-label':'Sua dúvida',placeholder:'Fale ou digite sua dúvida'});
@@ -213,5 +213,5 @@ kIn.addEventListener('keydown',e=>{if(e.key==='Enter')kOk.click();});
 kDel.onclick=()=>{try{localStorage.removeItem(KEY);}catch{}tela(true);kSt.textContent='Chave removida deste aparelho.';};
 // atalho em Conteúdo e backup
 const sync=document.querySelector('#data .sync-box');
-if(sync)sync.after(mk('section',{class:'sync-box'},mk('h3',{text:'Tirar dúvida com IA'}),mk('p',{text:'Selecione um trecho de um cartão, toque em "Tirar dúvida" e fale a pergunta. Precisa de internet e de uma chave gratuita do Gemini em cada aparelho.'}),mk('button',{type:'button',text:'Configurar a chave',onclick:()=>{trecho='';parar();mostra();tela(true);}})));
+if(sync)sync.after(mk('section',{class:'sync-box'},mk('h3',{text:'Tirar dúvida com IA'}),mk('p',{text:'Selecione um trecho de um cartão, toque no botão "?" e fale a pergunta. Precisa de internet e de uma chave gratuita do Gemini em cada aparelho.'}),mk('button',{type:'button',text:'Configurar a chave',onclick:()=>{trecho='';parar();mostra();tela(true);}})));
 })();
