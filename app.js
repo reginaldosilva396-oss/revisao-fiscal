@@ -79,13 +79,15 @@ function reveal(){
  const info=window.Infograficos?.match(current);$('info-link').hidden=!info;$('info-link').onclick=()=>info&&window.Infograficos.open(info);
  window.Material?.showFor(current);
 }
+// cartão novo ou sessão nova: começa pelo alto, sem ficar atrás do cabeçalho fixo
+function aoTopo(e){setTimeout(()=>{const h=document.querySelector('header').offsetHeight+8,y=e.getBoundingClientRect().top;if(y<h||y>innerHeight*.6)scrollBy(0,y-h);},40);} // espera o Voltar entrar no cabeçalho
 function grade(g){
  if(!current||!s||!revealed)return;
  const id=current.id,before=s,sess=session?structuredClone(session):null;
  const next=R.review(s,id,g);
  if(session)window.Modes?.record(id,g,ceAnswer?ceAnswer===current.answer:null);
  current=null;
- if(persist(next)){lastUndo={before,sess};$('undo').hidden=false;const p=s.progress[id];notify(p.interval===0?'Volta ainda hoje, no fim da fila.':'Revisão salva. Próxima: '+new Date(p.due).toLocaleDateString('pt-BR'));}
+ if(persist(next)){lastUndo={before,sess};$('undo').hidden=false;const p=s.progress[id];notify(p.interval===0?'Volta ainda hoje, no fim da fila.':'Revisão salva. Próxima: '+new Date(p.due).toLocaleDateString('pt-BR'));const fc=document.querySelector('.flashcard');if(!fc.hidden)aoTopo(fc);}
 }
 function undo(){
  if(!lastUndo||!s)return;
@@ -134,7 +136,7 @@ function library(){
 function openEditor(c){editing=c.id;$('editFront').value=c.front;$('editBack').value=c.back;$('editExplanation').value=c.explanation||'';$('editPattern').value=String(c.pattern||0);$('editor').showModal();}
 
 // ---------- eventos ----------
-document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==b.dataset.tab);document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));if(b.dataset.tab==='dash')window.Dash?.refresh();});
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{const troca=!b.classList.contains('active');if(troca&&s)notify('');document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==b.dataset.tab);document.querySelectorAll('[data-tab]').forEach(x=>{x.classList.toggle('active',x===b);x===b?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current');});if(b.dataset.tab==='dash')window.Dash?.refresh();if(troca)scrollTo(0,0);});
 $('reveal').onclick=reveal;
 document.querySelectorAll('[data-ce]').forEach(b=>b.onclick=()=>{ceAnswer=b.dataset.ce;reveal();});
 $('hint-btn').onclick=toggleHint;
@@ -190,7 +192,7 @@ async function importNovos(){
   if(upd)notify(`${upd} ${upd>1?'cartões':'cartão'} corrigido${upd>1?'s':''} automaticamente.`);
  }catch(e){console.warn('Lotes automáticos',e);}finally{importNovos.busy=false;}
 }
-window.App={get state(){return s;},persist,showCard,render,notify,el,reveal,get current(){return current;},setSession(v){session=v;current=null;},get session(){return session;},patternLabel,openEditor};
+window.App={aoTopo,get state(){return s;},persist,showCard,render,notify,el,reveal,get current(){return current;},setSession(v){session=v;current=null;},get session(){return session;},patternLabel,openEditor};
 render();
 if('serviceWorker'in navigator&&location.protocol!=='file:'){
  // Atualização automática: procura versão nova ao abrir e ao voltar para o app; quando ela assume, recarrega uma vez

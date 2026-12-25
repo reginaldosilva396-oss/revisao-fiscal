@@ -247,3 +247,7 @@ table.pair{table-layout:fixed}table.pair th,table.pair td{overflow-wrap:anywhere
 .pt-manual{margin-top:12px}.pt-list{max-height:380px;overflow:auto;border:1px solid var(--line2);border-radius:4px;margin-top:6px}
 .pt-pick label.pt-card{display:flex;flex-direction:row;align-items:flex-start;gap:12px;padding:10px 12px;border-bottom:1px solid var(--line2);line-height:1.4;cursor:pointer}
 .pt-card input{width:20px;height:20px;flex-shrink:0;margin-top:1px}.pt-card small{display:block;color:var(--muted);font-size:13px}
+
+/* ---------- voltar ---------- */
+#voltar{min-height:40px;padding:8px 14px;font-size:14px;white-space:nowrap}
+@media (max-width:600px){header:has(#voltar:not([hidden])) .brand{font-size:16px;letter-spacing:.1em}}

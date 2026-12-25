@@ -21,7 +21,7 @@
   const maxF=Math.max(1,...st.forecast.map(f=>f.n));
   const week=el('div',{class:'forecast'},...st.forecast.map((f,i)=>el('div',{class:'fday'},el('i',{style:'height:'+Math.round(f.n/maxF*100)+'%'}),el('b',{text:String(f.n)}),el('span',{text:i===0?'hoje':new Date(f.day+'T12:00').toLocaleDateString('pt-BR',{weekday:'short'})}))));
   const lim=R.dueLimit(s);
-  const pattern=table(st.byPattern,k=>k?PAT[k]:'Sem tipo',r=>r.key?el('button',{text:'Treinar',onclick:()=>{const ids=Modes.order(s.cards.filter(c=>R.patternOf(c)===r.key&&!s.progress[c.id]?.suspended)).slice(0,30).map(c=>c.id);Modes.start('Treino · P'+r.key+' · '+PAT[r.key],ids,'pattern');}}):null);
+  const pattern=table(st.byPattern,k=>k?PAT[k]:'Sem tipo',r=>r.key?el('button',{text:'Treinar',onclick:()=>{const ids=Modes.order(s.cards.filter(c=>R.patternOf(c)===r.key&&!s.progress[c.id]?.suspended)).slice(0,30).map(c=>c.id);Modes.start('Treino · '+PAT[r.key],ids,'pattern');}}):null);
   const lee=st.leeches;
   const leeBox=lee.length?el('div',{},
    el('p',{text:'Repetir esses cartões não está resolvendo. Reescreva a pergunta, transforme em tabela A × B ou peça um infográfico do assunto.'}),

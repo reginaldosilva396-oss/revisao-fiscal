@@ -113,7 +113,7 @@
  function refresh(){const n=active().length;if(mode==='pretest'&&!A.session&&!$('setup').hidden&&n!==ptN)ptInit();}
  const TEXT={
   pattern:['Tipo de erro','Até 30 cartões do tipo de erro escolhido: primeiro os vencidos, depois os de memória mais fraca. Cartões sem tipo marcado recebem uma sugestão do app; corrija na edição do cartão se estiver errado.'],
-  contrast:['Matéria','Cartões de pares que você confunde (P1) e tabelas A × B, até 30 por vez.'],
+  contrast:['Matéria','Cartões de pares que você confunde e tabelas A × B, até 30 por vez.'],
   pretest:['Aula ou assunto','Escolha a matéria, a aula ou o assunto e quantos cartões quer fazer.'],
  };
  function setMode(m){
@@ -156,14 +156,15 @@
   document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));
   $('day-filters').hidden=true;$('setup').hidden=true;$('summary').hidden=true;$('resume').hidden=true;
   A.setSession(x);$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;window.Foco?.visible(false);
-  render();
+  render();if(!$('session-bar').hidden)A.aoTopo($('session-bar'));
  }
  function start(title,ids,kind){
   if(!ids.length)return A.notify('Não há cartões para esse treino.');
+  A.notify('');
   A.setSession({kind,title,ids,pos:0,results:{},firstTry:{},seen:{}});
   $('setup').hidden=true;$('summary').hidden=true;$('session-bar').hidden=false;$('resume').hidden=true;
   document.querySelector('.flashcard').hidden=false;window.Foco?.visible(false);
-  render();
+  render();if(!$('session-bar').hidden)A.aoTopo($('session-bar'));
  }
  $('setup-start').onclick=()=>{
   if(mode==='pretest'){const p=ptPicked();if(!ptChosen.size)return A.notify('Escolha pelo menos um cartão.');return start('Revisão · '+p.label,ptRanked.filter(c=>ptChosen.has(c.id)).map(c=>c.id),'pretest');}
@@ -212,11 +213,11 @@
     el('button',{text:'Voltar',onclick:()=>setMode(mode)}),
     el('button',{text:'Cartões avulsos',onclick:()=>setMode('day')}))
   );
-  A.setSession(null);clearSess();
+  A.setSession(null);clearSess();A.aoTopo(box);
  }
  function stop(show=true){A.setSession(null);clearSess();$('session-bar').hidden=true;if(show)setMode(mode);}
  $('session-stop').onclick=()=>{const se=A.session;if(se&&Object.keys(se.firstTry).length){se.ids=se.ids.slice(0,se.pos);summary();}else stop();};
  document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>setMode(b.dataset.mode));
- window.Modes={refresh,showResume,render,record,order,restore(sess){A.setSession(sess);$('summary').hidden=true;$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;},start:(title,ids,kind='pattern')=>{document.querySelector('[data-tab="review"]').click();mode=kind;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===kind));$('day-filters').hidden=true;start(title,ids,kind);},setMode};
+ window.Modes={get mode(){return mode;},resume,refresh,showResume,render,record,order,restore(sess){A.setSession(sess);$('summary').hidden=true;$('setup').hidden=true;$('resume').hidden=true;$('day-filters').hidden=true;window.Foco?.visible(false);$('session-bar').hidden=false;document.querySelector('.flashcard').hidden=false;},start:(title,ids,kind='pattern')=>{document.querySelector('[data-tab="review"]').click();mode=kind;document.querySelectorAll('[data-mode]').forEach(b=>b.classList.toggle('active',b.dataset.mode===kind));$('day-filters').hidden=true;start(title,ids,kind);},setMode};
  setMode('pretest'); // o app abre na escolha de matéria e assunto
 })();

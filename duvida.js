@@ -81,7 +81,7 @@ btn.onclick=()=>{
 };
 function parar(){if(voz){const v=voz;voz=null;try{v.abort();}catch{}}pedido?.abort();pedido=null;estado();}
 function sair(){parar();painel.hidden=true;document.body.classList.remove('dv-on');depois=null;}
-fechar.onclick=sair;engr.onclick=()=>{if(cfg.hidden){parar();tela(true);}else trecho?tela(false):sair();};
+fechar.onclick=sair;window.Duvida={fechar:sair};engr.onclick=()=>{if(cfg.hidden){parar();tela(true);}else trecho?tela(false):sair();};
 // as teclas de atalho do app (notas, C, E, espaço) não valem dentro do painel
 painel.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Escape'){e.preventDefault();sair();}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&voz)voz.stop();});

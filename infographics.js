@@ -70,7 +70,7 @@ const items=[
 ['revisao-dtrib-aula-18-reparticao','Direito Tributário','Repartição das receitas tributárias'],
 ['revisao-tinfo-aula-53-qualidade-dados','Tecnologia da Informação','Qualidade de dados: técnicas, dimensões e pegadinhas']
 ];
-const cacheName='revisao-fiscal-infographics-v2';
+const cacheName='revisao-fiscal-infographics-v3'; // o mesmo IMAGE_CACHE do sw.js: com nome diferente, o offline não acha as imagens
 const grid=document.getElementById('infographic-grid');
 
 const groups=new Map();
@@ -101,11 +101,11 @@ for(const pages of groups.values()){
  const topic=firstId.includes('-ti-nosql-')?'NoSQL':firstTitle.split(' · Pág.')[0];
  index.push({key:firstId.replace(/-pagina-\d+$/,''),subject,topic,pages});
  const card=document.createElement('article');card.className='info-card';
- card.dataset.meta=firstId.split('-')[1];card.dataset.subject=subject;card.dataset.topic=topic;
+ card.dataset.meta=firstId.startsWith('meta-')?firstId.split('-')[1]:'aulas';card.dataset.subject=subject;card.dataset.topic=topic;
  const preview=document.createElement('button');preview.className='info-cover';preview.setAttribute('aria-label','Abrir infográfico completo: '+topic);
  const img=document.createElement('img');img.src='./infograficos/'+firstId+'.webp';img.alt=topic;img.loading='lazy';img.width=1024;img.height=1536;
  preview.append(img);preview.onclick=()=>showInfographic(pages,topic);
- const meta=document.createElement('p');meta.className='eyebrow';meta.textContent='Meta '+card.dataset.meta+' · '+subject;
+ const meta=document.createElement('p');meta.className='eyebrow';meta.textContent=(card.dataset.meta==='aulas'?'Revisão de aula':'Meta '+card.dataset.meta)+' · '+subject;
  const heading=document.createElement('h3');heading.textContent=topic;
  const caption=document.createElement('p');caption.textContent=pages.length+' página'+(pages.length>1?'s':'');
  const open=document.createElement('button');open.className='primary';open.textContent='Abrir infográfico';open.onclick=()=>showInfographic(pages,topic);
@@ -133,10 +133,13 @@ function filter(){
 }
 metaFilter.onchange=filter;subjectFilter.onchange=filter;topicFilter.onchange=filter;filter();
 const button=document.getElementById('save-infographics'),status=document.getElementById('infographic-status');
+document.getElementById('infographic-total').textContent=groups.size+' infográficos, em '+items.length+' páginas. Abra um para ler todas as páginas juntas, rolando a tela.';
+button.textContent='Salvar as '+items.length+' imagens para uso offline';
+if('caches'in window)caches.open(cacheName).then(async c=>{const k=new Set((await c.keys()).map(r=>r.url.split('/').pop())),n=items.filter(([id])=>k.has(id+'.webp')).length;if(n&&!button.disabled)status.textContent=n===items.length?'As '+n+' imagens já estão salvas neste aparelho.':n+' de '+items.length+' imagens já estão salvas neste aparelho.';}).catch(()=>{});
 button.onclick=async()=>{
  button.disabled=true;
  try{
-  if(!('caches'in window)||!('serviceWorker'in navigator))throw Error('Este navegador não oferece armazenamento offline. Use Baixar imagem.');
+  if(!('caches'in window)||!('serviceWorker'in navigator))throw Error('Este navegador não oferece armazenamento offline.');
   const cache=await caches.open(cacheName);let done=0;
   for(const [id] of items){
    const url='./infograficos/'+id+'.webp';status.textContent='Salvando '+(done+1)+' de '+items.length+'…';
@@ -147,7 +150,7 @@ button.onclick=async()=>{
    }
    done++;
   }
-  status.textContent='As '+items.length+' imagens estão salvas neste navegador. O navegador pode liberar esse espaço; use Baixar imagem para guardar uma cópia na Galeria.';
+  status.textContent='As '+items.length+' imagens estão salvas neste aparelho e abrem sem internet.';
  }catch(e){status.textContent=e.message;}finally{button.disabled=false;}
 };
 if(location.hash==='#infograficos')document.querySelector('[data-tab="infographics"]').click();
