@@ -17,18 +17,26 @@ function correctionNode(text){
  if(last<rest.length)p.append(rest.slice(last));return p;
 }
 // rótulo curto antes dos dois-pontos em destaque ("Ano 1: …")
-function labeled(tag,attrs,x){
+// Cores com significado fixo: dourado = guardar, coral = armadilha. Escolha em core.js (destaques).
+const ALERTA=/^(Cuidado|Atenção|Exceção|Exceções|Erro comum|Pegadinhas?|Pegadinhas? da banca|Outras pegadinhas.*|É o contrário)$/i;
+function rico(x,d){return d?R.marcar(x,d.lista,d.feitos).map(p=>p.k?el('mark',{class:p.k==='w'?'mk-w':'mk-k',text:p.x}):document.createTextNode(p.x)):[document.createTextNode(x)];}
+function labeled(tag,attrs,x,d){
  const m=String(x).match(/^([^:()]{2,48}):\s+(.+)$/s);
- return m?el(tag,attrs,el('b',{text:m[1]+': '}),el('span',{text:m[2]})):el(tag,{...attrs,text:x});
+ return m?el(tag,attrs,el('b',ALERTA.test(m[1])?{class:'lb-w',text:m[1]+': '}:{text:m[1]+': '}),el('span',{},...rico(m[2],d))):el(tag,attrs,...rico(String(x),d));
 }
-function backNodes(text){
- return R.backBlocks(text).map(b=>{
-  if(b.t==='ul'||b.t==='ol')return el(b.t,{class:'back-list'},...b.items.map(x=>labeled('li',{},x)));
+function backNodes(text,subject){
+ const d={lista:R.destaques(text,subject),feitos:new Set()};
+ const nos=R.backBlocks(text).map(b=>{
+  if(b.t==='ul'||b.t==='ol')return el(b.t,{class:'back-list'},...b.items.map(x=>labeled('li',{},x,d)));
   if(b.t==='entry')return el('div',{class:'back-entry'},...b.rows.map(([k,x])=>el('div',{class:k==='C'?'c':'d'},el('b',{text:k}),el('span',{text:x}))));
-  if(b.t==='head')return el('p',{class:'back-intro',text:b.text});
+  if(b.t==='head')return el('p',{class:'back-intro'+(ALERTA.test(b.text.replace(/:$/,''))?' lb-w':''),text:b.text});
   if(b.t==='outro')return el('p',{class:'back-outro',text:b.text});
-  return labeled('p',{},b.text);
+  return labeled('p',{},b.text,d);
  });
+ // a resposta direta (primeira linha) ganha a faixa dourada
+ const a=nos[0],r=a&&(a.tagName==='UL'?a.firstElementChild:a.tagName==='P'&&!a.classList.contains('back-outro')?a:null);
+ if(r&&!/^(Fonte|Exemplo|Ex\.):/.test(r.textContent))r.classList.add('resposta');
+ return nos;
 }
 function tableNode(t){
  // no celular a tabela vira blocos empilhados (critério → A e B), sem estourar a margem
@@ -54,7 +62,7 @@ function showCard(c){
  $('front').textContent=c.front;
  $('cardmeta').textContent=c.subject+' / '+c.topic+(isCe?' · Certo ou Errado?':'')+(c.kind==='complementar'?' · revisão complementar':c.kind==='erro'?' · erro no Tec':'');
  $('hint').replaceChildren(el('strong',{text:'Dica: '}),document.createTextNode(hintOf(c)));
- $('back').replaceChildren(...backNodes(R.cleanBack(c)));
+ $('back').replaceChildren(...backNodes(R.cleanBack(c),c.subject));
  $('explanation').textContent=c.explanation||'';
  $('correction').replaceChildren();if(c.correction)$('correction').append(el('span',{class:'eyebrow',text:'CORREÇÃO '}),correctionNode(c.correction));
  $('table').replaceChildren();if(c.type==='par'&&c.table)$('table').append(tableNode(c.table));

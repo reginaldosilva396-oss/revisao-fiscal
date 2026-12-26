@@ -188,6 +188,41 @@ function sentences(t){
  }
  if(cur.trim())out.push(cur.trim());return out;
 }
+// Destaques do verso, poucos de propósito (cor demais não destaca nada).
+// 'k' (dourado) = o que guardar: palavra em maiúsculas e, em Direito e Auditoria, prazo, fração ou percentual.
+// 'w' (coral) = palavra que restringe a regra, onde a banca costuma trocar.
+const CURTAS=/^(NÃO|SÓ|TODOS|TODAS|SEMPRE|NUNCA|MENOR|MAIOR|MAIS|MENOS|ANTES|RENDA|FORA|ONDE|QUEM|USO|SEM|SALVO|PODE|DEVE|DOLO|ERRO|MESMO|MESMA|ATÉ|JUROS|NULO|VENDA|ÚNICO|ÚLTIMO|DUAS|DOIS|TRÊS|BASE|CAI)$/;
+const NAO_E_ENFASE=/^(COFINS|CONFAZ|SELECT|HAVING|PCDATA|NULLIF|EXCEPT|CREATE|UNIQUE|OFFSET|INSERT|UPDATE|DELETE|XXXIII|XXVIII|LXXIII)$/;
+function destaques(text,subject=''){
+ const t=String(text),out=[],tem=x=>out.some(o=>o.x===x),add=(x,k)=>{if(!tem(x))out.push({x,k});};
+ const ok=w=>w.length>=6?!NAO_E_ENFASE.test(w):CURTAS.test(w);
+ for(const m of t.matchAll(/(?<![\p{L}\p{N}])\p{Lu}{2,}(?:\s+\p{Lu}{2,})*(?![\p{L}\p{N}])/gu)){
+  let run=[];const fecha=()=>{while(run.length&&!ok(run[run.length-1]))run.pop();if(run.length&&out.length<4)add(run.join(' '),'k');run=[];};
+  for(const w of m[0].split(/\s+/)){if(ok(w)||(run.length&&/^(DE|DO|DA|DOS|DAS|E|COM|EM)$/.test(w)))run.push(w);else fecha();}
+  fecha();
+ }
+ const w=[...new Set([...t.matchAll(/(?<![\p{L}\p{N}])(?:salvo|exceto|somente|apenas|só|nunca|sempre|vedad[oa]s?)(?![\p{L}\p{N}])/giu)].map(m=>m[0]))].filter(x=>x!==x.toUpperCase());
+ w.slice(0,2).forEach(x=>add(x,'w'));
+ if(/^(Direito|Auditoria)/.test(subject)){
+  const n=[...new Set([...t.matchAll(/(?<![\d.,/])(?:\d+(?:,\d+)?%|[1-9]\/[1-9](?![\d/])|\d+ (?:dias|meses|anos|horas)(?: úteis)?(?!\p{L}))|(?<!\p{L})(?:maioria (?:absoluta|simples)|dois terços|três quintos)(?!\p{L})/giu)].map(m=>m[0]))];
+  if(n.length<=3)n.forEach(x=>{if(out.length<5)add(x,'k');});
+ }
+ return out;
+}
+// Parte um texto em pedaços {x,k}; cada destaque só vale na primeira vez que aparece ("feitos" guarda os já usados)
+function marcar(text,lista,feitos=new Set()){
+ let s=String(text),out=[];
+ while(s){
+  let best=null;
+  for(const d of lista){if(feitos.has(d.x))continue;
+   const i=s.search(new RegExp('(?<![\\p{L}\\p{N}])'+d.x.replace(/[.*+?^${}()|[\]\\/]/g,'\\$&')+'(?![\\p{L}\\p{N}])','u'));
+   if(i>=0&&(!best||i<best.i||(i===best.i&&d.x.length>best.d.x.length)))best={i,d};}
+  if(!best){out.push({x:s});break;}
+  if(best.i)out.push({x:s.slice(0,best.i)});
+  out.push({x:best.d.x,k:best.d.k});feitos.add(best.d.x);s=s.slice(best.i+best.d.x.length);
+ }
+ return out;
+}
 // Verso organizado em blocos: p (parágrafo), head (subtítulo), ul/ol (tópicos), entry (lançamento D/C), outro (fecho)
 function backBlocks(text){
  const t=String(text).trim(),out=[];
@@ -330,6 +365,6 @@ function stats(s,now=new Date()){
 const retrievability=(p,now=new Date())=>Number.isFinite(p?.s)?retr(Math.max(0,(+new Date(now)-Date.parse(p.lastReview||now))/DAY),p.s):0;
 
 const api={subjectName,guessLessons,normalizeCard,empty,validateBatch,importBatch,queue,review,undo,validateBackup,migrate,preview,intervalLabel,day,dueLimit,streak,stats,live,
- guessPattern,patternOf,cleanBack,backParts,backBlocks,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
+ guessPattern,patternOf,cleanBack,backParts,backBlocks,destaques,marcar,PATTERNS,corrParts,retrievability,isLearning,tecIds,DUE_DEFAULT,LEECH};
 if(typeof module!=='undefined')module.exports=api;else root.Revisao=api;
 })(globalThis);

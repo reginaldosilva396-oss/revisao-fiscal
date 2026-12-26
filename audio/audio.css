@@ -1,7 +1,7 @@
 /* Página de áudio · mesmas cores do app, controles grandes para usar em movimento */
-:root{--bg:#04060d;--panel:#0a1428;--panel2:#0f1d3b;--line:rgba(88,170,255,.42);--line2:rgba(88,170,255,.2);--blue:#4fb8ff;--cyan:#7fe3ff;--gold:#ffd36b;--ok:#46f0a8;--text:#d9e8ff;--muted:#9db1d2;--hud:"Segoe UI","Bahnschrift","Roboto Condensed",system-ui,sans-serif;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--bg);color-scheme:dark}
+:root{--bg:#070b14;--panel:#111b2e;--panel2:#17253e;--line:rgba(120,165,220,.34);--line2:rgba(120,165,220,.2);--blue:#6bb3f5;--cyan:#8fd0f5;--gold:#ffd166;--ok:#5fe0a5;--bad:#ff8577;--text:#e6ecf5;--muted:#a5b4cb;--hud:"Segoe UI","Bahnschrift","Roboto Condensed",system-ui,sans-serif;font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--bg);color-scheme:dark}
 *{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;padding-bottom:calc(210px + env(safe-area-inset-bottom));background:radial-gradient(900px 420px at 80% -10%,rgba(70,90,255,.16),transparent 60%) no-repeat,var(--bg)}
+body{margin:0;padding-bottom:calc(210px + env(safe-area-inset-bottom));background:radial-gradient(900px 420px at 80% -10%,rgba(70,110,200,.10),transparent 60%) no-repeat,var(--bg)}
 header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:16px;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line2)}
 .brand{color:#fff;text-decoration:none;font:700 17px/1.2 var(--hud);letter-spacing:.12em;text-transform:uppercase}header span{color:var(--muted)}
 main{max-width:720px;margin:auto;padding:22px 20px}
