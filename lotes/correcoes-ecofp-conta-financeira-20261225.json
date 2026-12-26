@@ -1,0 +1,28 @@
+{
+ "schemaVersion": 1,
+ "batchId": "correcoes-ecofp-conta-financeira-20261225",
+ "source": "Estrutura do Balanço de Pagamentos explicada com exemplo",
+ "cards": [
+  {
+   "id": "fix-ecofp-08-09-20261225-009",
+   "conceptId": "fix-ecofp-08-09-20261225-009",
+   "subject": "Economia",
+   "topic": "Macro · Fixação Ativa 08-09",
+   "front": "O Balanço de Pagamentos tem quatro partes: transações correntes, conta capital, erros e omissões e mais uma. Qual é a que falta?",
+   "back": "A conta FINANCEIRA. Ela mostra como o país cobriu o que faltou, ou onde aplicou o que sobrou, nas trocas com o exterior.\nO que cada parte registra:\nTransações correntes: compra e venda de bens e serviços, rendas (juros, lucros, salários) e doações\nConta capital: compra e venda de marcas e patentes, perdão de dívida\nConta financeira: investimento direto, ações e títulos, derivativos, empréstimos e reservas internacionais\nErros e omissões: ajuste para a diferença que a estatística não conseguiu explicar\nExemplo, em US$ bilhões:\nTransações correntes: −100 (gastou lá fora 100 a mais do que recebeu)\nConta capital: +10 (vendeu patentes)\nErros e omissões: 0\nFaltaram 90: −100 + 10 + 0 = −90\nConta financeira: −90. O país cobriu esses 90 com dinheiro de fora (empréstimos, investimento estrangeiro) ou com as próprias reservas\nPor que sempre fecha:\nNinguém gasta 90 a mais sem tirar esse dinheiro de algum lugar. Por isso, transações correntes + conta capital + erros e omissões = conta financeira\nSinal no BPM6: conta financeira negativa quer dizer que entrou capital ou que as reservas caíram; positiva, que o país aplicou lá fora ou juntou reservas",
+   "sources": [
+    "Guruja, Fixação Ativa, meta 35 (ECOFP.3726.112021), card 12: não lembrado em 25/12/2026",
+    "Estratégia, ECOFP Aula 09, p. 9 a 41"
+   ],
+   "revision": 2,
+   "priority": 95,
+   "kind": "complementar",
+   "lessons": [
+    "ECOFP-AULA-09"
+   ],
+   "hint": "Onde entram os empréstimos e as reservas?",
+   "infographic": "revisao-ecofp-aulas-08-09-contas-nacionais-bp",
+   "changeType": "wording"
+  }
+ ]
+}
