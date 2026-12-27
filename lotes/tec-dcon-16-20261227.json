@@ -1,0 +1,283 @@
+{
+ "schemaVersion": 1,
+ "batchId": "tec-dcon-16-20261227",
+ "source": "Tec · DCON Aula 16 C19 (meta 35)",
+ "cards": [
+  {
+   "id": "tec-dcon-16-20261227-001",
+   "conceptId": "dcon-tec-3195417",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "Sociedade de economia mista que presta serviço público essencial com exclusividade e não distribui lucro a particulares é imune ao IPTU, mesmo cobrando tarifa.",
+   "back": "A tarifa não afasta a imunidade recíproca.\nO STF exige três requisitos:\nServiço: público e essencial\nLucro: não vai para acionista privado\nConcorrência: a imunidade não a desequilibra\nNa questão, a estatal de gás canalizado cumpria os três.\nVocê marcou que a imunidade só valeria para os imóveis usados diretamente na atividade-fim.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195417",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "Olhe para onde vai o lucro e se há concorrente. A forma de cobrança decide alguma coisa?",
+   "pattern": 3,
+   "law": "CF, art. 150, VI, a; STF, Tema 1140",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-dcon-16-20261227-002",
+   "conceptId": "dcon-tec-3195417-b",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "A imunidade recíproca de uma estatal ligada ao Estado alcança só os impostos desse Estado, e não os municipais.",
+   "back": "A imunidade é recíproca: vale entre TODOS os entes.\nUnião, Estados, DF e Municípios não cobram impostos uns dos outros. Por isso a estatal estadual que cumpre os requisitos também fica livre do IPTU, que é municipal.\nEra uma das alternativas erradas da mesma questão.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3195417",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "Pense no significado da palavra \"recíproca\".",
+   "pattern": 1,
+   "law": "CF, art. 150, VI, a",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-dcon-16-20261227-003",
+   "conceptId": "dcon-tec-3093547",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "Cabe à lei ordinária fixar as alíquotas máximas e mínimas do ISS.",
+   "back": "Quem fixa é a lei COMPLEMENTAR.\nMotivo: o limite precisa valer para todos os Municípios, para evitar guerra fiscal.\nLei complementar: fixa a máxima e a mínima\nLei ordinária municipal: escolhe a alíquota dentro desses limites\nVocê marcou esta alternativa como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3093547",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "O limite precisa valer para todos os Municípios do País. Que tipo de lei a Constituição usa para isso?",
+   "pattern": 2,
+   "law": "CF, art. 156, § 3º, I",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-dcon-16-20261227-004",
+   "conceptId": "dcon-tec-3093547-b",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "Incide ITBI na fusão, incorporação, cisão ou extinção de pessoa jurídica? Qual é a exceção?",
+   "back": "Não incide, em regra.\nExceção: incide se a atividade preponderante de quem adquire for compra e venda, locação ou arrendamento mercantil de imóveis.\nMotivo: a Constituição facilita a reorganização de empresas, mas não a de quem vive de negociar imóveis.\nEra o gabarito da questão em que você marcou a lei ordinária no ISS.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3093547",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "A Constituição quer facilitar a reorganização de empresas. Que tipo de empresa usaria isso para fugir do imposto?",
+   "pattern": 3,
+   "law": "CF, art. 156, § 2º, I"
+  },
+  {
+   "id": "tec-dcon-16-20261227-005",
+   "conceptId": "dcon-tec-2173377",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "A atualização da base de cálculo do IPTU dispensa lei em sentido formal quando fica limitada à inflação.",
+   "back": "Corrigir pela inflação não é aumentar o imposto, então basta decreto.\nAté a inflação: decreto do Executivo\nAcima da inflação: é aumento, exige lei\nVocê marcou que era preciso um estudo de mercado sobre o preço dos imóveis. A Constituição não faz essa exigência.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2173377",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "Repor a inflação é aumentar o imposto ou só manter o valor dele?",
+   "pattern": 3,
+   "law": "CF, art. 150, I; STJ, Súmula 160",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "tec-dcon-16-20261227-006",
+   "conceptId": "dcon-tec-2173377-b",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "Depois da EC 132/2023, quem atualiza a base de cálculo do IPTU e com base em quê?",
+   "back": "O Poder Executivo municipal, conforme critérios fixados em lei municipal.\nA lei define os critérios; o decreto aplica.\nPegadinha: a banca troca por \"Poder Legislativo\" ou por \"critérios de Resolução\". Essa troca apareceu em outra questão deste caderno.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2173377",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "São dois papéis: um define os critérios, o outro aplica. Qual Poder faz cada um?",
+   "pattern": 2,
+   "law": "CF, art. 156, § 1º, III"
+  },
+  {
+   "id": "tec-dcon-16-20261227-007",
+   "conceptId": "dcon-tec-3298786",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "Pertencem aos Municípios 20% da arrecadação do imposto extraordinário instituído pela União.",
+   "back": "O imposto extraordinário de guerra não é repartido com ninguém.\nOs 20% são de outro imposto, o RESIDUAL, e vão para os Estados e o DF, não para os Municípios.\nO gabarito era: 50% do ITR dos imóveis situados no Município.\nVocê marcou esta alternativa como correta.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3298786",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "Há dois impostos \"extras\" da União. Qual deles é repartido, e com quem?",
+   "pattern": 1,
+   "law": "CF, arts. 154, 157, II, e 158, II",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-dcon-16-20261227-008",
+   "conceptId": "dcon-tec-3298786-b",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "Imposto residual × imposto extraordinário de guerra",
+   "back": "Só o residual é repartido, e a parte vai para os Estados e o DF.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3298786",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "Compare o tipo de lei, a liberdade de fato gerador e o destino do dinheiro.",
+   "pattern": 1,
+   "law": "CF, arts. 154, I e II, e 157, II",
+   "type": "par",
+   "table": {
+    "a": "Residual",
+    "b": "Extraordinário de guerra",
+    "rows": [
+     [
+      "Quando cabe",
+      "a qualquer tempo",
+      "guerra externa ou sua iminência"
+     ],
+     [
+      "Tipo de lei",
+      "lei complementar",
+      "lei ordinária"
+     ],
+     [
+      "Fato gerador",
+      "diferente dos já previstos na CF",
+      "pode repetir o de outro imposto"
+     ],
+     [
+      "Repartição",
+      "20% para Estados e DF",
+      "não há"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tec-dcon-16-20261227-009",
+   "conceptId": "dcon-tec-2163280",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "É constitucional a lei estadual que distribui 8% do ICMS dos Municípios com base em indicadores de aprendizagem, porque o Estado define livremente até 35% dessa parcela.",
+   "back": "O mínimo para a educação é de 10 pontos percentuais; 8% fica abaixo.\nO Estado decide como distribuir até 35%, mas não com liberdade total: dentro desses 35%, pelo menos 10 pontos seguem indicadores de aprendizagem e equidade.\nVocê marcou que a lei era constitucional por causa dos 35%.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2163280",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "O teto de 35% existe. Mas há um piso obrigatório dentro dele?",
+   "pattern": 3,
+   "law": "CF, art. 158, § 1º, II (EC 108/2020)",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "tec-dcon-16-20261227-010",
+   "conceptId": "dcon-tec-2163280-b",
+   "subject": "Direito Constitucional",
+   "topic": "Sistema tributário · Erros do Tec",
+   "front": "Como os 25% dos Municípios são distribuídos entre eles: ICMS × IBS",
+   "back": "No ICMS pesa o valor adicionado; no IBS pesa a população.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2163280",
+    "Tec · Aula 16 C19 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "lessons": [
+    "DCON-AULA-16"
+   ],
+   "hint": "Um olha onde a riqueza foi gerada; o outro, onde as pessoas moram.",
+   "pattern": 1,
+   "law": "CF, art. 158, §§ 1º e 2º",
+   "type": "par",
+   "table": {
+    "a": "ICMS",
+    "b": "IBS (parte do Estado)",
+    "rows": [
+     [
+      "Critério principal",
+      "mínimo de 65% pelo valor adicionado",
+      "80% pela população"
+     ],
+     [
+      "Educação",
+      "mínimo de 10 pontos, dentro dos até 35% da lei estadual",
+      "10%"
+     ],
+     [
+      "Meio ambiente",
+      "sem percentual na CF",
+      "5%"
+     ],
+     [
+      "Partes iguais",
+      "sem percentual na CF",
+      "5%"
+     ]
+    ]
+   }
+  }
+ ]
+}
