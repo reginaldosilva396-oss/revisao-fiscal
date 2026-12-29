@@ -59,9 +59,11 @@
   const d=ptData($('pt-subject').value),box=$('pt-lessons');box.replaceChildren();
   if(!d.les.length)box.append(el('span',{class:'empty',text:'Nenhum cartão desta matéria tem aula marcada. Use o assunto.'}));
   for(const [l,v]of d.les){const b=el('button',{type:'button',class:ptSel.has(l)?'on':''},shortLesson(l),el('small',{text:'('+v.length+')'}));
-   b.onclick=()=>{ptSel.has(l)?ptSel.delete(l):ptSel.add(l);b.classList.toggle('on');b.setAttribute('aria-pressed',String(ptSel.has(l)));ptMem('lessons',[...ptSel]);ptTopics();ptCount();};box.append(b);}
-  ptTopics();ptCount();
+   b.onclick=()=>{ptSel.has(l)?ptSel.delete(l):ptSel.add(l);b.classList.toggle('on');b.setAttribute('aria-pressed',String(ptSel.has(l)));ptMem('lessons',[...ptSel]);ptTopics();ptCount();ptOpen();};box.append(b);}
+  ptTopics();ptCount();ptOpen();
  }
+ // lista grande de assuntos começa fechada, para não esticar a página
+ function ptOpen(){$('pt-tbox').open=$('pt-topics').children.length<=12;}
  // cartões das aulas marcadas; sem aula marcada, vazio
  function ptLessonCards(d){const seen=new Set(),out=[];for(const [k,v]of d.les)if(ptSel.has(k))for(const x of v)if(!seen.has(x.id)){seen.add(x.id);out.push(x);}return out;}
  // Assuntos: vários de uma vez. Com aula marcada, só os assuntos dela; sem aula, todos os da matéria.

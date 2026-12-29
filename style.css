@@ -10,18 +10,20 @@
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-body{margin:0;min-height:100vh;background:
+body{margin:0;min-height:100vh}
+/* fundo em camada própria: com background-attachment:fixed a tela inteira era repintada a cada movimento da rolagem */
+body::before{content:"";position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none;will-change:transform;background:
  radial-gradient(1200px 600px at 80% -10%,rgba(70,110,200,.10),transparent 60%),
  radial-gradient(900px 500px at -10% 20%,rgba(60,130,190,.07),transparent 60%),
  linear-gradient(rgba(120,165,220,.018) 1px,transparent 1px) 0 0/100% 34px,
  linear-gradient(90deg,rgba(120,165,220,.014) 1px,transparent 1px) 0 0/34px 100%,
- var(--bg);background-attachment:fixed}
+ var(--bg)}
 ::selection{background:rgba(79,184,255,.35)}
 a{color:var(--cyan)}
 
 /* ---------- topo ---------- */
 header{position:sticky;top:0;z-index:20;display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:12px 5%;
- background:rgba(4,8,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2);box-shadow:0 8px 30px rgba(0,0,0,.4)}
+ background:#070c19;border-bottom:1px solid var(--line2);box-shadow:0 2px 10px rgba(0,0,0,.35)}
 .brand{color:#fff;text-decoration:none;font:700 19px/1 var(--hud);letter-spacing:.16em;text-transform:uppercase;text-shadow:0 0 10px rgba(107,179,245,.45)}
 header span{color:var(--muted);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 header small{margin-left:auto;color:var(--blue);font:600 12px var(--hud);letter-spacing:.14em;text-transform:uppercase}
@@ -248,6 +250,11 @@ table.pair{table-layout:fixed}table.pair th,table.pair td{overflow-wrap:anywhere
 .pt-manual{margin-top:12px}.pt-list{max-height:380px;overflow:auto;border:1px solid var(--line2);border-radius:4px;margin-top:6px}
 .pt-pick label.pt-card{display:flex;flex-direction:row;align-items:flex-start;gap:12px;padding:10px 12px;border-bottom:1px solid var(--line2);line-height:1.4;cursor:pointer}
 .pt-card input{width:20px;height:20px;flex-shrink:0;margin-top:1px}.pt-card small{display:block;color:var(--muted);font-size:13px}
+
+/* assuntos: sem caixa de rolagem própria, que prendia o dedo no meio da página */
+#pt-topics{max-height:none;overflow:visible}
+/* listas longas: o navegador só desenha o que está perto da tela */
+.library-card{content-visibility:auto;contain-intrinsic-size:auto 170px}.pt-card{content-visibility:auto;contain-intrinsic-size:auto 66px}
 
 /* ---------- voltar ---------- */
 #voltar{min-height:40px;padding:8px 14px;font-size:14px;white-space:nowrap}
