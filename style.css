@@ -251,8 +251,17 @@ table.pair{table-layout:fixed}table.pair th,table.pair td{overflow-wrap:anywhere
 .pt-pick label.pt-card{display:flex;flex-direction:row;align-items:flex-start;gap:12px;padding:10px 12px;border-bottom:1px solid var(--line2);line-height:1.4;cursor:pointer}
 .pt-card input{width:20px;height:20px;flex-shrink:0;margin-top:1px}.pt-card small{display:block;color:var(--muted);font-size:13px}
 
-/* assuntos: sem caixa de rolagem própria, que prendia o dedo no meio da página */
-#pt-topics{max-height:none;overflow:visible}
+/* assuntos: campo de lista igual ao da matéria, com vários marcados */
+.pt-field{display:flex;flex-direction:column;gap:4px}.pt-field small{color:var(--muted)}.pt-field .pt-drop{position:relative;margin:0;padding:0;border:0}.pt-field>span{font-size:13px;letter-spacing:.06em;color:var(--muted)}
+.pt-drop summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;color:var(--text);min-height:44px;padding:10px;border:1px solid var(--line);border-radius:4px;background:rgba(2,8,22,.8)}
+.pt-drop[open] summary{border-color:var(--cyan)}
+.pt-drop summary::-webkit-details-marker{display:none}.pt-drop summary span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pt-drop summary::after{content:"";flex-shrink:0;width:8px;height:8px;margin:-4px 3px 0 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.pt-panel{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:15;background:#0b1428;border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+#pt-topics{max-height:min(50vh,360px);overflow:auto;overscroll-behavior:contain}
+.pt-pick label.pt-opt{display:flex;flex-direction:row;align-items:center;gap:12px;min-height:44px;margin:0;padding:8px 12px;line-height:1.35;letter-spacing:normal;font-size:15px;color:var(--text);cursor:pointer}
+.pt-opt:has(input:checked){background:rgba(107,179,245,.14)}.pt-opt input{width:20px;height:20px;flex-shrink:0;margin:0}
+.pt-foot{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:8px 12px;border-top:1px solid var(--line2)}.pt-foot .link-btn{margin:0 auto 0 0}
 /* listas longas: o navegador só desenha o que está perto da tela */
 .library-card{content-visibility:auto;contain-intrinsic-size:auto 170px}.pt-card{content-visibility:auto;contain-intrinsic-size:auto 66px}
 

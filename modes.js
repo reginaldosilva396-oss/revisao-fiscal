@@ -59,11 +59,9 @@
   const d=ptData($('pt-subject').value),box=$('pt-lessons');box.replaceChildren();
   if(!d.les.length)box.append(el('span',{class:'empty',text:'Nenhum cartão desta matéria tem aula marcada. Use o assunto.'}));
   for(const [l,v]of d.les){const b=el('button',{type:'button',class:ptSel.has(l)?'on':''},shortLesson(l),el('small',{text:'('+v.length+')'}));
-   b.onclick=()=>{ptSel.has(l)?ptSel.delete(l):ptSel.add(l);b.classList.toggle('on');b.setAttribute('aria-pressed',String(ptSel.has(l)));ptMem('lessons',[...ptSel]);ptTopics();ptCount();ptOpen();};box.append(b);}
-  ptTopics();ptCount();ptOpen();
+   b.onclick=()=>{ptSel.has(l)?ptSel.delete(l):ptSel.add(l);b.classList.toggle('on');b.setAttribute('aria-pressed',String(ptSel.has(l)));ptMem('lessons',[...ptSel]);ptTopics();ptCount();};box.append(b);}
+  ptTopics();ptCount();
  }
- // lista grande de assuntos começa fechada, para não esticar a página
- function ptOpen(){$('pt-tbox').open=$('pt-topics').children.length<=12;}
  // cartões das aulas marcadas; sem aula marcada, vazio
  function ptLessonCards(d){const seen=new Set(),out=[];for(const [k,v]of d.les)if(ptSel.has(k))for(const x of v)if(!seen.has(x.id)){seen.add(x.id);out.push(x);}return out;}
  // Assuntos: vários de uma vez. Com aula marcada, só os assuntos dela; sem aula, todos os da matéria.
@@ -73,10 +71,10 @@
   ptTop=new Set([...ptTop].filter(k=>list.some(([t])=>t===k)));
   $('pt-topics').replaceChildren(...list.map(([k,n])=>{
    const i=el('input',{type:'checkbox'});i.checked=ptTop.has(k);i.onchange=()=>{i.checked?ptTop.add(k):ptTop.delete(k);ptTopN();ptCount();};
-   return el('label',{class:'pt-card'},i,el('span',{},k,el('small',{text:n+(n>1?' cartões':' cartão')})));}));
+   return el('label',{class:'pt-opt'},i,el('span',{text:k+' ('+n+')'}));}));
   ptTopN();
  }
- function ptTopN(){const n=ptTop.size;$('pt-tcount').textContent=n?n+(n>1?' marcados':' marcado'):ptSel.size?'todos os das aulas marcadas':'nenhum marcado';$('pt-tnone').hidden=!n;}
+ function ptTopN(){const n=ptTop.size;$('pt-tcount').textContent=n>1?n+' assuntos marcados':n?[...ptTop][0]:ptSel.size?'Todos os das aulas marcadas':'Escolher assuntos';$('pt-tnone').hidden=!n;}
  function ptPicked(){
   const sub=$('pt-subject').value,d=ptData(sub),ls=d.les.filter(([k])=>ptSel.has(k)),weak=$('pt-weak').checked;
   let cards=ptSel.size?ptLessonCards(d):ptTop.size?d.top.flatMap(([,v])=>v):[],label=ptLabel(sub,ls);
@@ -120,6 +118,10 @@
   $('setup-start').disabled=!n;$('setup-start').textContent=n?'Começar com '+n+(n>1?' cartões':' cartão'):'Começar';
  }
  document.querySelectorAll('#pt-qty button').forEach(b=>b.onclick=()=>{ptMem('qty',Number(b.dataset.n));ptPickN();});
+ // lista de assuntos: fecha em Pronto, Esc ou toque fora
+ const tbox=$('pt-tbox');$('pt-tok').onclick=()=>{tbox.open=false;};
+ document.addEventListener('click',e=>{if(tbox.open&&e.target.isConnected&&!tbox.contains(e.target))tbox.open=false;});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&tbox.open){tbox.open=false;tbox.querySelector('summary').focus();}});
  $('pt-none').onclick=()=>{ptChosen=new Set();$('pt-list').querySelectorAll('input').forEach(i=>i.checked=false);ptTotal();};
  // cartões novos chegaram enquanto a tela de escolha está aberta
  let ptN=0;
