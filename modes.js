@@ -39,7 +39,7 @@
  const lessonNum=l=>{const m=l.match(/-AULA-(\d+)$/);return m?+m[1]:9999;};
  const shortLesson=l=>{const m=l.match(/-AULA-(\d+)$/);return m?'Aula '+m[1]:l===SEM?'Sem aula':l;};
  const ptMem=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem('rf-pretest')||'{}')[k];const o=JSON.parse(localStorage.getItem('rf-pretest')||'{}');o[k]=v;localStorage.setItem('rf-pretest',JSON.stringify(o));}catch(e){return undefined;}};
- let ptSel=new Set();
+ let ptSel=new Set(),ptTop=new Set(); // aulas marcadas e assuntos marcados
  function ptData(subject){
   const c=active().filter(x=>x.subject===subject),les=new Map(),top=new Map();
   for(const x of c){for(const l of x.lessons?.length?x.lessons:[SEM]){if(!les.has(l))les.set(l,[]);les.get(l).push(x);}if(!top.has(x.topic))top.set(x.topic,[]);top.get(x.topic).push(x);}
@@ -50,8 +50,8 @@
   const ss=$('pt-subject');ss.replaceChildren();
   for(const [k,n]of [...subs.entries()].sort((a,b)=>a[0].localeCompare(b[0],'pt')))ss.append(new Option(k+' ('+n+')',k));
   const last=R.subjectName(ptMem('subject'));if(last&&subs.has(last))ss.value=last;
-  ss.onchange=()=>{ptMem('subject',ss.value);ptSel=new Set();ptFill();};
-  $('pt-topic').onchange=ptCount;$('pt-weak').onchange=()=>{ptMem('weak',$('pt-weak').checked);ptCount();};$('pt-weak').checked=!!ptMem('weak');
+  ss.onchange=()=>{ptMem('subject',ss.value);ptSel=new Set();ptTop=new Set();ptFill();};
+  $('pt-tnone').onclick=()=>{ptTop=new Set();ptTopics();ptCount();};$('pt-weak').onchange=()=>{ptMem('weak',$('pt-weak').checked);ptCount();};$('pt-weak').checked=!!ptMem('weak');
   ptSel=new Set((ptMem('lessons')||[]).filter(l=>ptData(ss.value).les.some(([k])=>k===l)));
   ptFill();
  }
@@ -59,18 +59,28 @@
   const d=ptData($('pt-subject').value),box=$('pt-lessons');box.replaceChildren();
   if(!d.les.length)box.append(el('span',{class:'empty',text:'Nenhum cartão desta matéria tem aula marcada. Use o assunto.'}));
   for(const [l,v]of d.les){const b=el('button',{type:'button',class:ptSel.has(l)?'on':''},shortLesson(l),el('small',{text:'('+v.length+')'}));
-   b.onclick=()=>{ptSel.has(l)?ptSel.delete(l):ptSel.add(l);b.classList.toggle('on');$('pt-topic').value='';ptMem('lessons',[...ptSel]);ptCount();};box.append(b);}
-  const ts=$('pt-topic');ts.replaceChildren(new Option('— usar as aulas marcadas —',''));
-  for(const [k,v]of d.top)ts.append(new Option(k+' ('+v.length+')',k));
-  ptCount();
+   b.onclick=()=>{ptSel.has(l)?ptSel.delete(l):ptSel.add(l);b.classList.toggle('on');b.setAttribute('aria-pressed',String(ptSel.has(l)));ptMem('lessons',[...ptSel]);ptTopics();ptCount();};box.append(b);}
+  ptTopics();ptCount();
  }
+ // cartões das aulas marcadas; sem aula marcada, vazio
+ function ptLessonCards(d){const seen=new Set(),out=[];for(const [k,v]of d.les)if(ptSel.has(k))for(const x of v)if(!seen.has(x.id)){seen.add(x.id);out.push(x);}return out;}
+ // Assuntos: vários de uma vez. Com aula marcada, só os assuntos dela; sem aula, todos os da matéria.
+ function ptTopics(){
+  const d=ptData($('pt-subject').value),ids=ptSel.size?new Set(ptLessonCards(d).map(x=>x.id)):null;
+  const list=d.top.map(([k,v])=>[k,ids?v.filter(x=>ids.has(x.id)).length:v.length]).filter(([,n])=>n);
+  ptTop=new Set([...ptTop].filter(k=>list.some(([t])=>t===k)));
+  $('pt-topics').replaceChildren(...list.map(([k,n])=>{
+   const i=el('input',{type:'checkbox'});i.checked=ptTop.has(k);i.onchange=()=>{i.checked?ptTop.add(k):ptTop.delete(k);ptTopN();ptCount();};
+   return el('label',{class:'pt-card'},i,el('span',{},k,el('small',{text:n+(n>1?' cartões':' cartão')})));}));
+  ptTopN();
+ }
+ function ptTopN(){const n=ptTop.size;$('pt-tcount').textContent=n?n+(n>1?' marcados':' marcado'):ptSel.size?'todos os das aulas marcadas':'nenhum marcado';$('pt-tnone').hidden=!n;}
  function ptPicked(){
-  const sub=$('pt-subject').value,d=ptData(sub),tp=$('pt-topic').value;
-  if(tp){let v=(d.top.find(([k])=>k===tp)||[,[]])[1];if($('pt-weak').checked){const w=weakSet();v=v.filter(x=>w(x));}return {cards:v,label:sub+' · '+tp+($('pt-weak').checked?' · pontos fracos':'')};}
-  const ls=d.les.filter(([k])=>ptSel.has(k)),seen=new Set(),cards=[];
-  for(const [,v]of ls)for(const x of v)if(!seen.has(x.id)){seen.add(x.id);cards.push(x);}
-  if($('pt-weak').checked){const w=weakSet();return {cards:cards.filter(x=>w(x)),label:ptLabel(sub,ls)+' · pontos fracos'};}
-  return {cards,label:ptLabel(sub,ls)};
+  const sub=$('pt-subject').value,d=ptData(sub),ls=d.les.filter(([k])=>ptSel.has(k)),weak=$('pt-weak').checked;
+  let cards=ptSel.size?ptLessonCards(d):ptTop.size?d.top.flatMap(([,v])=>v):[],label=ptLabel(sub,ls);
+  if(ptTop.size){cards=cards.filter(x=>ptTop.has(x.topic));label=sub+' · '+(ptTop.size>1?ptTop.size+' assuntos':[...ptTop][0]);}
+  if(weak){const w=weakSet();cards=cards.filter(x=>w(x));label+=' · pontos fracos';}
+  return {cards,label};
  }
  function ptLabel(sub,ls){const nums=ls.map(([k])=>shortLesson(k).replace('Aula ',''));return sub+' · '+(nums.length>1?'Aulas '+nums.join(', '):ls.length?shortLesson(ls[0][0]):'');}
  // ponto fraco: nunca visto, já errado no app (lapso ou última nota "Errei") ou com chance de lembrar abaixo de 85%
@@ -79,7 +89,7 @@
   return c=>{const p=s.progress[c.id];if(!p||!p.due)return true;if((p.lapses||0)>0||last[c.id]===0)return true;const r=R.retrievability(p);return Number.isFinite(r)&&r<.85;};
  }
  function ptCount(){
-  const p=ptPicked(),n=p.cards.length;window.Material?.showPick($('pt-subject').value,[...ptSel].filter(l=>l!==SEM),!!$('pt-topic').value);
+  const p=ptPicked(),n=p.cards.length;window.Material?.showPick($('pt-subject').value,[...ptSel].filter(l=>l!==SEM),!!ptTop.size&&!ptSel.size);
   ptRanked=ptRank(p.cards);$('pt-choose').hidden=!n;ptPickN();
  }
  // ---------- escolha dos cartões: quantidade e, se quiser, um por um ----------
@@ -104,7 +114,7 @@
  }
  function ptTotal(){
   const n=ptChosen.size,t=ptRanked.length;
-  $('pt-count').textContent=!t?'Marque uma ou mais aulas, ou escolha um assunto.':n+' de '+t+(t>1?' cartões escolhidos':' cartão escolhido')+(n?', cerca de '+Math.max(1,Math.round(n*.75))+' min':'');
+  $('pt-count').textContent=!t?ptSel.size||ptTop.size?'Nenhum cartão com essa escolha.':'Marque uma ou mais aulas, ou um ou mais assuntos.':n+' de '+t+(t>1?' cartões escolhidos':' cartão escolhido')+(n?', cerca de '+Math.max(1,Math.round(n*.75))+' min':'');
   $('setup-start').disabled=!n;$('setup-start').textContent=n?'Começar com '+n+(n>1?' cartões':' cartão'):'Começar';
  }
  document.querySelectorAll('#pt-qty button').forEach(b=>b.onclick=()=>{ptMem('qty',Number(b.dataset.n));ptPickN();});
@@ -115,7 +125,7 @@
  const TEXT={
   pattern:['Tipo de erro','Até 30 cartões do tipo de erro escolhido: primeiro os vencidos, depois os de memória mais fraca. Cartões sem tipo marcado recebem uma sugestão do app; corrija na edição do cartão se estiver errado.'],
   contrast:['Matéria','Cartões de pares que você confunde e tabelas A × B, até 30 por vez.'],
-  pretest:['Aula ou assunto','Escolha a matéria, a aula ou o assunto e quantos cartões quer fazer.'],
+  pretest:['Aula ou assunto','Escolha a matéria, as aulas, os assuntos e quantos cartões quer fazer.'],
  };
  function setMode(m){
   setTimeout(showResume,0);
