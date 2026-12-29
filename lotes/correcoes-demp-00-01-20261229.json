@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 1,
+ "batchId": "correcoes-demp-00-01-20261229",
+ "source": "Limite do pequeno empresário (LC 238/2026) e objeto na denominação",
+ "cards": [
+  {
+   "id": "rev-demp-00-01-20261223-018",
+   "conceptId": "rev-demp-00-01-20261223-018",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "Quem é o pequeno empresário do Código Civil e de que ele é dispensado?",
+   "back": "Empresário individual, caracterizado como microempresa, com receita bruta anual até o limite do MEI.\n• Até 2026: R$ 81 mil.\n• 2027: R$ 110 mil.\n• A partir de 2028: R$ 140 mil.\nÉ dispensado do sistema de contabilidade e do balanço anual.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00 · Código Civil"
+   ],
+   "revision": 2,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "law": "CC, arts. 970 e 1.179, § 2º; LC 123/2006, arts. 18-A, § 1º, e 68; LC 238/2026",
+   "changeType": "wording",
+   "hint": "O limite é o mesmo do MEI, e ele mudou em 2026."
+  },
+  {
+   "id": "rev-demp-00-01-20261223-030",
+   "conceptId": "rev-demp-00-01-20261223-030",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "Firma × denominação",
+   "back": "A firma usa nome civil. A denominação pode usar qualquer expressão.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 · Código Civil"
+   ],
+   "revision": 2,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "type": "par",
+   "table": {
+    "a": "Firma",
+    "b": "Denominação",
+    "rows": [
+     [
+      "Base",
+      "nome civil do empresário ou de sócio",
+      "expressão livre; na sociedade anônima, indicar o objeto é facultativo"
+     ],
+     [
+      "Quem usa",
+      "empresário individual; sociedade com sócio de responsabilidade ilimitada",
+      "sociedade anônima e cooperativa"
+     ],
+     [
+      "Podem escolher",
+      "limitada e comandita por ações",
+      "limitada e comandita por ações"
+     ]
+    ]
+   },
+   "law": "CC, arts. 1.155 a 1.161",
+   "changeType": "wording"
+  }
+ ]
+}

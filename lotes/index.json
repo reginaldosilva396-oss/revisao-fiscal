@@ -37,9 +37,11 @@
     "rev-dciv-00-01-20261225.json",
     "rev-ecofp-02-20261225.json",
     "rev-tinfo-46-20261225.json",
-  "fix-ecofp-08-09-20261225.json",
+    "fix-ecofp-08-09-20261225.json",
     "correcoes-ecofp-pib-producao-20261225.json",
     "correcoes-ecofp-conta-financeira-20261225.json",
-    "tec-dcon-16-20261227.json"
+    "tec-dcon-16-20261227.json",
+    "rev-demp-00-01b-20261229.json",
+    "correcoes-demp-00-01-20261229.json"
   ]
 }

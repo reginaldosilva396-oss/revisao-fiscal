@@ -1,0 +1,624 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-demp-00-01b-20261229",
+ "source": "Complemento da revisão DEMP Aulas 00 e 01 (mapeamento e revisão da meta 35)",
+ "cards": [
+  {
+   "id": "rev-demp-00-01b-20261229-001",
+   "conceptId": "rev-demp-00-01b-20261229-001",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Conceito e histórico",
+   "front": "Teoria dos atos de comércio × teoria da empresa",
+   "back": "A primeira olhava para o ATO praticado. A segunda olha para a ATIVIDADE organizada. Por isso os serviços entraram no regime.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00, p. 13 a 15"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Uma é francesa, a outra é italiana. O que cada uma observa?",
+   "law": "CC, art. 966",
+   "type": "par",
+   "table": {
+    "a": "Atos de comércio",
+    "b": "Teoria da empresa",
+    "rows": [
+     [
+      "Origem",
+      "França, Código de 1807",
+      "Itália, Código Civil de 1942"
+     ],
+     [
+      "No Brasil",
+      "Código Comercial de 1850",
+      "Código Civil de 2002"
+     ],
+     [
+      "O que define",
+      "praticar atos listados em norma",
+      "exercer atividade econômica organizada"
+     ],
+     [
+      "Quem é",
+      "comerciante",
+      "empresário"
+     ],
+     [
+      "Serviços",
+      "em geral, fora",
+      "dentro"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-002",
+   "conceptId": "rev-demp-00-01b-20261229-002",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Conceito e histórico",
+   "front": "O Código Civil de 2002 revogou todo o Código Comercial de 1850.",
+   "back": "Revogou só a Parte Primeira. Continua em vigor a parte do comércio marítimo.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Pense nos navios.",
+   "law": "CC, art. 2.045",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-003",
+   "conceptId": "rev-demp-00-01b-20261229-003",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Conceito e histórico",
+   "front": "O Código Civil define expressamente o que é empresa.",
+   "back": "Ele define EMPRESÁRIO (art. 966) e estabelecimento (art. 1.142). O conceito de empresa é deduzido: é a atividade econômica organizada.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Leia o começo do art. 966: \"Considera-se…\" quem?",
+   "law": "CC, art. 966",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-004",
+   "conceptId": "rev-demp-00-01b-20261229-004",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Conceito e histórico",
+   "front": "Quais são os quatro perfis da empresa, segundo Asquini?",
+   "back": "• Subjetivo: o empresário.\n• Funcional: a atividade.\n• Objetivo ou patrimonial: o estabelecimento.\n• Corporativo ou institucional: empresário e colaboradores com um fim comum.\nO Código Civil usa \"empresa\" no sentido funcional.",
+   "sources": [
+    "Doutrina (assunto da atividade do Guruja; não está na teoria do PDF da aula 00)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Quem exerce, o que faz, com quais bens e com quais pessoas."
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-005",
+   "conceptId": "rev-demp-00-01b-20261229-005",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Conceito e histórico",
+   "front": "Como o Código Civil de 2002 reuniu regras civis e empresariais, o Direito Empresarial perdeu a autonomia.",
+   "back": "A unificação foi só do texto. O ramo mantém princípios e institutos próprios, e a CF cita o direito comercial separado do civil.",
+   "sources": [
+    "Doutrina (assunto da atividade do Guruja; não está na teoria do PDF da aula 00)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Estar no mesmo código é o mesmo que ser o mesmo ramo?",
+   "law": "CF, art. 22, I",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-006",
+   "conceptId": "rev-demp-00-01b-20261229-006",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Conceito e histórico",
+   "front": "Os usos e costumes são fonte do Direito Empresarial.",
+   "back": "São fonte secundária, usada junto com a lei. As fontes primárias são a CF, o Código Civil e as leis especiais. A Junta Comercial faz o assentamento dos usos e práticas mercantis.",
+   "sources": [
+    "Doutrina (assunto da atividade do Guruja; não está na teoria do PDF da aula 00)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "A Junta Comercial registra práticas do comércio.",
+   "law": "Lei 8.934/1994, art. 8º, VI",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-007",
+   "conceptId": "rev-demp-00-01b-20261229-007",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Conceito e histórico",
+   "front": "Quais princípios orientam o Direito Empresarial?",
+   "back": "• Livre iniciativa: liberdade de empreender.\n• Livre concorrência: disputa leal no mercado.\n• Função social da empresa: gerar emprego, tributo e riqueza.\n• Preservação da empresa: manter a atividade viável, base da recuperação judicial.",
+   "sources": [
+    "Doutrina (assunto da atividade do Guruja; não está na teoria do PDF da aula 00)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Dois estão na ordem econômica da CF e um inspira a recuperação judicial.",
+   "law": "CF, arts. 1º, IV, e 170; Lei 11.101/2005, art. 47"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-008",
+   "conceptId": "rev-demp-00-01b-20261229-008",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "A sociedade rural que não se inscreve na Junta Comercial é sociedade simples.",
+   "back": "A inscrição na Junta é facultativa. Se ela se inscreve, fica equiparada à sociedade empresária.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00, p. 11"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "É a mesma lógica do produtor rural pessoa física.",
+   "law": "CC, art. 984",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-009",
+   "conceptId": "rev-demp-00-01b-20261229-009",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "Uma associação que mantém time de futebol pode ser considerada empresária?",
+   "back": "Sim, se a atividade futebolística for habitual e profissional e ela se inscrever na Junta. É a mesma lógica do produtor rural: a inscrição muda a condição.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00, p. 11"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Compare com o produtor rural.",
+   "law": "CC, art. 971, parágrafo único"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-010",
+   "conceptId": "rev-demp-00-01b-20261229-010",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Registro do empresário",
+   "front": "O empresário individual que admite um sócio precisa encerrar a inscrição e abrir uma sociedade do zero.",
+   "back": "Ele pode pedir à Junta a TRANSFORMAÇÃO do registro de empresário em registro de sociedade empresária.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00, p. 5"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Existe um pedido que aproveita o registro que ele já tem.",
+   "law": "CC, art. 968, § 3º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-011",
+   "conceptId": "rev-demp-00-01b-20261229-011",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Empresário casado",
+   "front": "Quais documentos do empresário casado também vão para a Junta Comercial?",
+   "back": "Além do Registro Civil, são arquivados e averbados na Junta:\n• pactos e declarações antenupciais;\n• título de doação, herança ou legado de bens com cláusula de incomunicabilidade ou inalienabilidade.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00, p. 9"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Atos que afetam o patrimônio que os credores enxergam.",
+   "law": "CC, art. 979"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-012",
+   "conceptId": "rev-demp-00-01b-20261229-012",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Capacidade e impedimento",
+   "front": "Quem é legalmente impedido de ser empresário também não pode ser sócio de sociedade.",
+   "back": "Em regra, pode ser sócio cotista ou acionista. O que não pode é ser empresário individual nem administrar a sociedade.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 00, p. 5"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-00"
+   ],
+   "hint": "Investir é diferente de comandar.",
+   "law": "CC, arts. 972 e 973",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-013",
+   "conceptId": "rev-demp-00-01b-20261229-013",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Universalidade de fato × universalidade de direito: qual é o estabelecimento?",
+   "back": "A doutrina majoritária diz que o estabelecimento é universalidade de FATO: quem reúne os bens é a vontade do empresário.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 4"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Quem juntou os bens: a pessoa ou a lei?",
+   "law": "CC, arts. 90 e 91",
+   "type": "par",
+   "table": {
+    "a": "De fato",
+    "b": "De direito",
+    "rows": [
+     [
+      "O que reúne",
+      "vontade da pessoa",
+      "determinação da lei"
+     ],
+     [
+      "Composta de",
+      "bens singulares com destinação unitária",
+      "relações jurídicas com valor econômico"
+     ],
+     [
+      "Exemplo",
+      "estabelecimento",
+      "herança, massa falida"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-014",
+   "conceptId": "rev-demp-00-01b-20261229-014",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Aviamento é um dos bens que compõem o estabelecimento.",
+   "back": "Aviamento é um ATRIBUTO: a aptidão do estabelecimento para gerar lucro. Não é um bem separado dele. Já o ponto, a marca e o nome empresarial são bens imateriais que o integram.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 (questões comentadas)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "É uma coisa ou uma qualidade?",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-015",
+   "conceptId": "rev-demp-00-01b-20261229-015",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "A sede do estabelecimento comercial pode ser penhorada.",
+   "back": "O STJ considera legítima a penhora da sede.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 (questões comentadas)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Há súmula do STJ sobre isso.",
+   "law": "STJ, Súmula 451",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-016",
+   "conceptId": "rev-demp-00-01b-20261229-016",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Quem registrou antes o nome empresarial pode sempre impedir outra empresa de usar domínio de internet parecido.",
+   "back": "O domínio é de quem pede primeiro. A anterioridade do nome não basta: para contestar, é preciso demonstrar má-fé, vista caso a caso.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01 (questões comentadas)"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "No domínio, vale quem chega primeiro. O que derruba essa regra?",
+   "law": "STJ, REsp 594.404/DF",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-017",
+   "conceptId": "rev-demp-00-01b-20261229-017",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Estabelecimento",
+   "front": "Negócios sobre o estabelecimento: translativos × constitutivos",
+   "back": "Translativo transfere a propriedade: alienação (trespasse).\nConstitutivo cria um direito de uso: usufruto e arrendamento.\nTodos exigem averbação na Junta e publicação na imprensa oficial para valer contra terceiros.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 4 e 5"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Um transfere, o outro só cria um direito sobre a coisa.",
+   "law": "CC, arts. 1.143 e 1.144"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-018",
+   "conceptId": "rev-demp-00-01b-20261229-018",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "Princípios da veracidade e da novidade no nome empresarial",
+   "back": "• Veracidade: o nome deve ser verdadeiro. O nome do sócio que morre, sai ou é excluído não pode ficar na firma social.\n• Novidade: o nome deve ser diferente dos já inscritos no mesmo registro. Se for idêntico, acrescenta-se designação que o distinga.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 12 e 13"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Um olha para dentro da sociedade. O outro compara com os outros nomes.",
+   "law": "Lei 8.934/1994, art. 34; CC, arts. 1.163 e 1.165"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-019",
+   "conceptId": "rev-demp-00-01b-20261229-019",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "Que nome usa cada sociedade?",
+   "back": "• Só firma: nome coletivo e comandita simples.\n• Só denominação: sociedade anônima e cooperativa.\n• Firma ou denominação: limitada e comandita por ações.\n• Sem nome empresarial: conta de participação.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 14 e 15"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Sócio com responsabilidade ilimitada puxa para a firma.",
+   "law": "CC, arts. 1.157 a 1.162"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-020",
+   "conceptId": "rev-demp-00-01b-20261229-020",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "Na firma da sociedade com sócios de responsabilidade ilimitada podem figurar os nomes de quaisquer sócios.",
+   "back": "Só os nomes dos sócios de responsabilidade ilimitada. Quem deixa seu nome figurar nessa firma responde de forma solidária e ilimitada.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 11 e 12"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Quem aparece no nome passa confiança a quem contrata.",
+   "law": "CC, art. 1.157",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-021",
+   "conceptId": "rev-demp-00-01b-20261229-021",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Nome empresarial",
+   "front": "Na sociedade anônima, o nome deve obrigatoriamente indicar o objeto social.",
+   "back": "Hoje a indicação do objeto é FACULTATIVA na sociedade anônima e na comandita por ações. Questão antiga pode trazer como obrigatória: a mudança veio com a Lei 14.382/2022.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 14"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "A redação mudou em 2022.",
+   "law": "CC, arts. 1.160 e 1.161",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-022",
+   "conceptId": "rev-demp-00-01b-20261229-022",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Prepostos",
+   "front": "Preposto recebeu mercadoria sem protestar. A entrega vale contra o empresário?",
+   "back": "Sim. A entrega de papéis, bens ou valores ao preposto encarregado é considerada perfeita, salvo se houver prazo para reclamação.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 18"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Teoria da aparência: vale o que parece ser.",
+   "law": "CC, art. 1.171"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-023",
+   "conceptId": "rev-demp-00-01b-20261229-023",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Prepostos",
+   "front": "O gerente que age em seu próprio nome, mas à conta do preponente, responde sozinho.",
+   "back": "O preponente responde JUNTO com o gerente.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 20"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Quem fica com o resultado do negócio?",
+   "law": "CC, art. 1.175",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-024",
+   "conceptId": "rev-demp-00-01b-20261229-024",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Prepostos",
+   "front": "Os lançamentos feitos pelo contabilista nos livros valem como se fossem do próprio empresário, mesmo que ele tenha agido de má-fé.",
+   "back": "Valem como se fossem do empresário, SALVO se o preposto encarregado agiu de má-fé.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 19"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "A regra está certa. Procure a exceção.",
+   "law": "CC, art. 1.177",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-025",
+   "conceptId": "rev-demp-00-01b-20261229-025",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "Livros obrigatórios × facultativos: o que precisa ser autenticado na Junta?",
+   "back": "• Obrigatórios: autenticação ANTES de entrar em uso.\n• Facultativos: a autenticação é opcional.\nSem inscrição na Junta, o empresário não consegue autenticar nenhum livro.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 22"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Repare no momento da autenticação.",
+   "law": "CC, art. 1.181"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-026",
+   "conceptId": "rev-demp-00-01b-20261229-026",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "Quem usa fichas para escriturar fica dispensado de livro para o balanço.",
+   "back": "As fichas podem substituir o Diário, mas o balanço patrimonial e o de resultado econômico exigem livro apropriado.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 23"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "As fichas substituem o Diário inteiro?",
+   "law": "CC, art. 1.180",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-demp-00-01b-20261229-027",
+   "conceptId": "rev-demp-00-01b-20261229-027",
+   "subject": "Direito Empresarial",
+   "topic": "Empresarial · Escrituração",
+   "front": "Exibição dos livros em juízo: integral × parcial",
+   "back": "A integral é excepcional. A parcial mostra só o trecho que interessa ao processo.",
+   "sources": [
+    "Estratégia, Direito Empresarial Aula 01, p. 25"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "lessons": [
+    "DEMP-AULA-01"
+   ],
+   "hint": "Qual delas o juiz pode ordenar de ofício?",
+   "law": "CC, art. 1.191; CPC, arts. 420 e 421",
+   "type": "par",
+   "table": {
+    "a": "Integral",
+    "b": "Parcial",
+    "rows": [
+     [
+      "Quem provoca",
+      "a parte requer (CPC)",
+      "o juiz pode ordenar de ofício"
+     ],
+     [
+      "Quando",
+      "sucessão, sociedade, gestão por conta de outrem, falência, liquidação",
+      "qualquer litígio em que o trecho interesse"
+     ],
+     [
+      "O que mostra",
+      "todos os livros e documentos",
+      "só a parte ligada ao litígio"
+     ]
+    ]
+   }
+  }
+ ]
+}
