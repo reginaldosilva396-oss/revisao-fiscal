@@ -44,7 +44,7 @@ function atualiza(){
  const d=sel.e.closest('dialog[open]')||document.body;if(btn.parentElement!==d)d.append(btn); // dentro de janela aberta, o botão precisa estar nela
  if(matchMedia('(hover:hover) and (min-width:700px)').matches){
   btn.style.left=Math.max(8,Math.min(innerWidth-btn.offsetWidth-8,sel.r.right-btn.offsetWidth/2))+'px';
-  btn.style.top=(sel.r.bottom+52<innerHeight?Math.max(8,sel.r.bottom+8):Math.max(8,sel.r.top-48))+'px';btn.style.bottom='auto';
+  btn.style.top=(sel.r.bottom+36<innerHeight?Math.max(8,sel.r.bottom+6):Math.max(8,sel.r.top-30))+'px';btn.style.bottom='auto';
  }else btn.removeAttribute('style'); // no celular fica fixo embaixo, longe do menu do Android
 }
 document.addEventListener('selectionchange',()=>{clearTimeout(tm);tm=setTimeout(atualiza,180);});
