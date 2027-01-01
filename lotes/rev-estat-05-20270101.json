@@ -1,0 +1,546 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-estat-05-20270101",
+ "source": "Revisão da Aula 05 de Estatística (momentos, assimetria e curtose), para o Mapeamento e a Revisão da meta 36",
+ "cards": [
+  {
+   "id": "rev-estat-05-20270101-001",
+   "conceptId": "estat-rev05-001",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 1 Momentos",
+   "front": "O que é um momento de ordem t?",
+   "back": "É a média dos desvios elevados a t.\nDesvio: cada valor menos um ponto de referência\nReferência zero: momento sobre a origem\nReferência média: momento central (ou centrado)",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 3 e 4"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "São três passos: subtrair, elevar e tirar a média."
+  },
+  {
+   "id": "rev-estat-05-20270101-002",
+   "conceptId": "estat-rev05-002",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 1 Momentos",
+   "front": "O que mede cada um dos quatro primeiros momentos?",
+   "back": "1º sobre a origem: média\n2º central: variância\n3º central: base da assimetria\n4º central: base da curtose",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 4 a 7"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Posição, dispersão, lado da cauda e afilamento, nessa ordem."
+  },
+  {
+   "id": "rev-estat-05-20270101-003",
+   "conceptId": "estat-rev05-003",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 1 Momentos",
+   "front": "O primeiro momento central é igual à média.",
+   "back": "O primeiro momento central é sempre ZERO.\nOs desvios em relação à média se cancelam. Quem é igual à média é o primeiro momento sobre a origem.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 4"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Quanto dá a soma dos desvios em relação à média?",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-estat-05-20270101-004",
+   "conceptId": "estat-rev05-004",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 1 Momentos",
+   "front": "Calcule o 2º e o 3º momentos centrais de {1, 2, 3, 4, 5}.",
+   "back": "2º = 2 e 3º = 0\nMédia: 3\nDesvios: −2, −1, 0, 1, 2\n2º: (4 + 1 + 0 + 1 + 4) ÷ 5 = 2, que é a variância\n3º: (−8 − 1 + 0 + 1 + 8) ÷ 5 = 0, porque os dados são simétricos",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 6"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Comece pela média e pelos desvios."
+  },
+  {
+   "id": "rev-estat-05-20270101-005",
+   "conceptId": "estat-rev05-005",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 1 Momentos",
+   "front": "Por que dividir o 3º momento central pelo desvio-padrão ao cubo?",
+   "back": "Para tirar a unidade de medida.\nSe os dados estão em metros, o 3º momento sai em metros cúbicos. Dividindo por s³, sobra um número puro, que permite comparar distribuições.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 5"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Em que unidade fica um desvio em metros elevado ao cubo?"
+  },
+  {
+   "id": "rev-estat-05-20270101-006",
+   "conceptId": "estat-rev05-006",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 2 Formas da curva",
+   "front": "Assimetria positiva × negativa: cauda, ordem das medidas e sinal do coeficiente.",
+   "back": "A média vai para o lado da cauda.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 8 e 9"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Ache a cauda primeiro; a média está perto dela.",
+   "infographic": "revisao-estat-a05-assimetria",
+   "type": "par",
+   "table": {
+    "a": "Positiva (à direita)",
+    "b": "Negativa (à esquerda)",
+    "rows": [
+     [
+      "Cauda longa",
+      "à direita",
+      "à esquerda"
+     ],
+     [
+      "Ordem",
+      "média > mediana > moda",
+      "média < mediana < moda"
+     ],
+     [
+      "Coeficiente",
+      "maior que zero",
+      "menor que zero"
+     ],
+     [
+      "Exemplo típico",
+      "renda: poucos muito ricos",
+      "nota de prova fácil"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-estat-05-20270101-007",
+   "conceptId": "estat-rev05-007",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 2 Formas da curva",
+   "front": "Na distribuição assimétrica à direita, a maior parte dos valores está à direita do pico, em valores altos.",
+   "back": "O nome vem da CAUDA, e não da concentração.\nNa assimetria à direita, a maioria dos valores é baixa, e poucos valores muito altos esticam a cauda. É o caso da renda.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 8 e 9"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Pense na renda da população: a maioria ganha muito ou pouco?",
+   "infographic": "revisao-estat-a05-assimetria",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-estat-05-20270101-008",
+   "conceptId": "estat-rev05-008",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 2 Formas da curva",
+   "front": "Em distribuição unimodal assimétrica, qual medida fica no meio: média, mediana ou moda?",
+   "back": "A MEDIANA.\nA moda fica no pico, e a média é puxada para a cauda. Na simétrica, as três coincidem.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 8"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Uma está no pico e outra perto da cauda.",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-009",
+   "conceptId": "estat-rev05-009",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 2 Formas da curva",
+   "front": "Tempo de TV: média de 6 horas e mediana de 4 horas. Qual é a assimetria?",
+   "back": "POSITIVA, ou à direita.\nA média (6) está acima da mediana (4), então foi puxada por valores altos.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 10"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "A média está acima ou abaixo da mediana?",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-010",
+   "conceptId": "estat-rev05-010",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 2 Formas da curva",
+   "front": "Uma curva tem média menor que a mediana e mediana menor que a moda. A assimetria é à direita.",
+   "back": "É à ESQUERDA, ou negativa.\nA média é a menor das três, puxada por valores muito baixos.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 9"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Para que lado a média foi puxada?",
+   "infographic": "revisao-estat-a05-assimetria",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-estat-05-20270101-011",
+   "conceptId": "estat-rev05-011",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Primeiro × segundo coeficiente de Pearson: qual é a fórmula de cada um?",
+   "back": "Primeiro: (média − moda) ÷ desvio-padrão\nSegundo: 3 × (média − mediana) ÷ desvio-padrão\nO 3 vem da relação de Pearson: moda = 3 × mediana − 2 × média",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 13 e 14"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Um usa a moda; o outro usa a mediana e um multiplicador.",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-012",
+   "conceptId": "estat-rev05-012",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Média 50, moda 44, desvio-padrão 12. Qual é o primeiro coeficiente de Pearson e o que ele indica?",
+   "back": "0,5: assimetria positiva e moderada\nConta: (50 − 44) ÷ 12 = 0,5\nFraca: até 0,15\nModerada: entre 0,15 e 1\nForte: acima de 1",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 13"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Média menos moda, dividido pelo desvio.",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-013",
+   "conceptId": "estat-rev05-013",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Média 20, mediana 22, desvio-padrão 4. Qual é o segundo coeficiente de Pearson?",
+   "back": "−1,5: assimetria negativa e forte\nConta: 3 × (20 − 22) ÷ 4 = −6 ÷ 4 = −1,5",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 14"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Não esqueça o multiplicador.",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-014",
+   "conceptId": "estat-rev05-014",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Como se calcula o coeficiente quartílico de assimetria (Bowley) e entre que valores ele varia?",
+   "back": "(Q3 + Q1 − 2 × mediana) ÷ (Q3 − Q1)\nVaria de −1 a +1.\nZero: a mediana está no meio entre Q1 e Q3",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 15 e 16"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Ele compara a distância da mediana até cada quartil.",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-015",
+   "conceptId": "estat-rev05-015",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Q1 = 10, mediana = 14 e Q3 = 24. Qual é o coeficiente quartílico e a assimetria?",
+   "back": "Cerca de 0,43: assimetria positiva\nNumerador: 24 + 10 − 2 × 14 = 6\nDenominador: 24 − 10 = 14\nConferência: de Q3 à mediana são 10; da mediana a Q1, só 4. A parte de cima é mais esticada.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 15"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Qual lado da caixa é mais comprido?",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-016",
+   "conceptId": "estat-rev05-016",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Se Q1 e Q3 estão à mesma distância da mediana, o coeficiente quartílico é zero.",
+   "back": "As duas distâncias se anulam no numerador.\nPor isso o coeficiente dá zero, o valor da distribuição SIMÉTRICA.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 15"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "O numerador é a diferença entre as duas distâncias.",
+   "infographic": "revisao-estat-a05-assimetria",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-estat-05-20270101-017",
+   "conceptId": "estat-rev05-017",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Coeficiente momento de assimetria: qual é a fórmula e como se lê o sinal?",
+   "back": "3º momento central ÷ desvio-padrão ao cubo\nIgual a zero: simétrica\nMaior que zero: assimétrica à direita\nMenor que zero: assimétrica à esquerda",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 12"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "A ordem do momento e a potência do desvio são o mesmo número.",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-018",
+   "conceptId": "estat-rev05-018",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 3 Coeficientes de assimetria",
+   "front": "Qual é o coeficiente de assimetria de {9, 5, 1, 2, 8}, pelo terceiro momento central?",
+   "back": "ZERO: os dados são simétricos\nMédia: 25 ÷ 5 = 5\nDesvios: +4, 0, −4, −3, +3\nCubos: 64 + 0 − 64 − 27 + 27 = 0\nAtalho: se os desvios formam pares de sinais opostos, nem precisa elevar ao cubo.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 51"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Veja se os desvios formam pares antes de fazer a conta.",
+   "infographic": "revisao-estat-a05-assimetria"
+  },
+  {
+   "id": "rev-estat-05-20270101-019",
+   "conceptId": "estat-rev05-019",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 4 Curtose",
+   "front": "Leptocúrtica, mesocúrtica e platicúrtica: como é cada curva?",
+   "back": "Leptocúrtica: alta e fina, dados muito concentrados no centro\nMesocúrtica: a curva normal\nPlaticúrtica: achatada, dados pouco concentrados\nMacete: plati lembra platô, que é plano.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 17"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Uma delas lembra um platô.",
+   "infographic": "revisao-estat-a05-curtose"
+  },
+  {
+   "id": "rev-estat-05-20270101-020",
+   "conceptId": "estat-rev05-020",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 4 Curtose",
+   "front": "Coeficiente momento × coeficiente percentílico de curtose: como classificar a curva?",
+   "back": "Os dois andam em sentidos opostos.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 21 e 24"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Na curva fina, um coeficiente sobe e o outro desce.",
+   "infographic": "revisao-estat-a05-curtose",
+   "type": "par",
+   "table": {
+    "a": "Momento (α4)",
+    "b": "Percentílico",
+    "rows": [
+     [
+      "Referência (normal)",
+      "3",
+      "0,263"
+     ],
+     [
+      "Leptocúrtica",
+      "maior que 3",
+      "menor que 0,263"
+     ],
+     [
+      "Platicúrtica",
+      "menor que 3",
+      "maior que 0,263"
+     ],
+     [
+      "Fórmula",
+      "4º momento central ÷ variância²",
+      "(Q3 − Q1) ÷ [2 × (P90 − P10)]"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-estat-05-20270101-021",
+   "conceptId": "estat-rev05-021",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 4 Curtose",
+   "front": "Coeficiente percentílico de curtose superior a 0,4 indica distribuição leptocúrtica.",
+   "back": "Acima de 0,263 a curva é PLATICÚRTICA.\nNo percentílico, a leitura é invertida: quanto maior o valor, mais achatada a curva.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 22"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Neste coeficiente, maior quer dizer mais afilada?",
+   "infographic": "revisao-estat-a05-curtose",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-estat-05-20270101-022",
+   "conceptId": "estat-rev05-022",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 4 Curtose",
+   "front": "Q1 = 2, Q3 = 8, P10 = 1 e P90 = 10. Qual é o coeficiente percentílico e o tipo de curva?",
+   "back": "Cerca de 0,333: PLATICÚRTICA\nConta: (8 − 2) ÷ [2 × (10 − 1)] = 6 ÷ 18 = 0,333\nComparação: 0,333 é maior que 0,263\nArmadilha: esquecer o 2 do denominador, que daria 0,667.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 22"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "O numerador usa metade da distância entre os quartis.",
+   "infographic": "revisao-estat-a05-curtose"
+  },
+  {
+   "id": "rev-estat-05-20270101-023",
+   "conceptId": "estat-rev05-023",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 4 Curtose",
+   "front": "O 4º momento central é 80 e a variância é 4. Qual é o coeficiente momento de curtose?",
+   "back": "5: LEPTOCÚRTICA\nConta: 80 ÷ 4² = 80 ÷ 16 = 5\nComparação: 5 é maior que 3\nComo s⁴ é a variância ao quadrado, não é preciso achar o desvio-padrão.",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 24"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 5,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "Desvio à quarta é o mesmo que variância elevada a quanto?",
+   "infographic": "revisao-estat-a05-curtose"
+  },
+  {
+   "id": "rev-estat-05-20270101-024",
+   "conceptId": "estat-rev05-024",
+   "subject": "Estatística",
+   "topic": "Assimetria e curtose · 4 Curtose",
+   "front": "Curva unimodal, com moda < mediana < média e dados fortemente concentrados em torno da moda. Como classificar?",
+   "back": "Assimétrica à direita e LEPTOCÚRTICA\nAssimetria: a média é a maior, então a cauda está à direita\nCurtose: dados muito concentrados formam uma curva afilada",
+   "sources": [
+    "Estratégia · Estatística Aula 05, p. 17 e 18"
+   ],
+   "revision": 1,
+   "priority": 75,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "ESTAT-AULA-05"
+   ],
+   "hint": "São duas perguntas separadas: lado da cauda e concentração.",
+   "infographic": "revisao-estat-a05-curtose"
+  }
+ ]
+}

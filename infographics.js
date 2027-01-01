@@ -35,6 +35,8 @@ const items=[
 ['meta-31-macro-modelo-classico','Economia e Finanças Públicas','Modelo clássico'],
 ['meta-31-micro-conceitos-oferta-demanda','Economia e Finanças Públicas','Escassez, oferta e demanda'],
 ['meta-31-rlog-argumentacao-logica','Raciocínio Lógico','Argumentação e validade'],
+['revisao-estat-a05-assimetria','Estatística','Assimetria: formas da curva e coeficientes'],
+['revisao-estat-a05-curtose','Estatística','Curtose: lepto, meso e platicúrtica'],
 ['revisao-dcon-aula-09-organizacao-estado','Direito Constitucional','Organização do Estado: competências e intervenção'],
 ['revisao-dcon-aula-10-administracao-publica','Direito Constitucional','Administração Pública: teto, acumulação e estabilidade'],
 ['revisao-dcon-aula-11-legislativo-tcu','Direito Constitucional','Poder Legislativo e TCU'],
