@@ -1,0 +1,1971 @@
+{
+ "schemaVersion": 1,
+ "batchId": "rev-dcon-11-13-20270101",
+ "source": "Revisão de DCON Aulas 11 a 13 (Legislativo, Processo Legislativo e Executivo): um assunto por subseção dos PDFs reescritos em 01/01/2027, mais os 10 erros dos cadernos C15 e C16 que ainda não tinham cartão",
+ "cards": [
+  {
+   "id": "rev-dcon-11-13-20270101-001",
+   "conceptId": "dcon-rev1113-001",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.1 Câmara, Senado e calendário",
+   "front": "Câmara dos Deputados × Senado Federal: o que muda em representação, eleição, mandato e número?",
+   "back": "A Câmara representa o povo; o Senado, os Estados e o DF.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 45 e 46"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Quem cada Casa representa explica o resto da tabela.",
+   "law": "CF, arts. 45 e 46",
+   "type": "par",
+   "table": {
+    "a": "Câmara",
+    "b": "Senado",
+    "rows": [
+     [
+      "Representa",
+      "o povo",
+      "os Estados e o DF"
+     ],
+     [
+      "Sistema",
+      "proporcional",
+      "majoritário"
+     ],
+     [
+      "Mandato",
+      "4 anos",
+      "8 anos (renova 1/3 e 2/3)"
+     ],
+     [
+      "Número",
+      "8 a 70 por Estado",
+      "3 por Estado, com 2 suplentes"
+     ],
+     [
+      "Território",
+      "4 deputados",
+      "nenhum senador"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-002",
+   "conceptId": "dcon-rev1113-002",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.1 Câmara, Senado e calendário",
+   "front": "O número de deputados federais de cada Estado é proporcional ao número de eleitores.",
+   "back": "É proporcional à POPULAÇÃO.\nA lei complementar fixa o total, com mínimo de 8 e máximo de 70 por Estado. O Território tem número fixo: 4.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 45, § 1º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Quem é representado na Câmara: só quem vota?",
+   "law": "CF, art. 45, § 1º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-003",
+   "conceptId": "dcon-rev1113-003",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.1 Câmara, Senado e calendário",
+   "front": "Senador que troca de partido sem justa causa perde o mandato por infidelidade partidária.",
+   "back": "Senador não perde o mandato por trocar de partido.\nEle é eleito pelo sistema majoritário, em que o voto é na pessoa. A perda por infidelidade vale para o sistema proporcional, como o de deputado, em que a vaga é do partido.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · STF, ADI 5081"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "De quem é a vaga em cada sistema eleitoral?",
+   "law": "STF, ADI 5081",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-004",
+   "conceptId": "dcon-rev1113-004",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.1 Câmara, Senado e calendário",
+   "front": "Legislatura, sessão legislativa e período legislativo: quanto dura cada um?",
+   "back": "Legislatura: 4 anos\nSessão legislativa: 1 ano de trabalho, de 2/fev a 17/jul e de 1º/ago a 22/dez\nPeríodo legislativo: cada uma das duas metades da sessão",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 44 e 57"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Vá do maior para o menor.",
+   "law": "CF, arts. 44 e 57"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-005",
+   "conceptId": "dcon-rev1113-005",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.2 Congresso, Câmara e Senado",
+   "front": "Estado de defesa, intervenção federal e estado de sítio: o Congresso aprova ou autoriza?",
+   "back": "Defesa e intervenção: o Congresso APROVA, depois do decreto\nSítio: o Congresso AUTORIZA, antes do decreto\nO sítio é a medida mais grave, por isso o controle vem antes. A suspensão de qualquer uma das três também cabe ao Congresso.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 49, IV"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Qual das três é a mais grave? O controle dela vem em que momento?",
+   "law": "CF, art. 49, IV"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-006",
+   "conceptId": "dcon-rev1113-006",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.2 Congresso, Câmara e Senado",
+   "front": "Contas do Presidente: quem aprecia, quem julga e quem toma as contas se ele não entregar?",
+   "back": "TCU: aprecia, com parecer prévio\nCongresso: julga\nCâmara: faz a tomada de contas, se não vierem em 60 dias da abertura da sessão legislativa",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 49, IX, 51, II, e 71, I"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "São três órgãos e três verbos diferentes.",
+   "law": "CF, arts. 49, IX, 51, II, e 71, I"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-007",
+   "conceptId": "dcon-rev1113-007",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.2 Congresso, Câmara e Senado",
+   "front": "Compete ao Senado autorizar, por dois terços, a instauração de processo contra o Presidente da República.",
+   "back": "Quem autoriza é a CÂMARA, por 2/3.\nO Senado processa e julga, no crime de responsabilidade. Uma Casa abre a porta e a outra decide.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 51, I, e 52, I"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Uma Casa abre a porta, a outra julga.",
+   "law": "CF, arts. 51, I, e 52, I",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-008",
+   "conceptId": "dcon-rev1113-008",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.2 Congresso, Câmara e Senado",
+   "front": "Quais competências novas a EC 142/2026 deu ao Congresso no art. 49?",
+   "back": "Inciso V-A: sustar atos normativos do CNJ e do CNMP que exorbitem do poder regulamentar em segurança pública e em direito penal, processual penal e penitenciário\nInciso X-A: fiscalizar e controlar a atividade de inteligência\nO PDF do Estratégia ainda não traz essa mudança.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 49, V-A e X-A (EC 142/2026)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Uma trata de dois Conselhos; a outra, de uma atividade sigilosa do Estado.",
+   "law": "CF, art. 49, V-A e X-A (EC 142/2026)"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-009",
+   "conceptId": "dcon-rev1113-009",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.3 Ministro convocado",
+   "front": "Comissão da Câmara pode convocar Ministro de Estado para prestar informações pessoalmente.",
+   "back": "As comissões, a Câmara e o Senado podem convocar.\nJá o pedido ESCRITO de informações é feito pelas Mesas. Um parlamentar sozinho não pode exigir informações do Executivo.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 50 e 58, § 2º, III"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Compare quem convoca com quem pede por escrito.",
+   "law": "CF, arts. 50 e 58, § 2º, III",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-010",
+   "conceptId": "dcon-rev1113-010",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.4 Imunidades",
+   "front": "Recebida a denúncia contra senador por crime cometido após a diplomação, o STF depende de licença do Senado para prosseguir.",
+   "back": "Não há licença prévia.\nO STF recebe a denúncia e dá ciência à Casa. Depois, a pedido de partido nela representado e por maioria absoluta, a Casa pode SUSTAR o andamento da ação.\nO pedido é apreciado em 45 dias, e a prescrição fica suspensa.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 53, §§ 3º a 5º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "A Casa age antes ou depois do recebimento?",
+   "law": "CF, art. 53, §§ 3º a 5º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-011",
+   "conceptId": "dcon-rev1113-011",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.4 Imunidades",
+   "front": "Quando um deputado federal pode ser preso antes da condenação definitiva?",
+   "back": "Só em flagrante de crime INAFIANÇÁVEL.\nOs autos vão à Casa em 24 horas, e ela decide sobre a prisão por maioria absoluta.\nA proteção começa na diplomação, e não na posse.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 53, § 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Não basta o flagrante. Falta uma qualidade do crime.",
+   "law": "CF, art. 53, § 2º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-012",
+   "conceptId": "dcon-rev1113-012",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.4 Imunidades",
+   "front": "O foro no STF alcança qualquer crime praticado por deputado federal durante o mandato.",
+   "back": "O crime precisa também ter RELAÇÃO com a função.\nSão dois requisitos juntos (AP 937): praticado no exercício do cargo e ligado a ele. Uma briga de trânsito do deputado vai para a primeira instância.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · STF, AP 937"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Pense em uma briga de trânsito do deputado.",
+   "law": "STF, AP 937",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-013",
+   "conceptId": "dcon-rev1113-013",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.4 Imunidades",
+   "front": "Imunidades: o que têm o deputado estadual e o vereador?",
+   "back": "Deputado estadual: as mesmas do federal, material e formal\nVereador: só a material (opiniões, palavras e votos), e dentro do Município",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 27, § 1º, e 29, VIII"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Um tem o pacote completo; o outro, só metade e com limite de território.",
+   "law": "CF, arts. 27, § 1º, e 29, VIII"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-014",
+   "conceptId": "dcon-rev1113-014",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.5 Perda do mandato",
+   "front": "Perda do mandato: quando a Casa decide e quando a Mesa só declara?",
+   "back": "A Casa decide quando há algo a avaliar; a Mesa declara quando o fato fala por si.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 55, §§ 2º e 3º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Em quais casos existe algo a avaliar?",
+   "law": "CF, art. 55, §§ 2º e 3º",
+   "type": "par",
+   "table": {
+    "a": "Casa decide",
+    "b": "Mesa declara",
+    "rows": [
+     [
+      "Como",
+      "maioria absoluta",
+      "de ofício ou por provocação"
+     ],
+     [
+      "Casos",
+      "incompatibilidade do art. 54",
+      "falta a 1/3 das sessões ordinárias"
+     ],
+     [
+      "Casos",
+      "quebra de decoro",
+      "perda ou suspensão dos direitos políticos"
+     ],
+     [
+      "Casos",
+      "condenação criminal definitiva",
+      "decisão da Justiça Eleitoral"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-015",
+   "conceptId": "dcon-rev1113-015",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.6 CPI",
+   "front": "CPI pode obter da operadora, sem ordem judicial, o registro das chamadas do investigado.",
+   "back": "A CPI quebra o sigilo dos REGISTROS: quem ligou, para quem e quando.\nOuvir a conversa é interceptação telefônica, e isso só o juiz autoriza.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 5º, XII, e 58, § 3º; STF"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Registro da ligação e conteúdo da conversa são a mesma coisa?",
+   "law": "CF, arts. 5º, XII, e 58, § 3º; STF",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-016",
+   "conceptId": "dcon-rev1113-016",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.6 CPI",
+   "front": "Quais são os três requisitos para criar uma CPI?",
+   "back": "Requerimento de 1/3 dos membros da Casa\nFato determinado\nPrazo certo\nOs Estados são obrigados a seguir esse modelo.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 58, § 3º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Quantos assinam, sobre o quê e por quanto tempo?",
+   "law": "CF, art. 58, § 3º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-017",
+   "conceptId": "dcon-rev1113-017",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.7 Verbos do Tribunal de Contas",
+   "front": "O Tribunal de Contas aprecia, julga, registra ou susta? Ligue cada verbo ao seu objeto.",
+   "back": "Aprecia: contas do chefe do Executivo\nJulga: contas dos administradores e de quem causou prejuízo\nRegistra: admissão de pessoal, aposentadorias, reformas e pensões\nSusta: ato administrativo irregular não corrigido",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 71, I, II, III e X"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Chefe do Executivo recebe o verbo mais brando.",
+   "law": "CF, art. 71, I, II, III e X"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-018",
+   "conceptId": "dcon-rev1113-018",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.7 Verbos do Tribunal de Contas",
+   "front": "Por que a nomeação para cargo em comissão não passa por registro no Tribunal de Contas?",
+   "back": "Porque a CF excluiu o cargo em comissão do registro.\nEle é de livre nomeação e exoneração, sem concurso a conferir. As demais admissões passam, a qualquer título, na administração direta e indireta.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 71, III"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "O que o Tribunal confere em uma admissão por concurso?",
+   "law": "CF, art. 71, III"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-019",
+   "conceptId": "dcon-rev1113-019",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.8 Ato, contrato e execução",
+   "front": "Irregularidade em ato × em contrato: quem susta?",
+   "back": "No ato, o TCU. No contrato, o Congresso.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, art. 71, X e §§ 1º e 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Em qual dos dois o Legislativo entra primeiro?",
+   "law": "CF, art. 71, X e §§ 1º e 2º",
+   "type": "par",
+   "table": {
+    "a": "Ato",
+    "b": "Contrato",
+    "rows": [
+     [
+      "Quem susta",
+      "o próprio TCU",
+      "o Congresso Nacional"
+     ],
+     [
+      "Antes disso",
+      "TCU dá prazo para corrigir",
+      "TCU dá prazo para corrigir"
+     ],
+     [
+      "Se ninguém agir",
+      "não se aplica",
+      "após 90 dias, o TCU decide"
+     ],
+     [
+      "Comunicação",
+      "à Câmara e ao Senado",
+      "Congresso pede providências ao Executivo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-020",
+   "conceptId": "dcon-rev1113-020",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.8 Ato, contrato e execução",
+   "front": "O Tribunal de Contas pode conceder medida cautelar para evitar lesão ao erário, mesmo sem previsão expressa na Constituição.",
+   "back": "O STF reconhece esse poder pela teoria dos poderes implícitos.\nSe a CF deu ao Tribunal a missão de proteger o erário, deu também os meios necessários para cumpri-la.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · STF, MS 26.547"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Quem recebe a missão recebe também os meios?",
+   "law": "STF, MS 26.547",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-021",
+   "conceptId": "dcon-rev1113-021",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.9 TCU ou TCE",
+   "front": "Município recebe verba da União por convênio e também royalties de petróleo. Quem fiscaliza cada uma?",
+   "back": "Convênio: TCU, porque o dinheiro continua federal\nRoyalties: TCE, porque a receita é do próprio Município e a União só repassa",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 20, § 1º, e 71, VI"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Pergunte de quem é a receita, e não quem fez a transferência.",
+   "law": "CF, arts. 20, § 1º, e 71, VI"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-022",
+   "conceptId": "dcon-rev1113-022",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.10 Composição e EC 139",
+   "front": "Por emenda à Constituição Estadual, o Estado pode extinguir o seu Tribunal de Contas dos Municípios.",
+   "back": "A EC 139/2026 proíbe a EXTINÇÃO.\nOs Tribunais de Contas passaram a ser instituições permanentes e essenciais ao controle externo. Também é vedado criar ou instalar novos.\nAntes dela, o STF havia admitido a extinção do TCM do Ceará.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 31, § 1º, e 75 (EC 139/2026)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Uma emenda de maio de 2026 mudou essa resposta.",
+   "law": "CF, arts. 31, § 1º, e 75 (EC 139/2026)",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-023",
+   "conceptId": "dcon-rev1113-023",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.10 Composição e EC 139",
+   "front": "TCU × TCE: quantos membros e quem escolhe?",
+   "back": "TCU: 9 ministros. 1/3 pelo Presidente, com aprovação do Senado, e 2/3 pelo Congresso\nTCE: 7 conselheiros. 3 pelo Governador e 4 pela Assembleia",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · CF, arts. 73 e 75; Súmula 653 do STF"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Nos dois casos, o Legislativo escolhe a maior parte.",
+   "law": "CF, arts. 73 e 75; Súmula 653 do STF"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-024",
+   "conceptId": "dcon-rev1113-024",
+   "subject": "Direito Constitucional",
+   "topic": "Legislativo · 1.10 Composição e EC 139",
+   "front": "Prefeito que também ordena despesas tem suas contas de gestão julgadas pelo Tribunal de Contas.",
+   "back": "O Tribunal julga e pode impor débito e multa, sem depender da Câmara.\nPara a inelegibilidade, a palavra continua sendo da Câmara Municipal.\nContas de GOVERNO são outra coisa: o Tribunal dá parecer, que só cai por 2/3 da Câmara.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 11 (Estratégia), reescrito em 01/01/2027 · STF, ADPF 982"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-11"
+   ],
+   "infographic": "revisao-dcon-aula-11-legislativo-tcu",
+   "hint": "Separe contas de governo de contas de gestão.",
+   "law": "STF, ADPF 982",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-025",
+   "conceptId": "dcon-rev1113-025",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.1 Espécies normativas",
+   "front": "Maioria simples × maioria absoluta: sobre qual total se calcula cada uma?",
+   "back": "Simples: mais da metade dos PRESENTES (lei ordinária)\nAbsoluta: mais da metade de todos os membros (lei complementar)\nExemplo: em uma Casa com 100 membros e 60 presentes, a simples pede 31 votos e a absoluta, 51.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, arts. 47 e 69"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Uma conta quem está na sala; a outra, a Casa inteira.",
+   "law": "CF, arts. 47 e 69"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-026",
+   "conceptId": "dcon-rev1113-026",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.1 Espécies normativas",
+   "front": "Decreto legislativo × resolução: quem edita e para quê?",
+   "back": "Decreto legislativo: competência exclusiva do Congresso (art. 49)\nResolução: competência privativa de cada Casa (arts. 51 e 52) e delegação ao Presidente para fazer lei delegada\nNenhum dos dois passa por sanção.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, arts. 49, 51, 52 e 68, § 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "A delegação ao Presidente sai por qual deles?",
+   "law": "CF, arts. 49, 51, 52 e 68, § 2º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-027",
+   "conceptId": "dcon-rev1113-027",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.2 Iniciativa",
+   "front": "Lei federal de iniciativa parlamentar que concede isenção tributária tem vício de iniciativa.",
+   "back": "Matéria tributária é de iniciativa GERAL.\nSó é privativa do Presidente a matéria tributária dos Territórios.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 61, § 1º, II, b; STF"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "A palavra que falta no item é o nome de um tipo de ente.",
+   "law": "CF, art. 61, § 1º, II, b; STF",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-028",
+   "conceptId": "dcon-rev1113-028",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.2 Iniciativa",
+   "front": "Quais leis só o Presidente pode propor? Dê os quatro grupos.",
+   "back": "Cargos e remuneração na administração direta e autárquica\nRegime jurídico dos servidores\nCriação e extinção de Ministérios e órgãos\nForças Armadas: efetivo e militares\nPor simetria, a regra vale para Governador e Prefeito, no que couber.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 61, § 1º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "A lógica: quem administra a máquina decide propor mexer nela.",
+   "law": "CF, art. 61, § 1º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-029",
+   "conceptId": "dcon-rev1113-029",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.2 Iniciativa",
+   "front": "Iniciativa popular de lei federal: quais são os números?",
+   "back": "1% do eleitorado nacional\nEm pelo menos 5 Estados\nCom no mínimo 0,3% dos eleitores de cada um\nO projeto começa na Câmara.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 61, § 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "São três números: um nacional, um de Estados e um por Estado.",
+   "law": "CF, art. 61, § 2º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-030",
+   "conceptId": "dcon-rev1113-030",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.3 Emenda parlamentar",
+   "front": "Deputado não pode emendar projeto de iniciativa privativa do Presidente da República.",
+   "back": "Pode, com dois limites.\nAssunto: pertinência com o projeto\nDinheiro: não aumentar a despesa prevista\nExemplo: mudar a data do pagamento passa; subir o reajuste de 5% para 8%, não.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 63; STF"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Propor e emendar são poderes iguais?",
+   "law": "CF, art. 63; STF",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-031",
+   "conceptId": "dcon-rev1113-031",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.4 Caminho do projeto",
+   "front": "Urgência constitucional: quem pede, para quais projetos e com que prazos?",
+   "back": "Quem pede: o Presidente\nQuais projetos: os de sua iniciativa, mesmo que não privativa\nPrazo: 45 dias em cada Casa, mais 10 para a Câmara apreciar emendas do Senado\nEstourou o prazo, tranca a pauta da Casa.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 64, §§ 1º a 3º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "45, 45 e mais um número pequeno.",
+   "law": "CF, art. 64, §§ 1º a 3º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-032",
+   "conceptId": "dcon-rev1113-032",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.4 Caminho do projeto",
+   "front": "O projeto aprovado com emendas pela Casa revisora volta à Casa iniciadora, que pode rediscutir todo o texto.",
+   "back": "A iniciadora só decide sobre as EMENDAS.\nNão pode rediscutir o resto nem criar nova emenda sobre elas.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 65, parágrafo único"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "O que a Casa iniciadora já tinha decidido antes?",
+   "law": "CF, art. 65, parágrafo único",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-033",
+   "conceptId": "dcon-rev1113-033",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.5 Sanção e veto",
+   "front": "O silêncio do Presidente por 15 dias úteis equivale a veto.",
+   "back": "O silêncio importa SANÇÃO tácita.\nNão existe veto tácito: o veto é sempre expresso e motivado.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 66, § 3º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Quem discorda precisa dizer?",
+   "law": "CF, art. 66, § 3º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-034",
+   "conceptId": "dcon-rev1113-034",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.5 Sanção e veto",
+   "front": "O Presidente pode vetar só uma palavra de um artigo.",
+   "back": "O veto parcial atinge o texto INTEGRAL de artigo, parágrafo, inciso ou alínea.\nTirar uma palavra, como um \"não\", poderia inverter o sentido da lei.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 66, § 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Imagine vetar apenas a palavra \"não\".",
+   "law": "CF, art. 66, § 2º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-035",
+   "conceptId": "dcon-rev1113-035",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.5 Sanção e veto",
+   "front": "Como o Congresso derruba um veto? Diga a sessão, o prazo e o quórum.",
+   "back": "Sessão: conjunta\nPrazo: 30 dias do recebimento\nQuórum: maioria absoluta dos deputados e dos senadores\nSem decisão no prazo, o veto tranca a pauta da sessão conjunta.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 66, §§ 4º e 6º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "O quórum é o mesmo da lei complementar.",
+   "law": "CF, art. 66, §§ 4º e 6º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-036",
+   "conceptId": "dcon-rev1113-036",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.6 MP: prazos e votação",
+   "front": "Medida provisória: quais são os prazos de 60, 45 e 120 dias?",
+   "back": "60 dias: vigência, prorrogável uma vez por mais 60\n120 dias: total máximo, sem contar o recesso\n45 dias: sem votação, tranca a pauta da Casa",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 62, §§ 3º a 7º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Um prazo é de vida; o outro é de pressão.",
+   "law": "CF, art. 62, §§ 3º a 7º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-037",
+   "conceptId": "dcon-rev1113-037",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.6 MP: prazos e votação",
+   "front": "Ao ser editada, a medida provisória revoga a lei anterior incompatível.",
+   "back": "Ela apenas SUSPENDE a eficácia da lei anterior.\nSe a MP for rejeitada ou caducar, a lei volta a produzir efeitos. A revogação só vem se a MP virar lei.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 62; STF"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "E se a MP cair, a lei antiga volta?",
+   "law": "CF, art. 62; STF",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-038",
+   "conceptId": "dcon-rev1113-038",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.6 MP: prazos e votação",
+   "front": "A MP caducou e o Congresso não editou decreto legislativo em 60 dias. O que acontece com as relações formadas no período?",
+   "back": "Continuam regidas pela própria MP.\nA perda de eficácia retroage à edição, mas a falta do decreto legislativo conserva os atos praticados durante a vigência.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 62, §§ 3º e 11"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Pense na segurança de quem agiu confiando na MP.",
+   "law": "CF, art. 62, §§ 3º e 11"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-039",
+   "conceptId": "dcon-rev1113-039",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.7 MP: o que não pode",
+   "front": "MP pode × não pode: orçamento, imposto, projeto de lei existente e direito processual.",
+   "back": "A exceção de cada linha é o que a banca cobra.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 62, §§ 1º e 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Em cada linha há uma exceção ou um momento que muda tudo.",
+   "law": "CF, art. 62, §§ 1º e 2º",
+   "type": "par",
+   "table": {
+    "a": "Pode",
+    "b": "Não pode",
+    "rows": [
+     [
+      "Orçamento",
+      "crédito extraordinário",
+      "PPA, LDO, LOA, suplementar e especial"
+     ],
+     [
+      "Tributo",
+      "instituir ou aumentar imposto",
+      "o que a CF reserva a lei complementar"
+     ],
+     [
+      "Projeto existente",
+      "ainda em tramitação",
+      "aprovado, à espera de sanção ou veto"
+     ],
+     [
+      "Direito",
+      "civil",
+      "penal, processual penal e processual civil"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-040",
+   "conceptId": "dcon-rev1113-040",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.7 MP: o que não pode",
+   "front": "MP de outubro aumenta o imposto de renda. O que precisa acontecer para valer em janeiro?",
+   "back": "A MP precisa ser convertida em lei até 31 de DEZEMBRO do ano da edição.\nEssa exigência não alcança II, IE, IPI, IOF e o imposto extraordinário de guerra.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 62, § 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "A data que importa é a da edição ou a da conversão?",
+   "law": "CF, art. 62, § 2º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-041",
+   "conceptId": "dcon-rev1113-041",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.8 Lei delegada e decreto autônomo",
+   "front": "Lei delegada × decreto autônomo: de onde vem a autorização?",
+   "back": "A lei delegada precisa do Congresso; o decreto autônomo vem direto da Constituição.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, arts. 68 e 84, VI"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Em qual dos dois o Presidente precisa pedir?",
+   "law": "CF, arts. 68 e 84, VI",
+   "type": "par",
+   "table": {
+    "a": "Lei delegada",
+    "b": "Decreto autônomo",
+    "rows": [
+     [
+      "Autorização",
+      "resolução do Congresso",
+      "a própria CF"
+     ],
+     [
+      "Assunto",
+      "o que a resolução fixar",
+      "organização sem despesa; cargo vago"
+     ],
+     [
+      "Congresso vê o texto?",
+      "se quiser: votação única, sem emenda",
+      "não"
+     ],
+     [
+      "Se exceder",
+      "Congresso susta",
+      "Congresso susta"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-042",
+   "conceptId": "dcon-rev1113-042",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.9 Emenda: o caminho",
+   "front": "Quem pode propor emenda à Constituição?",
+   "back": "1/3 da Câmara (171 deputados) ou 1/3 do Senado (27 senadores)\nO Presidente da República\nMais da metade das Assembleias Legislativas, cada uma pela maioria relativa\nNão há iniciativa popular nem de Município.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 60, I a III"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "São três portas; cidadão e Município ficam de fora.",
+   "law": "CF, art. 60, I a III"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-043",
+   "conceptId": "dcon-rev1113-043",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.9 Emenda: o caminho",
+   "front": "Aprovada a emenda à Constituição, o Presidente da República tem 15 dias úteis para sancioná-la.",
+   "back": "Emenda não tem sanção nem veto.\nQuem promulga são as MESAS da Câmara e do Senado, depois de 3/5 dos votos em 2 turnos em cada Casa.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 60, §§ 2º e 3º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "O Presidente participa do fim desse caminho?",
+   "law": "CF, art. 60, §§ 2º e 3º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-044",
+   "conceptId": "dcon-rev1113-044",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.10 Limites da emenda",
+   "front": "Quais situações impedem emendar a Constituição (limites circunstanciais)?",
+   "back": "São só três:\nIntervenção federal\nEstado de defesa\nEstado de sítio\nCalamidade pública e comoção, sem a decretação de uma dessas medidas, não impedem.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 60, § 1º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "São medidas formalmente decretadas, não desastres.",
+   "law": "CF, art. 60, § 1º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-045",
+   "conceptId": "dcon-rev1113-045",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.10 Limites da emenda",
+   "front": "Quais são as cláusulas pétreas?",
+   "back": "Forma federativa de Estado\nVoto direto, secreto, universal e periódico\nSeparação dos Poderes\nDireitos e garantias individuais\nProíbe-se a proposta que tende a abolir, e não qualquer alteração.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, art. 60, § 4º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "São quatro. O voto OBRIGATÓRIO está na lista?",
+   "law": "CF, art. 60, § 4º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-046",
+   "conceptId": "dcon-rev1113-046",
+   "subject": "Direito Constitucional",
+   "topic": "Processo legislativo · 1.10 Limites da emenda",
+   "front": "Rejeição: projeto de lei × proposta de emenda. Quando cada um pode voltar?",
+   "back": "O projeto de lei tem exceção; a emenda, não.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 12 (Estratégia), reescrito em 01/01/2027 · CF, arts. 60, § 5º, e 67"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Só um dos dois tem exceção por maioria absoluta.",
+   "law": "CF, arts. 60, § 5º, e 67",
+   "type": "par",
+   "table": {
+    "a": "Projeto de lei",
+    "b": "PEC",
+    "rows": [
+     [
+      "Mesma sessão legislativa",
+      "sim, com maioria absoluta de uma Casa",
+      "não, sem exceção"
+     ],
+     [
+      "Outra sessão legislativa",
+      "sim",
+      "sim"
+     ],
+     [
+      "Mesmo ano civil",
+      "sim",
+      "sim, se já for outra sessão legislativa"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-047",
+   "conceptId": "dcon-rev1113-047",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.1 Eleição e posse",
+   "front": "Em que data tomam posse o Presidente e o Governador eleitos em 2026?",
+   "back": "Presidente: 5 de janeiro de 2027\nGovernador: 6 de janeiro de 2027\nA EC 111/2021 trocou o antigo 1º de janeiro, com efeito a partir da eleição de 2026.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, arts. 28 e 82 (EC 111/2021)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Não é mais no primeiro dia do ano.",
+   "law": "CF, arts. 28 e 82 (EC 111/2021)"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-048",
+   "conceptId": "dcon-rev1113-048",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.1 Eleição e posse",
+   "front": "Se um candidato a Presidente morre entre o primeiro e o segundo turno, o vice da chapa o substitui na disputa.",
+   "back": "Convoca-se, entre os remanescentes, o candidato de MAIOR votação.\nNa prática, sobe o terceiro colocado do primeiro turno. O vice da chapa não entra no lugar.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 77, § 4º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Quem teve votos próprios no primeiro turno?",
+   "law": "CF, art. 77, § 4º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-049",
+   "conceptId": "dcon-rev1113-049",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.1 Eleição e posse",
+   "front": "O Presidente pode passar 20 dias no exterior sem comunicar o Congresso, desde que o Vice assuma.",
+   "back": "Acima de 15 DIAS, precisa de licença do Congresso.\nSem ela, perde o cargo. A regra vale também para o Vice.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 83"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Há um limite em dias.",
+   "law": "CF, art. 83",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-050",
+   "conceptId": "dcon-rev1113-050",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.2 Substituição e sucessão",
+   "front": "Substituição × sucessão do Presidente: o que diferencia?",
+   "back": "Substituição é temporária; sucessão é definitiva.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, arts. 79 e 80"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "O cargo ficou vago ou só sem ocupante por um tempo?",
+   "law": "CF, arts. 79 e 80",
+   "type": "par",
+   "table": {
+    "a": "Substituição",
+    "b": "Sucessão",
+    "rows": [
+     [
+      "Causa",
+      "impedimento temporário",
+      "vaga definitiva"
+     ],
+     [
+      "Exemplos",
+      "viagem, doença, denúncia recebida pelo STF",
+      "morte, renúncia, condenação"
+     ],
+     [
+      "Vice",
+      "pode",
+      "pode"
+     ],
+     [
+      "Presidentes da Câmara, do Senado e do STF",
+      "podem, nessa ordem",
+      "não podem"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-051",
+   "conceptId": "dcon-rev1113-051",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.2 Substituição e sucessão",
+   "front": "Presidente do Senado que é réu em ação penal no STF perde a presidência da Casa.",
+   "back": "Ele mantém a presidência do Senado.\nO que não pode é SUBSTITUIR o Presidente da República enquanto for réu.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · STF, ADPF 402"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "O impedimento é para qual das duas cadeiras?",
+   "law": "STF, ADPF 402",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-052",
+   "conceptId": "dcon-rev1113-052",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.3 Dupla vacância",
+   "front": "Vagaram os cargos de Presidente e Vice. Como é a eleição em cada metade do mandato?",
+   "back": "Nos 2 primeiros anos: direta, em 90 dias\nNos 2 últimos anos: indireta, pelo Congresso, em 30 dias\nOs eleitos só completam o período que falta.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 81"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Faltando pouco, vale a pena chamar o povo às urnas?",
+   "law": "CF, art. 81"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-053",
+   "conceptId": "dcon-rev1113-053",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.4 Quem participa com o Presidente",
+   "front": "Nomear Ministro de Estado e nomear ministro do STF dependem de aprovação do Senado.",
+   "back": "Só o ministro do STF depende do Senado.\nO Ministro de ESTADO é de livre nomeação e exoneração pelo Presidente.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 84, I e XIV"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Um deles é auxiliar direto do Presidente.",
+   "law": "CF, art. 84, I e XIV",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-054",
+   "conceptId": "dcon-rev1113-054",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.4 Quem participa com o Presidente",
+   "front": "Qual atribuição nova a EC 142/2026 deu ao Presidente no art. 84?",
+   "back": "Fixar a Política Nacional de INTELIGÊNCIA (inciso XXIX).\nO outro lado do controle também mudou: o Congresso passou a fiscalizar a atividade de inteligência (art. 49, X-A).",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 84, XXIX (EC 142/2026)"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "É o par da nova competência de fiscalização do Congresso.",
+   "law": "CF, art. 84, XXIX (EC 142/2026)"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-055",
+   "conceptId": "dcon-rev1113-055",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.5 Indulto",
+   "front": "Indulto × anistia: quem concede e por qual ato?",
+   "back": "Indulto: Presidente, por decreto, com audiência dos órgãos \"se necessário\"\nAnistia: Congresso, por lei, com sanção do Presidente",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, arts. 48, VIII, e 84, XII"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Um sai por decreto; o outro, por lei.",
+   "law": "CF, arts. 48, VIII, e 84, XII"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-056",
+   "conceptId": "dcon-rev1113-056",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.6 Decreto autônomo",
+   "front": "Em quais dois casos o Presidente pode usar decreto autônomo?",
+   "back": "Organizar a administração federal, sem aumentar despesa e sem criar ou extinguir órgão\nExtinguir cargo ou função VAGOS\nFora disso, é preciso lei.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 84, VI"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Um caso é sobre organização; o outro, sobre cargo.",
+   "law": "CF, art. 84, VI"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-057",
+   "conceptId": "dcon-rev1113-057",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.7 Delegação",
+   "front": "O que o Presidente pode delegar e a quem?",
+   "back": "O quê: decreto autônomo, indulto e comutação de penas, prover cargos públicos\nA quem: Ministros de Estado, PGR e AGU",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 84, parágrafo único"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Três atribuições para três autoridades.",
+   "law": "CF, art. 84, parágrafo único"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-058",
+   "conceptId": "dcon-rev1113-058",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.7 Delegação",
+   "front": "O Presidente pode delegar a Ministro de Estado a demissão de servidor.",
+   "back": "Quem pode receber o poder de prover cargos pode também desprover.\nO STF admite a delegação para DEMITIR, nos limites do ato do Presidente.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 84, XXV e parágrafo único; STF"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Prover inclui o movimento contrário?",
+   "law": "CF, art. 84, XXV e parágrafo único; STF",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-059",
+   "conceptId": "dcon-rev1113-059",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.8 Responsabilidade",
+   "front": "Crime comum × crime de responsabilidade do Presidente: quem admite, quem julga e quando ele é suspenso?",
+   "back": "A Câmara admite nos dois casos; muda quem julga.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, arts. 51, I, 52, I, e 86"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "A primeira linha é igual nas duas colunas.",
+   "law": "CF, arts. 51, I, 52, I, e 86",
+   "type": "par",
+   "table": {
+    "a": "Crime comum",
+    "b": "Responsabilidade",
+    "rows": [
+     [
+      "Quem admite",
+      "Câmara, 2/3",
+      "Câmara, 2/3"
+     ],
+     [
+      "Quem julga",
+      "STF",
+      "Senado, presidido pelo Presidente do STF"
+     ],
+     [
+      "Suspensão",
+      "STF recebe a denúncia",
+      "Senado instaura o processo"
+     ],
+     [
+      "Consequência",
+      "pena criminal",
+      "perda do cargo e 8 anos de inabilitação"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-060",
+   "conceptId": "dcon-rev1113-060",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.8 Responsabilidade",
+   "front": "Passados 180 dias da suspensão sem julgamento, o processo contra o Presidente é arquivado.",
+   "back": "O que acaba é o AFASTAMENTO.\nO Presidente volta ao cargo, e o processo continua.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 86, § 2º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "O prazo protege o cargo ou encerra a acusação?",
+   "law": "CF, art. 86, § 2º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-061",
+   "conceptId": "dcon-rev1113-061",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.8 Responsabilidade",
+   "front": "Autorizado o processo pela Câmara, o Senado é obrigado a instaurar o impeachment.",
+   "back": "A autorização não obriga.\nO Senado faz o seu próprio juízo sobre a instauração, e o STF também decide se recebe a denúncia no crime comum.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · STF, ADPF 378"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "A Câmara abre a porta. Alguém é obrigado a entrar?",
+   "law": "STF, ADPF 378",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-062",
+   "conceptId": "dcon-rev1113-062",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.9 Proteções do Presidente",
+   "front": "O Governador, por simetria, só pode ser preso depois de sentença condenatória.",
+   "back": "A proteção contra prisão é só do PRESIDENTE.\nA Constituição Estadual não pode estendê-la ao Governador.\nTambém não se exige licença da Assembleia para processá-lo por crime comum.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 86, § 3º; STF, ADI 1634 e ADI 4764"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "A simetria vale para privilégios do chefe de Estado?",
+   "law": "CF, art. 86, § 3º; STF, ADI 1634 e ADI 4764",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-063",
+   "conceptId": "dcon-rev1113-063",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.9 Proteções do Presidente",
+   "front": "O Presidente cometeu crime sem ligação com a função. Responde quando?",
+   "back": "Depois do fim do MANDATO.\nEnquanto ele durar, não pode ser responsabilizado por atos estranhos à função. É adiamento, e não perdão.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, art. 86, § 4º"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "O texto diz \"na vigência\" de quê?",
+   "law": "CF, art. 86, § 4º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-064",
+   "conceptId": "dcon-rev1113-064",
+   "subject": "Direito Constitucional",
+   "topic": "Executivo · 1.10 Ministros e Conselhos",
+   "front": "Conselho da República × Conselho de Defesa Nacional: sobre o que opina cada um?",
+   "back": "República: intervenção federal, estado de defesa, estado de sítio e estabilidade das instituições\nDefesa Nacional: soberania e defesa do Estado, inclusive guerra e paz\nO de Defesa também opina sobre as três medidas de crise. Nenhum dos dois vincula o Presidente.",
+   "sources": [
+    "PDF de revisão teórica DCON Aula 13 (Estratégia), reescrito em 01/01/2027 · CF, arts. 89 a 91"
+   ],
+   "revision": 1,
+   "priority": 70,
+   "kind": "complementar",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Um olha para as instituições; o outro, para a soberania.",
+   "law": "CF, arts. 89 a 91"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-065",
+   "conceptId": "dcon-tec-3228202-65",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "PEC que permite aumentar certo imposto no mesmo exercício financeiro da lei ofende limite material de reforma.",
+   "back": "A anterioridade tributária é garantia INDIVIDUAL do contribuinte, logo cláusula pétrea (ADI 939).\nNa questão, os 175 deputados bastavam para propor (1/3 = 171), e a comoção, sem estado de sítio decretado, não era limite circunstancial.\nVocê marcou que não havia nenhum vício.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3228202",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "A anterioridade protege quem? E isso entra em qual cláusula pétrea?",
+   "law": "CF, arts. 60, § 4º, IV, e 150, III, b; STF, ADI 939",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-066",
+   "conceptId": "dcon-tec-1916505-66",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "Emenda promulgada durante calamidade de grandes proporções em uma região do país viola limite circunstancial.",
+   "back": "Calamidade não está na lista.\nSó impedem emenda a intervenção federal, o estado de defesa e o estado de sítio.\nVocê marcou que havia limite circunstancial violado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1916505",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "A calamidade está entre as três situações do art. 60, § 1º?",
+   "law": "CF, art. 60, § 1º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-067",
+   "conceptId": "dcon-tec-1916505-67",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "PEC rejeitada dois anos antes, na mesma legislatura, não pode ser reapresentada.",
+   "back": "A proibição vale só para a mesma SESSÃO legislativa, que é de um ano.\nA legislatura tem quatro. Dois anos depois, a sessão já é outra e a proposta pode voltar.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1916505",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Sessão legislativa e legislatura duram o mesmo tempo?",
+   "law": "CF, art. 60, § 5º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-068",
+   "conceptId": "dcon-tec-1916505-68",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "Emenda já promulgada, mas com vigência marcada para o ano seguinte, pode ser atacada por ADI.",
+   "back": "A PROMULGAÇÃO já basta para o controle concentrado.\nNão é preciso esperar a emenda entrar em vigor.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1916505",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "O ato já está pronto e acabado?",
+   "law": "CF, arts. 60 e 102, I, a",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-069",
+   "conceptId": "dcon-tec-3231460-69",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "MP não apreciada em 120 dias perde a eficácia a partir do fim desse prazo.",
+   "back": "A perda de eficácia retroage à EDIÇÃO.\nPor isso o Congresso precisa regular, por decreto legislativo, o que aconteceu no período.\nEra um dos dois defeitos do caso; o outro era tratar de repartição de receitas, que é matéria de lei complementar.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3231460",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 4,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Se fosse só dali em diante, para que o decreto legislativo?",
+   "law": "CF, art. 62, §§ 3º e 11",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-070",
+   "conceptId": "dcon-tec-3231460-70",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "A medida provisória é votada em separado pela Câmara e pelo Senado, e não em sessão conjunta.",
+   "back": "A votação é SEPARADA, começando pela Câmara.\nConjunta é só a comissão mista, que dá o parecer antes.\nVocê marcou a votação em separado como irregularidade.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/3231460",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "O que é misto: a comissão ou a votação?",
+   "law": "CF, art. 62, §§ 5º, 8º e 9º",
+   "type": "ce",
+   "answer": "Certo"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-071",
+   "conceptId": "dcon-tec-2722821-71",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "O parecer da comissão mista sobre a MP pode ser substituído por parecer dado direto em plenário.",
+   "back": "O parecer da comissão mista é OBRIGATÓRIO.\nVem antes da votação em cada Casa (ADI 4029).\nVocê marcou que o parecer em plenário era facultado.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2722821",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "A comissão mista é etapa ou opção?",
+   "law": "CF, art. 62, § 9º; STF, ADI 4029",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-072",
+   "conceptId": "dcon-tec-2722821-72",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "O que cada Casa examina antes de votar o mérito de uma medida provisória?",
+   "back": "Os pressupostos constitucionais: RELEVÂNCIA e urgência.\nÉ um juízo prévio, feito por cada uma das Casas.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2722821",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "São as duas palavras que justificam uma MP.",
+   "law": "CF, art. 62, § 5º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-073",
+   "conceptId": "dcon-tec-2336775-73",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "De quem é a iniciativa da lei que cria cargos no Ministério Público de Contas estadual?",
+   "back": "Do próprio TRIBUNAL DE CONTAS.\nO Ministério Público de Contas integra a estrutura do Tribunal e não tem a autonomia do Ministério Público comum.\nA sanção do Governador não corrige o vício. Você marcou o chefe do Executivo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2336775",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Esse Ministério Público funciona dentro de qual órgão?",
+   "law": "CF, arts. 73, 75, 96, II, e 130; STF"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-074",
+   "conceptId": "dcon-tec-1692305-74",
+   "subject": "Direito Constitucional",
+   "topic": "Emenda e MP · Erros do Tec",
+   "front": "Governador veta parte do projeto e silencia sobre o resto. A Assembleia derruba o veto. O que acontece com cada parte?",
+   "back": "Parte não vetada: sanção tácita, promulgada logo\nParte vetada: volta ao GOVERNADOR, que tem 48 horas para promulgar\nSó se ele não promulgar entra o Presidente da Assembleia. Você marcou que este promulgaria direto.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/1692305",
+    "Tec · Aula 12 C15 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 1,
+   "lessons": [
+    "DCON-AULA-12"
+   ],
+   "infographic": "revisao-dcon-aula-12-processo-legislativo",
+   "hint": "Quem tem a primeira chance de promulgar depois do veto derrubado?",
+   "law": "CF, art. 66, §§ 3º, 5º e 7º"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-075",
+   "conceptId": "dcon-tec-2943330-75",
+   "subject": "Direito Constitucional",
+   "topic": "Presidente · Erros do Tec",
+   "front": "Decreto presidencial pode extinguir cargos em comissão \"na medida em que vagassem\".",
+   "back": "O cargo precisa já estar VAGO na data do decreto.\n\"Na medida em que vagassem\" atinge cargo ocupado, e isso exige lei.\nVocê marcou esse item como constitucional.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2943330",
+    "Tec · Aula 13 C16 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 2,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Na data do decreto, havia alguém no cargo?",
+   "law": "CF, arts. 48, X, e 84, VI, b",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-076",
+   "conceptId": "dcon-tec-2271321-76",
+   "subject": "Direito Constitucional",
+   "topic": "Presidente · Erros do Tec",
+   "front": "As normas de processo e julgamento dos crimes de responsabilidade do Presidente estão na própria Constituição.",
+   "back": "Ficam em LEI ESPECIAL federal.\nA CF lista os temas (art. 85) e manda a lei definir os crimes e o processo. Estados e Municípios não podem legislar sobre isso (SV 46).\nVocê marcou Certo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2271321",
+    "Tec · Aula 13 C16 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "O art. 85 tem um parágrafo único que remete a outro lugar.",
+   "law": "CF, art. 85, parágrafo único; SV 46",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-077",
+   "conceptId": "dcon-tec-632101-77",
+   "subject": "Direito Constitucional",
+   "topic": "Presidente · Erros do Tec",
+   "front": "Compete ao Presidente da República a escolha dos ministros do TCU.",
+   "back": "Ele escolhe só UM TERÇO, com aprovação do Senado.\nOs outros dois terços são escolhidos pelo Congresso.\nVocê marcou essa afirmativa como verdadeira.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/632101",
+    "Tec · Aula 13 C16 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Ele escolhe os nove?",
+   "law": "CF, art. 73, § 2º",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-078",
+   "conceptId": "dcon-tec-632101-78",
+   "subject": "Direito Constitucional",
+   "topic": "Presidente · Erros do Tec",
+   "front": "O Presidente pode extinguir órgão público por decreto, desde que não haja aumento de despesa.",
+   "back": "Extinguir órgão exige sempre LEI, mesmo sem aumento de despesa.\nO decreto autônomo só reorganiza o que já existe.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/632101",
+    "Tec · Aula 13 C16 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "São duas condições somadas ou basta uma delas?",
+   "law": "CF, arts. 48, XI, e 84, VI, a",
+   "type": "ce",
+   "answer": "Errado"
+  },
+  {
+   "id": "rev-dcon-11-13-20270101-079",
+   "conceptId": "dcon-tec-2875842-79",
+   "subject": "Direito Constitucional",
+   "topic": "Presidente · Erros do Tec",
+   "front": "Os atos dos Ministros de Estado precisam de aprovação prévia do Presidente, porque são cargos de livre exoneração.",
+   "back": "O Ministro tem competência PRÓPRIA.\nOrienta e supervisiona sua área, expede instruções e referenda atos do Presidente. Poder ser exonerado a qualquer hora não cria exigência de aprovação prévia.\nVocê marcou Certo.",
+   "sources": [
+    "https://www.tecconcursos.com.br/questoes/2875842",
+    "Tec · Aula 13 C16 (Questões, DCON)"
+   ],
+   "revision": 1,
+   "priority": 95,
+   "kind": "erro",
+   "pattern": 3,
+   "lessons": [
+    "DCON-AULA-13"
+   ],
+   "infographic": "revisao-dcon-aula-13-executivo",
+   "hint": "Poder demitir alguém é o mesmo que aprovar cada ato dele?",
+   "law": "CF, art. 87, parágrafo único",
+   "type": "ce",
+   "answer": "Errado"
+  }
+ ]
+}
